@@ -6,16 +6,26 @@
 ## 구성
 
 ```
-index.html            메인 페이지 (탭: 전체/국내/해외/공식·안전정보/BYD·전기차)
-about.html             사이트 소개 (E-E-A-T 신뢰 신호)
+index.html            메인 페이지 (탭: 전체/AI·테크/국내/해외/공식·안전정보/BYD·전기차 + VORA 심층 리포트 + 리드 CTA)
+about.html             사이트 소개 (E-E-A-T 신뢰 신호 · 운영: VORA/WEGODT)
 sources.html           정보 출처 (참고하는 정책/통계/안전기관/제조사 뉴스룸 목록)
 privacy.html           개인정보처리방침
-contact.html           문의 페이지
-data/news.json          뉴스 데이터 (자동 생성/갱신됨)
+contact.html           문의 페이지 (contact@vorainfo.com)
+data/news.json          뉴스 데이터 (자동 생성/갱신됨 — vorainfo.com에서 CORS로 fetch 가능)
 scripts/fetch_news.py   RSS 수집 스크립트
 .github/workflows/update-news.yml   3시간마다 자동 수집 + GitHub Pages 배포
 robots.txt / sitemap.xml
 ```
+
+## VORA(vorainfo.com) 콜라보 · 리드 수집 · 수익화 구조
+
+- **VORA 편집국 심층 리포트**: 홈 상단에 `vorainfo.com`의 AI·테크 / 자동차 / 보험·실손 심층 기사를 카드 4개로 고정 배치 (`?utm_source=autogrid&utm_medium=card&utm_campaign=vora_report`).
+- **헤더 바로가기**: `VORA 뉴스`(vorainfo.com), `🚗 BYD 시승·견적`(byd.vorainfo.com).
+- **고객 리드 수집 CTA**:
+  - 인라인 배너(피드 중간): BYD 시승·실시간 견적(`byd.vorainfo.com?utm_source=autogrid&utm_medium=banner&utm_campaign=lead`), 자동차보험·실손 무료 보장 점검(`vorainfo.com/문의/`), AI 업무 자동화 상담(`vorainfo.com/문의/`)
+  - 하단 플로팅 바: `BYD 시승·견적` + `무료 보장 점검` (닫기 버튼 포함)
+- **역방향 연동**: GitHub Pages는 `Access-Control-Allow-Origin: *`를 반환하므로 `vorainfo.com`에서 `fetch('https://elisha0093-source.github.io/auto-news-hub/data/news.json')`로 실시간 자동차·BYD 속보를 읽을 수 있습니다. `data/news.json`의 `domestic / international / official / byd_ev / ai` 배열 구조를 유지하세요.
+- **AdSense**: `window.ADSENSE_CLIENT`는 승인 전까지 빈 값 유지. 승인 후 VORA 운영 AdSense 계정의 `ca-pub-...` 값을 넣으면 광고가 자동 노출됩니다.
 
 ## 1) GitHub에 올리기
 
@@ -58,6 +68,7 @@ robots.txt / sitemap.xml
   이미 검증된 RSS를 기본 포함했습니다.
 - 공식·안전정보(`category: "official"`): 국토교통부/리콜/판매량 통계는 구글 뉴스 검색 RSS로,
   NHTSA·IIHS·Euro NCAP은 영문 구글 뉴스 검색 RSS(`hl=en-US&gl=US&ceid=US:en`)로 취합합니다.
+- AI·테크(`category: "ai"`): 구글 뉴스 검색 RSS 2개(`AI 자동차 자율주행`, `생성형 AI 업무 자동화`)로 취합합니다.
   KAMA, KAIDA, 자동차리콜센터, 각 제조사 뉴스룸, AAA, Consumer Reports, 중고차 플랫폼, MarkLines 등은
   공개 RSS를 제공하지 않아 자동 수집 대상이 아니며, `sources.html`에 참고 링크로만 안내합니다.
 - 특정 언론사가 자체 RSS를 제공한다면(`사이트주소/feed` 또는 `/rss.xml`) FEEDS에 바로 추가 가능합니다.

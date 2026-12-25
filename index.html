@@ -3,8 +3,12 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>오토그리드 · 국내·해외 자동차 뉴스 실시간 모음 | BYD·전기차 특집</title>
-<meta name="description" content="국내외 자동차 뉴스, BYD·전기차 이슈를 한 곳에서. 매체별 원문 링크와 함께 실시간으로 업데이트되는 자동차 뉴스 큐레이션.">
+<title>오토그리드 · 국내·해외 자동차·AI 뉴스 실시간 모음 | BYD·전기차 특집</title>
+<meta name="description" content="국내외 자동차 뉴스, BYD·전기차, AI·자율주행 이슈를 한 곳에서. 매체별 원문 링크와 함께 실시간으로 업데이트되는 자동차·AI 뉴스 큐레이션과 VORA 편집국 심층 리포트.">
+<meta property="og:title" content="오토그리드 · 국내·해외 자동차·AI 뉴스 실시간 모음">
+<meta property="og:description" content="국내외 자동차 뉴스, BYD·전기차, AI·자율주행 이슈를 한 곳에서. VORA 편집국 심층 리포트와 시승·견적·보장 점검 상담 연결.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="오토그리드 (AUTOGRID) · VORA">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 rx=%2220%22 fill=%22%2312151a%22/><text x=%2250%22 y=%2266%22 font-size=%2258%22 text-anchor=%22middle%22 fill=%22%2335e08a%22 font-family=%22sans-serif%22 font-weight=%22900%22>G</text></svg>">
 <link rel="preconnect" href="https://cdn.jsdelivr.net">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.css">
@@ -12,9 +16,11 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
 <!-- ================================================================
-  AdSense 안내
-  1) Google AdSense 승인을 받은 후 아래 client 값을 본인의 ca-pub-XXXXXXXXXXXXXXXX 로 교체하세요.
+  AdSense 안내 (운영: VORA / WEGODT · https://vorainfo.com)
+  1) Google AdSense 승인을 받은 후 아래 client 값을 AdSense에서 발급받은 ca-pub-XXXXXXXXXXXXXXXX 로 교체하세요.
+     (VORA 운영 AdSense 계정에 이 사이트를 추가한 뒤 해당 게시자 ID를 사용합니다.)
   2) 승인 전에는 비워두면 광고 스크립트가 로드되지 않고 자리표시자만 조용히 숨겨집니다.
+  3) .ad-slot 자리는 광고영역이며, VORA 편집국 심층 리포트·상담 CTA는 광고가 아닌 자체 콘텐츠입니다.
 ================================================================= -->
 <script>window.ADSENSE_CLIENT = ""; /* 예: "ca-pub-1234567890123456" */</script>
 <style>
@@ -29,6 +35,7 @@
     --intl:#ffb443;
     --official:#b98cff;
     --byd:#35e08a;
+    --ai:#ff7ab8;
     --led:#39ff8f;
   }
   *{box-sizing:border-box;}
@@ -38,6 +45,7 @@
     color:var(--text);
     font-family:'Pretendard',-apple-system,BlinkMacSystemFont,sans-serif;
     line-height:1.5;
+    padding-bottom:64px; /* 하단 플로팅 CTA가 가리지 않도록 여유 */
   }
   .mono{font-family:'JetBrains Mono',ui-monospace,monospace;}
   a{color:inherit;}
@@ -51,18 +59,33 @@
   }
   .brand-row{
     max-width:1100px; margin:0 auto;
-    display:flex; align-items:center; justify-content:space-between;
+    display:flex; align-items:center; justify-content:space-between; gap:8px 12px;
     padding:14px 16px 8px;
   }
   .brand{
     display:flex; align-items:center; gap:10px;
-    font-weight:900; font-size:20px; letter-spacing:-0.02em;
+    font-weight:900; font-size:20px; letter-spacing:-0.02em; white-space:nowrap;
   }
   .brand .dot{width:10px;height:10px;border-radius:50%;background:var(--led);
     box-shadow:0 0 8px var(--led), 0 0 2px var(--led); animation:pulse 1.6s infinite;}
   @keyframes pulse{0%,100%{opacity:1;}50%{opacity:.35;}}
   .brand small{color:var(--muted); font-weight:500; font-size:12px;}
-  .updated{font-size:11px; color:var(--muted);}
+  .updated{font-size:11px; color:var(--muted); white-space:nowrap;}
+
+  /* ---------- 헤더 우측 바로가기 (VORA · BYD) ---------- */
+  .head-right{display:flex; align-items:center; gap:10px; flex-wrap:wrap; justify-content:flex-end;}
+  .quick-links{display:flex; align-items:center; gap:6px;}
+  .quick-links a{
+    font-size:11.5px; font-weight:700; text-decoration:none; white-space:nowrap;
+    padding:5px 10px; border-radius:999px; border:1px solid var(--border);
+    background:var(--surface); color:#c7ccd4;
+    transition:border-color .15s ease, color .15s ease, background .15s ease;
+  }
+  .quick-links a:hover{border-color:#3a4453; color:#fff;}
+  .quick-links a.ql-vora{color:var(--intl); border-color:rgba(255,180,67,0.4);}
+  .quick-links a.ql-vora:hover{background:rgba(255,180,67,0.12); color:#ffd28f;}
+  .quick-links a.ql-byd{color:var(--byd); border-color:rgba(53,224,138,0.4);}
+  .quick-links a.ql-byd:hover{background:rgba(53,224,138,0.12); color:#7bf0b6;}
 
   /* ---------- 전광판 티커 (시그니처 요소: 고속도로 VMS 스타일) ---------- */
   .vms{
@@ -100,12 +123,13 @@
   .tab-btn .n{opacity:.6; font-weight:500;}
   .tab-btn.active{color:var(--bg); border-color:transparent;}
   .tab-btn[data-tab="all"].active{background:#c7ccd4;}
+  .tab-btn[data-tab="ai"].active{background:var(--ai); color:#2b0716;}
   .tab-btn[data-tab="domestic"].active{background:var(--domestic); color:#fff;}
   .tab-btn[data-tab="international"].active{background:var(--intl); color:#241600;}
   .tab-btn[data-tab="official"].active{background:var(--official); color:#1c0f33;}
   .tab-btn[data-tab="byd_ev"].active{background:var(--byd); color:#04170c;}
 
-  main{max-width:1100px; margin:0 auto; padding:18px 16px 60px;}
+  main{max-width:1100px; margin:0 auto; padding:18px 16px 30px;}
 
   /* ---------- 광고 슬롯 ---------- */
   .ad-slot{
@@ -115,6 +139,63 @@
     font-family:'JetBrains Mono',monospace; font-size:10px; color:var(--muted);
     letter-spacing:.08em; margin-bottom:6px; text-transform:uppercase;
   }
+
+  /* ---------- VORA 편집국 심층 리포트 (vorainfo.com 콜라보) ---------- */
+  .vora-report{
+    margin:16px 0 4px; padding:18px 18px 16px; border-radius:14px;
+    background:linear-gradient(180deg, rgba(255,180,67,0.10), rgba(255,180,67,0.03) 60%, transparent);
+    border:1px solid rgba(255,180,67,0.30);
+  }
+  .section-head{display:flex; align-items:baseline; justify-content:space-between; gap:10px; flex-wrap:wrap;}
+  .section-head h2{margin:0; font-size:18px; font-weight:900; letter-spacing:-0.02em; display:flex; align-items:center; gap:8px; flex-wrap:wrap;}
+  .vora-mark{
+    font-family:'JetBrains Mono',monospace; font-size:11px; font-weight:700; letter-spacing:.06em;
+    background:var(--intl); color:#241600; padding:2px 8px; border-radius:4px;
+  }
+  .section-head .more{font-size:12px; color:var(--intl); text-decoration:none; font-weight:600; white-space:nowrap;}
+  .section-head .more:hover{text-decoration:underline;}
+  .section-sub{margin:8px 0 0; font-size:12.5px; color:var(--muted);}
+  .vora-grid{display:grid; grid-template-columns:repeat(auto-fill,minmax(240px,1fr)); gap:12px; margin-top:14px;}
+  .vora-card{
+    display:flex; flex-direction:column; gap:8px; text-decoration:none;
+    background:var(--surface); border:1px solid var(--border); border-radius:10px; padding:14px;
+    transition:transform .15s ease, border-color .15s ease;
+  }
+  .vora-card:hover{transform:translateY(-2px); border-color:rgba(255,180,67,0.55);}
+  .vora-tag{
+    align-self:flex-start; font-family:'JetBrains Mono',monospace; font-size:10px; font-weight:700;
+    padding:2px 8px; border-radius:4px; letter-spacing:.04em;
+  }
+  .vora-tag.ai{background:rgba(255,122,184,0.15); color:var(--ai);}
+  .vora-tag.car{background:rgba(47,125,250,0.15); color:var(--domestic);}
+  .vora-tag.ins{background:rgba(185,140,255,0.15); color:var(--official);}
+  .vora-card h3{margin:0; font-size:15px; line-height:1.42; font-weight:700; letter-spacing:-0.01em; color:var(--text);}
+  .vora-card p{margin:0; font-size:12.5px; color:var(--muted); line-height:1.5;
+    display:-webkit-box; -webkit-line-clamp:3; -webkit-box-orient:vertical; overflow:hidden;}
+  .vora-more{margin-top:auto; font-size:11.5px; color:var(--intl); font-weight:700;}
+
+  /* ---------- 리드 수집 CTA (인라인 배너) ---------- */
+  .lead-cta{margin:22px 0 4px; padding:16px 16px 14px; border-radius:14px; background:var(--surface-2); border:1px solid var(--border);}
+  .lead-cta h2{margin:0; font-size:16px; font-weight:900; letter-spacing:-0.02em;}
+  .lead-cta .cta-sub{margin:6px 0 0; font-size:12.5px; color:var(--muted);}
+  .cta-grid{display:grid; grid-template-columns:repeat(auto-fill,minmax(260px,1fr)); gap:10px; margin-top:12px;}
+  .cta-card{
+    display:flex; align-items:center; gap:10px; text-decoration:none;
+    padding:13px 14px; border-radius:10px; border:1px solid var(--border); background:var(--surface);
+    transition:transform .15s ease, border-color .15s ease;
+  }
+  .cta-card:hover{transform:translateY(-2px);}
+  .cta-card .ico{font-size:22px; line-height:1; flex:0 0 auto;}
+  .cta-card .txt{display:flex; flex-direction:column; gap:2px; min-width:0;}
+  .cta-card b{font-size:13.5px; font-weight:800; color:var(--text); letter-spacing:-0.01em;}
+  .cta-card small{font-size:11.5px; color:var(--muted); line-height:1.4;}
+  .cta-card .arrow{margin-left:auto; font-size:16px; color:var(--muted); flex:0 0 auto;}
+  .cta-card.byd{border-color:rgba(53,224,138,0.4); background:linear-gradient(135deg, rgba(53,224,138,0.10), rgba(53,224,138,0.02));}
+  .cta-card.byd b, .cta-card.byd .arrow{color:var(--byd);}
+  .cta-card.ins{border-color:rgba(185,140,255,0.35);}
+  .cta-card.ins b{color:#d3b9ff;}
+  .cta-card.ai{border-color:rgba(255,122,184,0.35);}
+  .cta-card.ai b{color:#ffa4cc;}
 
   /* ---------- 카드 그리드 ---------- */
   .grid{display:grid; grid-template-columns:repeat(auto-fill,minmax(280px,1fr)); gap:14px; margin-top:16px;}
@@ -127,6 +208,7 @@
   .card.cat-domestic{border-left-color:var(--domestic);}
   .card.cat-international{border-left-color:var(--intl);}
   .card.cat-official{border-left-color:var(--official);}
+  .card.cat-ai{border-left-color:var(--ai);}
   .card-meta{display:flex; align-items:center; justify-content:space-between; gap:8px;}
   .badge{
     font-family:'JetBrains Mono',monospace; font-size:10px; font-weight:700; padding:2px 8px;
@@ -135,6 +217,7 @@
   .badge.domestic{background:rgba(47,125,250,0.15); color:var(--domestic);}
   .badge.international{background:rgba(255,180,67,0.15); color:var(--intl);}
   .badge.official{background:rgba(185,140,255,0.15); color:var(--official);}
+  .badge.ai{background:rgba(255,122,184,0.15); color:var(--ai);}
   .badge.byd{background:rgba(53,224,138,0.15); color:var(--byd); margin-left:6px;}
   .card-time{font-family:'JetBrains Mono',monospace; font-size:10px; color:var(--muted);}
   .card h3{margin:0; font-size:15.5px; line-height:1.4; font-weight:700; letter-spacing:-0.01em;}
@@ -145,12 +228,42 @@
 
   .empty{color:var(--muted); font-size:13px; padding:40px 0; text-align:center;}
 
-  footer{border-top:1px solid var(--border); margin-top:40px; padding:26px 16px 60px; color:var(--muted); font-size:12px;}
+  footer{border-top:1px solid var(--border); margin-top:40px; padding:26px 16px 40px; color:var(--muted); font-size:12px;}
   footer .flinks{max-width:1100px; margin:0 auto; display:flex; gap:16px; flex-wrap:wrap;}
+  footer .flinks a{text-decoration:none;}
+  footer .flinks a:hover{color:#dfe3e9; text-decoration:underline;}
   footer .fcopy{max-width:1100px; margin:14px auto 0; opacity:.7;}
+
+  /* ---------- 하단 플로팅 리드 CTA ---------- */
+  .float-cta{
+    position:fixed; left:0; right:0; bottom:0; z-index:60;
+    display:flex; align-items:center; gap:8px; justify-content:center; flex-wrap:wrap;
+    padding:10px 12px calc(10px + env(safe-area-inset-bottom));
+    background:rgba(15,18,22,0.94); backdrop-filter:blur(8px);
+    border-top:1px solid var(--border);
+  }
+  .float-cta a{
+    text-decoration:none; font-size:12px; font-weight:800; padding:8px 13px; border-radius:999px;
+    border:1px solid var(--border); color:#dfe3e9; background:var(--surface); white-space:nowrap;
+  }
+  .float-cta a.f-byd{background:var(--byd); color:#04170c; border-color:transparent;}
+  .float-cta a.f-ins{border-color:rgba(185,140,255,0.45); color:#d3b9ff;}
+  .float-cta .f-note{font-size:11px; color:var(--muted); margin-right:2px;}
+  .float-cta .f-close{
+    background:transparent; border:none; color:var(--muted); font-size:16px; cursor:pointer;
+    padding:4px 8px; line-height:1;
+  }
+  .float-cta.hidden{display:none;}
 
   @media (min-width:760px){
     .grid{grid-template-columns:repeat(3,1fr);}
+  }
+  @media (max-width:640px){
+    .brand-row{flex-wrap:wrap;}
+    .brand{font-size:18px;}
+    .brand small{display:none;}
+    .head-right{width:100%; justify-content:space-between;}
+    .float-cta .f-note{display:none;}
   }
 </style>
 </head>
@@ -159,13 +272,20 @@
 <header class="site">
   <div class="brand-row">
     <div class="brand"><span class="dot"></span>오토그리드 <small>AUTOGRID · 실시간 자동차 뉴스 모음</small></div>
-    <div class="updated mono" id="updatedAt">업데이트 확인 중…</div>
+    <div class="head-right">
+      <nav class="quick-links" aria-label="바로가기">
+        <a class="ql-vora" href="https://vorainfo.com/?utm_source=autogrid&utm_medium=header&utm_campaign=collab" target="_blank" rel="noopener">VORA 뉴스</a>
+        <a class="ql-byd" href="https://byd.vorainfo.com/?utm_source=autogrid&utm_medium=header&utm_campaign=lead" target="_blank" rel="noopener">🚗 BYD 시승·견적</a>
+      </nav>
+      <div class="updated mono" id="updatedAt">업데이트 확인 중…</div>
+    </div>
   </div>
   <div class="vms" aria-label="BYD 및 전기차 속보 전광판">
     <div class="vms-track" id="vmsTrack"><span>불러오는 중…</span></div>
   </div>
   <nav class="tabs">
     <button class="tab-btn active" data-tab="all">전체 <span class="n" id="cnt-all">-</span></button>
+    <button class="tab-btn" data-tab="ai">🤖 AI·테크 <span class="n" id="cnt-ai">-</span></button>
     <button class="tab-btn" data-tab="domestic">국내 <span class="n" id="cnt-domestic">-</span></button>
     <button class="tab-btn" data-tab="international">해외 <span class="n" id="cnt-international">-</span></button>
     <button class="tab-btn" data-tab="official">공식·안전정보 <span class="n" id="cnt-official">-</span></button>
@@ -180,7 +300,74 @@
     <ins class="adsbygoogle" style="display:block" data-ad-format="auto" data-full-width-responsive="true"></ins>
   </div>
 
+  <!-- VORA 편집국 심층 리포트 (vorainfo.com 콜라보) -->
+  <section class="vora-report" aria-labelledby="voraReportTitle">
+    <div class="section-head">
+      <h2 id="voraReportTitle"><span class="vora-mark">VORA</span> 편집국 심층 리포트</h2>
+      <a class="more" href="https://vorainfo.com/?utm_source=autogrid&utm_medium=section&utm_campaign=vora_report" target="_blank" rel="noopener">vorainfo.com 전체 기사 →</a>
+    </div>
+    <p class="section-sub">오토그리드와 콜라보하는 정보 미디어 <b>VORA</b>가 공식 자료와 출처를 기준으로 정리한 심층 분석입니다.</p>
+    <div class="vora-grid">
+      <a class="vora-card" href="https://vorainfo.com/ai-models-december-2026-guide/?utm_source=autogrid&utm_medium=card&utm_campaign=vora_report" target="_blank" rel="noopener">
+        <span class="vora-tag ai">AI·테크</span>
+        <h3>12월 AI 신모델 총정리 — 클로드 오푸스 5.6·GPT-6.3 아스트라·제미나이 헬륨·키미 K3.2, 2027년 업무 활용 기준</h3>
+        <p>12월 셋째·넷째 주에 잇달아 나온 신모델의 공식 발표 수치와 요금·안전장치, 업무에서 무엇을 고르고 조심할지 정리했습니다.</p>
+        <span class="vora-more">심층 리포트 읽기 →</span>
+      </a>
+      <a class="vora-card" href="https://vorainfo.com/ev-acquisition-tax-2027/?utm_source=autogrid&utm_medium=card&utm_campaign=vora_report" target="_blank" rel="noopener">
+        <span class="vora-tag car">자동차</span>
+        <h3>전기차 취득세 140만원 감면 12월 31일까지 — 내년 90만원안은 본회의 미처리, 차값별 차이 계산</h3>
+        <p>2026년 12월 31일 취득분까지 적용되는 감면액과 차값별 납부액 예시, 통행료 할인 변경까지 연말 출고 전에 확인할 내용입니다.</p>
+        <span class="vora-more">심층 리포트 읽기 →</span>
+      </a>
+      <a class="vora-card" href="https://vorainfo.com/2027-%EC%A0%84%EA%B8%B0%EC%B0%A8-%EB%B3%B4%EC%A1%B0%EA%B8%88-43%EB%A7%8C%EB%8C%80-5000%EB%A7%8C%EC%9B%90/?utm_source=autogrid&utm_medium=card&utm_campaign=vora_report" target="_blank" rel="noopener">
+        <span class="vora-tag car">자동차</span>
+        <h3>2027 전기차 보조금 43만대 확정 — 국비 100% 기준 5,000만원 미만, 12월 출고와 1월 출고 판단법</h3>
+        <p>2027년 전기차 보조금 43만대·2조 1,403억원 확정 내용과 국비 100% 기준, 12월·1월 출고 판단법을 정리했습니다.</p>
+        <span class="vora-more">심층 리포트 읽기 →</span>
+      </a>
+      <a class="vora-card" href="https://vorainfo.com/%EC%8B%A4%EC%86%90%EB%B3%B4%ED%97%98-5%EC%84%B8%EB%8C%80-%EC%A0%84%ED%99%98-%ED%95%A0%EC%9D%B8-2027-5%EC%9B%94/?utm_source=autogrid&utm_medium=card&utm_campaign=vora_report" target="_blank" rel="noopener">
+        <span class="vora-tag ins">보험·실손</span>
+        <h3>1·2세대 실손보험 5세대 전환 할인 총정리 — 2027년 5월 22일 마감 전 따져볼 것</h3>
+        <p>2013년 3월 이전 가입한 1·2세대 실손의 5세대 전환 할인(3년간 50%)과 철회 기한, 할인이 끊기는 조건까지 숫자로 비교했습니다.</p>
+        <span class="vora-more">심층 리포트 읽기 →</span>
+      </a>
+    </div>
+  </section>
+
   <section id="feed" class="grid"></section>
+
+  <!-- 고객 리드 수집 CTA (인라인 배너) -->
+  <section class="lead-cta" aria-label="무료 상담 및 신청">
+    <h2>🚀 지금 바로 이어지는 무료 상담 · 신청</h2>
+    <p class="cta-sub">오토그리드와 VORA가 운영하는 실제 상담 창구로 연결됩니다. (새 창 열림)</p>
+    <div class="cta-grid">
+      <a class="cta-card byd" href="https://byd.vorainfo.com/?utm_source=autogrid&utm_medium=banner&utm_campaign=lead" target="_blank" rel="noopener">
+        <span class="ico">🚗</span>
+        <span class="txt">
+          <b>BYD 전기차 시승 · 실시간 견적 신청</b>
+          <small>대구 BYD 전시장 · 돌핀·씨라이언 등 시승 예약과 실시간 견적</small>
+        </span>
+        <span class="arrow">→</span>
+      </a>
+      <a class="cta-card ins" href="https://vorainfo.com/%EB%AC%B8%EC%9D%98/?utm_source=autogrid&utm_medium=banner&utm_campaign=insurance" target="_blank" rel="noopener">
+        <span class="ico">🛡️</span>
+        <span class="txt">
+          <b>자동차보험 · 실손 전환 무료 보장 점검</b>
+          <small>VORA 문의 페이지 접수 · 영업일 기준 순차 답변</small>
+        </span>
+        <span class="arrow">→</span>
+      </a>
+      <a class="cta-card ai" href="https://vorainfo.com/%EB%AC%B8%EC%9D%98/?utm_source=autogrid&utm_medium=banner&utm_campaign=ai" target="_blank" rel="noopener">
+        <span class="ico">🤖</span>
+        <span class="txt">
+          <b>AI 업무 자동화 · 맞춤 구축 상담</b>
+          <small>생성형 AI·업무 자동화 도입 상담 · VORA 문의 페이지</small>
+        </span>
+        <span class="arrow">→</span>
+      </a>
+    </div>
+  </section>
 
   <!-- 피드 중간 광고 -->
   <div class="ad-slot" id="adMid">
@@ -197,9 +384,19 @@
     <a href="sources.html">정보 출처</a>
     <a href="privacy.html">개인정보처리방침</a>
     <a href="contact.html">문의하기</a>
+    <a href="https://vorainfo.com/?utm_source=autogrid&utm_medium=footer&utm_campaign=collab" target="_blank" rel="noopener">VORA (vorainfo.com)</a>
+    <a href="https://byd.vorainfo.com/?utm_source=autogrid&utm_medium=footer&utm_campaign=lead" target="_blank" rel="noopener">BYD 시승·견적</a>
   </div>
-  <div class="fcopy">본 사이트는 각 매체의 제목과 요약, 원문 링크를 안내하는 뉴스 큐레이션 서비스입니다. 모든 저작권은 원 저작권자에게 있으며, 기사 전문은 원문 링크를 통해 확인하실 수 있습니다.</div>
+  <div class="fcopy">본 사이트는 각 매체의 제목과 요약, 원문 링크를 안내하는 뉴스 큐레이션 서비스입니다. 모든 저작권은 원 저작권자에게 있으며, 기사 전문은 원문 링크를 통해 확인하실 수 있습니다. 오토그리드는 VORA(운영: WEGODT · vorainfo.com)가 운영합니다.</div>
 </footer>
+
+<!-- 하단 플로팅 리드 CTA -->
+<div class="float-cta" id="floatCta" role="complementary" aria-label="빠른 상담">
+  <span class="f-note">무료 상담 →</span>
+  <a class="f-byd" href="https://byd.vorainfo.com/?utm_source=autogrid&utm_medium=floating&utm_campaign=lead" target="_blank" rel="noopener">🚗 BYD 시승·견적</a>
+  <a class="f-ins" href="https://vorainfo.com/%EB%AC%B8%EC%9D%98/?utm_source=autogrid&utm_medium=floating&utm_campaign=insurance" target="_blank" rel="noopener">🛡️ 무료 보장 점검</a>
+  <button class="f-close" type="button" aria-label="플로팅 상담 바 닫기" title="닫기">✕</button>
+</div>
 
 <script>
   // -------- AdSense 로더 (client id가 채워졌을 때만 스크립트를 삽입) --------
@@ -219,7 +416,18 @@
     }
   })();
 
-  const CATEGORY_LABEL = {domestic:'국내', international:'해외', official:'공식·안전'};
+  // -------- 하단 플로팅 CTA 닫기 --------
+  (function(){
+    var bar = document.getElementById('floatCta');
+    var btn = bar && bar.querySelector('.f-close');
+    if(!bar || !btn) return;
+    btn.addEventListener('click', function(){
+      bar.classList.add('hidden');
+      document.body.style.paddingBottom = '0';
+    });
+  })();
+
+  const CATEGORY_LABEL = {ai:'AI·테크', domestic:'국내', international:'해외', official:'공식·안전'};
 
   function timeAgo(iso){
     const d = new Date(iso);
@@ -248,6 +456,17 @@
     </a>`;
   }
 
+  // 전체 탭: 카테고리별 중복 기사(예: 같은 기사가 국내와 AI·테크에 동시 노출)를 링크 기준으로 한 번만 표시
+  function allItems(data){
+    const merged = [...(data.domestic || []), ...(data.ai || []), ...(data.international || []), ...(data.official || [])]
+      .sort((a,b)=> new Date(b.published) - new Date(a.published));
+    const seen = new Set();
+    return merged.filter(it => {
+      if (seen.has(it.link)) return false;
+      seen.add(it.link); return true;
+    });
+  }
+
   let DATA = null;
   let currentTab = 'all';
 
@@ -258,8 +477,7 @@
     if (!DATA) { feed.innerHTML = '<div class="empty">뉴스를 불러오지 못했습니다. 잠시 후 다시 시도해주세요.</div>'; return; }
 
     if (currentTab === 'all') {
-      items = [...DATA.domestic, ...DATA.international, ...(DATA.official || [])]
-        .sort((a,b)=> new Date(b.published) - new Date(a.published));
+      items = allItems(DATA);
     } else {
       items = DATA[currentTab] || [];
     }
@@ -289,7 +507,8 @@
     .then(r => r.json())
     .then(data => {
       DATA = data;
-      document.getElementById('cnt-all').textContent = data.domestic.length + data.international.length + (data.official ? data.official.length : 0);
+      document.getElementById('cnt-all').textContent = allItems(data).length;
+      document.getElementById('cnt-ai').textContent = data.ai ? data.ai.length : 0;
       document.getElementById('cnt-domestic').textContent = data.domestic.length;
       document.getElementById('cnt-international').textContent = data.international.length;
       document.getElementById('cnt-official').textContent = data.official ? data.official.length : 0;

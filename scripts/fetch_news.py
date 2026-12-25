@@ -38,6 +38,11 @@ FEEDS = [
      "source": "구글뉴스-IIHS", "category": "official"},
     {"url": "https://news.google.com/rss/search?q=Euro%20NCAP&hl=en-US&gl=US&ceid=US:en",
      "source": "구글뉴스-EuroNCAP", "category": "official"},
+    # AI·자율주행·모빌리티 AI / 생성형 AI 업무 자동화 (AI·테크 탭)
+    {"url": "https://news.google.com/rss/search?q=AI%20%EC%9E%90%EB%8F%99%EC%B0%A8%20%EC%9E%90%EC%9C%A8%EC%A3%BC%ED%96%89&hl=ko&gl=KR&ceid=KR:ko",
+     "source": "구글뉴스-AI자율주행", "category": "ai"},
+    {"url": "https://news.google.com/rss/search?q=%EC%83%9D%EC%84%B1%ED%98%95%20AI%20%EC%97%85%EB%AC%B4%20%EC%9E%90%EB%8F%99%ED%99%94&hl=ko&gl=KR&ceid=KR:ko",
+     "source": "구글뉴스-생성형AI", "category": "ai"},
 ]
 
 MAX_ITEMS_PER_CATEGORY = 60
@@ -106,10 +111,12 @@ def fetch_feed(feed_conf):
     return items
 
 def dedupe(items):
+    # 같은 기사가 AI·테크처럼 별도 카테고리 피드에도 걸릴 수 있으므로 (카테고리, 링크) 기준으로 중복 제거
     seen, result = set(), []
     for it in items:
-        if it["link"] in seen: continue
-        seen.add(it["link"]); result.append(it)
+        key = (it["category"], it["link"])
+        if key in seen: continue
+        seen.add(key); result.append(it)
     return result
 
 def main():
@@ -123,21 +130,28 @@ def main():
     domestic = [it for it in all_items if it["category"] == "domestic"][:MAX_ITEMS_PER_CATEGORY]
     international = [it for it in all_items if it["category"] == "international"][:MAX_ITEMS_PER_CATEGORY]
     official = [it for it in all_items if it["category"] == "official"][:MAX_ITEMS_PER_CATEGORY]
-    byd_ev = [it for it in all_items if it["byd_ev"]][:MAX_ITEMS_PER_CATEGORY]
+    ai = [it for it in all_items if it["category"] == "ai"][:MAX_ITEMS_PER_CATEGORY]
 
-    for group in (domestic, international, official, byd_ev):
+    # byd_ev는 여러 카테고리에 중복 등장할 수 있어 링크 기준으로 다시 한 번 중복 제거
+    byd_ev, seen_byd = [], set()
+    for it in all_items:
+        if not it["byd_ev"] or it["link"] in seen_byd: continue
+        seen_byd.add(it["link"]); byd_ev.append(it)
+    byd_ev = byd_ev[:MAX_ITEMS_PER_CATEGORY]
+
+    for group in (domestic, international, official, ai, byd_ev):
         for it in group: it.pop("published_ts", None)
 
     output = {
         "generated_at": datetime.now(timezone.utc).isoformat(),
-        "counts": {"domestic": len(domestic), "international": len(international), "official": len(official), "byd_ev": len(byd_ev)},
-        "domestic": domestic, "international": international, "official": official, "byd_ev": byd_ev,
+        "counts": {"domestic": len(domestic), "international": len(international), "official": len(official), "byd_ev": len(byd_ev), "ai": len(ai)},
+        "domestic": domestic, "international": international, "official": official, "byd_ev": byd_ev, "ai": ai,
     }
 
     os.makedirs("data", exist_ok=True)
     with open("data/news.json", "w", encoding="utf-8") as f:
         json.dump(output, f, ensure_ascii=False, indent=2)
-    print(f"Saved {len(domestic)} domestic / {len(international)} international / {len(official)} official / {len(byd_ev)} byd_ev items")
+    print(f"Saved {len(domestic)} domestic / {len(international)} international / {len(official)} official / {len(byd_ev)} byd_ev / {len(ai)} ai items")
 
 if __name__ == "__main__":
     main()
