@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T05:53:45.825649+00:00",
+  "generated_at": "2026-12-25T06:00:15.049692+00:00",
   "counts": {
     "domestic": 60,
     "international": 60,
@@ -207,6 +207,16 @@
       "category": "domestic",
       "published": "2026-12-25T03:08:04+00:00",
       "byd_ev": false
+    },
+    {
+      "title": "90% 충전해도 계기판엔 100%, 재규어 I-PACE 배터리 충전 영구 제한",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE02U25LTkVIYlpKLTNPb0VnVlpKLXZySDl4SGNVOFlKcHViNTZ4YXE1RGNocjJaWTEtSjl3aXMyMEFISmxmUDM5Z3dwVnM?oc=5",
+      "summary": "90% 충전해도 계기판엔 100%, 재규어 I-PACE 배터리 충전 영구 제한 다나와 자동차",
+      "source": "다나와 자동차",
+      "domain": "news.google.com",
+      "category": "domestic",
+      "published": "2026-12-25T03:08:04+00:00",
+      "byd_ev": true
     },
     {
       "title": "'자동차를 사도 구독해야 달린다' 테슬라 사이버캡 개인 판매 시작",
@@ -597,16 +607,6 @@
       "category": "domestic",
       "published": "2026-12-24T22:27:04+00:00",
       "byd_ev": true
-    },
-    {
-      "title": "더 뉴 G70(IK) F/L 종합정보",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9JY29GNlhDM05ZZVNQMno3NWVVd0t6cEY1T0pHRk10QkQyUmxCX3F6Qi00MlRwN1psVkgtVURscUZDclpMOWR2SGJFbHpZZjdrT0hvakc4ZTE?oc=5",
-      "summary": "더 뉴 G70(IK) F/L 종합정보 다나와 자동차",
-      "source": "다나와 자동차",
-      "domain": "news.google.com",
-      "category": "domestic",
-      "published": "2026-12-24T22:25:55+00:00",
-      "byd_ev": false
     }
   ],
   "international": [
@@ -1303,36 +1303,6 @@
       "byd_ev": false
     },
     {
-      "title": "국토부, 배터리 수명 및 친환경 성능 국제 기준 논의...미국과 EU 등 주요국 참여",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1Tb3pZTVN0elpTTWFsZkpkWEY4aTBPckZDejlLalNkUE9sU0MteWtJd2J3b2FMS1gxNVE3NjU1NVY5YUV1c3BWLWcwVVRJTzdlNDFxRGxvWjEwd1IzbFctTU05d0NFQk5hbldkTFVZdw?oc=5",
-      "summary": "국토부, 배터리 수명 및 친환경 성능 국제 기준 논의...미국과 EU 등 주요국 참여 다나와 자동차",
-      "source": "다나와 자동차",
-      "domain": "news.google.com",
-      "category": "official",
-      "published": "2026-12-24T17:44:26+00:00",
-      "byd_ev": true
-    },
-    {
-      "title": "'터지지 않는 조수석 에어백' 아우디, 미국에서 17개 차종 리콜",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE05bnJTYXdJS2lkOHpKQWxuT2tLSGZCWkdYU0tLVTNPZEpVUEJTX2loQm4zMTNMZFRpOWlEWWZLRHpUVlp2SjZUYVMwekMxT2lYNF9DMVNvVW85NEY3dXc?oc=5",
-      "summary": "'터지지 않는 조수석 에어백' 아우디, 미국에서 17개 차종 리콜 다나와 자동차",
-      "source": "다나와 자동차",
-      "domain": "news.google.com",
-      "category": "official",
-      "published": "2026-12-24T17:16:18+00:00",
-      "byd_ev": false
-    },
-    {
-      "title": "현대차·기아 포함 53만대 리콜 '시동꺼짐·안전벨트 결함' 확인",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5LSENjeXlTS0lVSHZnQ1lTRHVfXzYzd1dkc3dpTDdZd0p2NnIzR3hlUU5uQzFnYXlWcm1iRDFnTi1hZzdNbzhDSDRpUThnYUtuZ3ZIQWFTRC03QjBaVFByVnRwcmowQ0ZMRkhRcjR0OVN4cTlYc1E?oc=5",
-      "summary": "현대차·기아 포함 53만대 리콜 '시동꺼짐·안전벨트 결함' 확인 다나와 자동차",
-      "source": "다나와 자동차",
-      "domain": "news.google.com",
-      "category": "official",
-      "published": "2026-12-24T17:12:31+00:00",
-      "byd_ev": false
-    },
-    {
       "title": "Nissan Recall 2026: List by Model, Year and Code",
       "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE00OUVhNEZmYXNJajBkWk1xUTdjSkdjLUVmMlFYTW1wM3Vma2p3SmNqX1dpQU5ScXNBV2VQQ1QtWGRONHFPbzQ4WGVEZXFSTmZ5TFpRcGc5R1A2VmhFMF9mYQ?oc=5",
       "summary": "Nissan Recall 2026: List by Model, Year and Code Digital Boom",
@@ -1340,36 +1310,6 @@
       "domain": "news.google.com",
       "category": "official",
       "published": "2026-12-24T16:50:22+00:00",
-      "byd_ev": false
-    },
-    {
-      "title": "투싼도 토레스도…국내외 덮친 계기판 리콜 사태",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE02LVBqNE1zUG16X0FRSUZnMk5fWnhIZlY4ZmhEd2N0SVRPNER3Nl9sMjdsaDl2UnNteGdGYlRtclJKWFBUQkl0RXl1Ykc0UGFLVTVnZVRjSmFFU2JzcGc?oc=5",
-      "summary": "투싼도 토레스도…국내외 덮친 계기판 리콜 사태 다나와 자동차",
-      "source": "다나와 자동차",
-      "domain": "news.google.com",
-      "category": "official",
-      "published": "2026-12-24T16:30:01+00:00",
-      "byd_ev": false
-    },
-    {
-      "title": "계기판 결함, 토요타 캠리 50만 대 규모 리콜 실시",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOUmdLeFZLNS1YdFI3UTBoZVdNQmgxbGhIOFVVa3ItSWlBQjRORTNyd0JuLXlpQ1NSUmY2MkdVR0FodHQ0ZW9teUVySzJoSFpwTHJzTmpMYlo3XzRWdWJCSVRxbURwRkM2NW9ialpGdFYzMGpZREwxcUtpQW1veXZhMEpWb0haTTctNnY3TUJFSjlkcUwwQmhEQzB2QnltN0FSdFd3?oc=5",
-      "summary": "계기판 결함, 토요타 캠리 50만 대 규모 리콜 실시 다나와 자동차",
-      "source": "다나와 자동차",
-      "domain": "news.google.com",
-      "category": "official",
-      "published": "2026-12-24T16:13:00+00:00",
-      "byd_ev": false
-    },
-    {
-      "title": "미국에서 인피니티의 판매량이 증가하고 있다",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5TOTVxSndndHZ0MDNzMjZuREFlY3lzTE9PSFAtUFQ4NFlmdjJnUkFValRIam9uUVROVVpCalhnX2k2eklQdjZsekpKX1FqMFhVeFNldmNVWEtnVkN1VHc?oc=5",
-      "summary": "미국에서 인피니티의 판매량이 증가하고 있다 다나와 자동차",
-      "source": "다나와 자동차",
-      "domain": "news.google.com",
-      "category": "official",
-      "published": "2026-12-24T15:39:10+00:00",
       "byd_ev": false
     },
     {
@@ -1393,14 +1333,14 @@
       "byd_ev": false
     },
     {
-      "title": "테슬라 사이버트럭 또 리콜, 이번에는 '바퀴 이탈' 위험",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBQVU9XeGZ5TnBFVnRrbXd6YUtRR3ZIRjdETmZfeDZLSTB5a0V4c2JyYkw2aXNlRmtWSWNJZEtPbVRvbTYzQ3pLdXBJLWtjUGFucjA4bllGdGQzczRFbVE?oc=5",
-      "summary": "테슬라 사이버트럭 또 리콜, 이번에는 '바퀴 이탈' 위험 다나와 자동차",
-      "source": "다나와 자동차",
+      "title": "베트남에서 판매된 혼다 차량 1,300대 이상이 에어백 결함 가능성으로 인해 리콜되고 있습니다.",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPLW5lVGNlLWxzNXpyczZnNHZOX2FXWWZLTTU3RkJ4TWNuanhJNTlNdnE1VDlqdGktamw0TE0xTktCbHViaE0tdTRublliMk5FeTRqY3FJRW9aSGNiQ0RienlYS18zbms0enE1M05WSUR3VktZVTh5bGZPWHBRQUwzb3pVeENkS1RPVTd0RXpXZUZyUThfRWpFYm5VMXdJQQ?oc=5",
+      "summary": "베트남에서 판매된 혼다 차량 1,300대 이상이 에어백 결함 가능성으로 인해 리콜되고 있습니다. Vietnam.vn",
+      "source": "Vietnam.vn",
       "domain": "news.google.com",
       "category": "official",
-      "published": "2026-12-24T14:28:19+00:00",
-      "byd_ev": true
+      "published": "2026-12-24T14:09:36+00:00",
+      "byd_ev": false
     },
     {
       "title": "MINI Recall: 106,405 US Cars, Display Software Flaw",
@@ -1433,16 +1373,6 @@
       "byd_ev": false
     },
     {
-      "title": "국토교통부, 2024년 신차 실내공기질 조사 결과 발표... 지프 랭글러루비콘 부적합",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9mVS1fdGl5eS1rNUJnZUtJWFhfVm5zZ3VHSWpxWEZBdENBUWNoVnlyWmV2VEt0bnNKN0dSV1NtQjIxVXdfMmJHX2RIVEpuY2h1UXFYWGxFNXVpMGtjYjlZQ01B?oc=5",
-      "summary": "국토교통부, 2024년 신차 실내공기질 조사 결과 발표... 지프 랭글러루비콘 부적합 다나와 자동차",
-      "source": "다나와 자동차",
-      "domain": "news.google.com",
-      "category": "official",
-      "published": "2026-12-24T12:56:12+00:00",
-      "byd_ev": false
-    },
-    {
       "title": "Land Rover Recalls 15,107 Range Rovers Over Weak Rear Toe Links",
       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQeHNTNVhZQWp4bzFDbnRuX2FmdENzVWZXTzB3MnRseVJkQk4zMTZrQk4wem9MYVV2RnN5Q0x5S3o0NDF5d2l4R0FWVmRyWXdycHZsclRKSFZJRU44UDUwcnlDYmhQRU8xZE5zRFUyUk9pcjl3ZW1GUHpRdWRoY0VWc0ZfN3M2T0tYNk9sVHBKNTlPQXBZbkdyU3BzRUp0czNGc2JIWXJPSlRmdUZpVV9EdmNYWmpra2NrRnNvUGNpVHBkYzdBRjNr?oc=5",
       "summary": "Land Rover Recalls 15,107 Range Rovers Over Weak Rear Toe Links Autoguide.com",
@@ -1453,23 +1383,13 @@
       "byd_ev": false
     },
     {
-      "title": "중국차, 2025년 세계 판매량서 일본 첫 추월… BYD·지리 약진 속 혼다·닛산 고전",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE92OXlUSWhYZkZWNHBOekVqd1lPbjhFcHdmbldKbC1hZ3hFdHplTUk2UHlXSXFNLVIxMFRadGFXYkhkOENLX1loXzlvX0UyYVVyalkxTjAxOExUeElFV2lhNEN3?oc=5",
-      "summary": "중국차, 2025년 세계 판매량서 일본 첫 추월… BYD·지리 약진 속 혼다·닛산 고전 다나와 자동차",
+      "title": "폭스바겐 티구안, 월간 판매량 역대 최고치 기록",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5obFdmMEpwM2NFNXdEWVJLMGNJemg5U2RkMGowVy0tTVZ5YTdwbGFmamx3dTVKUGdhTkFUM2N2anM3YV9BQzdvWFJkT3lXTnVQZGN4N2o4c0EwMEd0c3c?oc=5",
+      "summary": "폭스바겐 티구안, 월간 판매량 역대 최고치 기록 다나와 자동차",
       "source": "다나와 자동차",
       "domain": "news.google.com",
       "category": "official",
-      "published": "2026-12-24T12:00:17+00:00",
-      "byd_ev": true
-    },
-    {
-      "title": "[김필수 칼럼] 현대차그룹 위기, 24만대 강제 리콜..해결책은?",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9MTmRoVUE2VVJOa0VwNFVHaEdDaDV5LW9Hc0J0OTN0ZTY2WllVblZkcFFSeE5EdUhVSERpT2lrbk5TUExBMEtQNzc0OTJYRW94b0pqM21IdFR1NGJNT3c?oc=5",
-      "summary": "[김필수 칼럼] 현대차그룹 위기, 24만대 강제 리콜..해결책은? 다나와 자동차",
-      "source": "다나와 자동차",
-      "domain": "news.google.com",
-      "category": "official",
-      "published": "2026-12-24T09:43:40+00:00",
+      "published": "2026-12-24T12:19:27+00:00",
       "byd_ev": false
     },
     {
@@ -1503,16 +1423,6 @@
       "byd_ev": false
     },
     {
-      "title": "판 차보다 더 많은 리콜 포드, 연간 150건 신기록 이번에는 안전벨트",
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5OcTdseDVGbGtpbGctNEQzRmZweFVSRWxPdGlpRG5RT2FHS3NUVXUxOUFzMW1nQXhka2pyU3pMMmpuSEV0WWxzQXN3dzY?oc=5",
-      "summary": "판 차보다 더 많은 리콜 포드, 연간 150건 신기록 이번에는 안전벨트 다나와 자동차",
-      "source": "다나와 자동차",
-      "domain": "news.google.com",
-      "category": "official",
-      "published": "2026-12-24T08:06:30+00:00",
-      "byd_ev": false
-    },
-    {
       "title": "Volvo says touchscreens take 18 seconds of every driving hour",
       "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9aVk9kMEpkdGNmbDlnQW9ZaVpaMVQtXzlxdWtyOUcwc281RUFlT0R4NFM5a280ZDVKSjRmaFc1Y20tT0ZyNjhRM1g3ZnBmNTExMURkOEY5S2VMMmRaN0R3d1hVaGxnV2ZRODN1bFdjZUlIcDEwN0pSV0MwZw?oc=5",
       "summary": "Volvo says touchscreens take 18 seconds of every driving hour AutoNext.co",
@@ -1533,23 +1443,13 @@
       "byd_ev": false
     },
     {
-      "title": "GM크루즈, 로보택시 950대 리콜",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9fc2VpY3ZvRFdheldIOExUYkx1dmdXQl9BbXRwZFNpSERHTXA0WFB5Y2ppMDVhVVBkcF9hQXVGdGNCV0VVWWJIN210QnNjXzdKczBRRjJtTVFrckEweWc?oc=5",
-      "summary": "GM크루즈, 로보택시 950대 리콜 다나와 자동차",
+      "title": "볼보자동차, 5~7월 글로벌 판매량 16만 4,663대 기록",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1PQkU3ZWw1akNtUEZwUlZCNHVvZWxKYnF5N3oyRGxjaUFEVi1OUWhpV0dSRjM4UWF6WUJwOVl1TGUybjRKempkMHNHNTg?oc=5",
+      "summary": "볼보자동차, 5~7월 글로벌 판매량 16만 4,663대 기록 다나와 자동차",
       "source": "다나와 자동차",
       "domain": "news.google.com",
       "category": "official",
-      "published": "2026-12-24T07:56:15+00:00",
-      "byd_ev": false
-    },
-    {
-      "title": "팰리세이드, 안전 관련 연속 리콜... 이번에는 에어백 결함으로 56만 대",
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE42X19nVXpHcXZ5OEhnbjJpbEUwVDI5dlpuVjhPVk03R0JndmhXR3NIR1YtcUYwU2NHOTg5RXBDN3g0MEJSRWZVMzVvOUU?oc=5",
-      "summary": "팰리세이드, 안전 관련 연속 리콜... 이번에는 에어백 결함으로 56만 대 다나와 자동차",
-      "source": "다나와 자동차",
-      "domain": "news.google.com",
-      "category": "official",
-      "published": "2026-12-24T07:55:54+00:00",
+      "published": "2026-12-24T07:47:53+00:00",
       "byd_ev": false
     },
     {
@@ -1560,26 +1460,6 @@
       "domain": "news.google.com",
       "category": "official",
       "published": "2026-12-24T07:47:35+00:00",
-      "byd_ev": false
-    },
-    {
-      "title": "BYD, 중국서 11만 5천 대 리콜…배터리·구동계 설계 결함 확인",
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1hVWcyWGxlOVkwSGdLYVpYbFpSazBUaW1meG10MzlCanVMcHNjS2RHSllERktJdXNlRUc3TDVVZzhrc2JvbkpaQTFwTks?oc=5",
-      "summary": "BYD, 중국서 11만 5천 대 리콜…배터리·구동계 설계 결함 확인 다나와 자동차",
-      "source": "다나와 자동차",
-      "domain": "news.google.com",
-      "category": "official",
-      "published": "2026-12-24T07:38:12+00:00",
-      "byd_ev": true
-    },
-    {
-      "title": "미국 NHTSA, 에어백 팽창기 리콜 대신 추가 조사 결정",
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9YTklGQklXZFI1UzI4VFRuaktib3A5dkNRTVN5WkNjSGNiWHpDVkEyWVcxbUxWNXpPZ1QxWnJadkZFVHBpaGxYbDV4d0k?oc=5",
-      "summary": "미국 NHTSA, 에어백 팽창기 리콜 대신 추가 조사 결정 다나와 자동차",
-      "source": "다나와 자동차",
-      "domain": "news.google.com",
-      "category": "official",
-      "published": "2026-12-24T07:31:49+00:00",
       "byd_ev": false
     },
     {
@@ -1653,26 +1533,6 @@
       "byd_ev": false
     },
     {
-      "title": "현대·기아·BMW·스텔란티스, 총 26만여 대 자발적 리콜 실시",
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE4xWG5ZR01JQ3VHdl9TSE92V1ZlSGFMQ2JYdkE1bU5CdXlvZFVnd0wyb2JSaTBOS0N2ZVFlSS1xVkhTTW9DOE5GTDNaQjA?oc=5",
-      "summary": "현대·기아·BMW·스텔란티스, 총 26만여 대 자발적 리콜 실시 다나와 자동차",
-      "source": "다나와 자동차",
-      "domain": "news.google.com",
-      "category": "official",
-      "published": "2026-12-24T04:54:50+00:00",
-      "byd_ev": false
-    },
-    {
-      "title": "테슬라, 소프트웨어 결함으로 중국에서 120만대 리콜",
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE83YlRxdzhROGU0Tk1WazVFNnZJd21YbDB4NDFrNzc5SmpFSVJxdDQ4N2g0c09tV1pNMGNQNURBU2MwelBCTF9fN0swcEc?oc=5",
-      "summary": "테슬라, 소프트웨어 결함으로 중국에서 120만대 리콜 다나와 자동차",
-      "source": "다나와 자동차",
-      "domain": "news.google.com",
-      "category": "official",
-      "published": "2026-12-24T04:30:14+00:00",
-      "byd_ev": true
-    },
-    {
       "title": "팰리세이드 뒷바퀴 연결부 결함…국내도 리콜 예정",
       "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE55blFVUC1ZaFBndUphUjRvUFBwSDFFNEZsZGdud19SSkE3cW8tQlRWMnBmU0tHTm5zWG9wZkdYN1VDckhSc2FXN1RvTzJ2NWdRc3Rv0gFYQVVfeXFMTklCTUhabko3eTdhOVhfZ1o1U0hHUGQtQVJTUnJsbWllcmRBTTB0S2hOZVJXeFhic2ZhNUJTS0k0amFBX0tIaUFMdDVLckhTNEFPaDhzSEx4Vw?oc=5",
       "summary": "팰리세이드 뒷바퀴 연결부 결함…국내도 리콜 예정 SBS Biz",
@@ -1683,16 +1543,6 @@
       "byd_ev": false
     },
     {
-      "title": "포드, 리콜 신기록 벌써 깰 기세... 상반기 400만대로 작년 절반 육박",
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBWRHNjUHZybFl3Tm5DSmVyQVJOVWRYNUExQ2tMWnAwRkl0T0xLbTkyaUJQbDlEcDZjLThPd0MxMVhzNDktbXBBMjdacVE?oc=5",
-      "summary": "포드, 리콜 신기록 벌써 깰 기세... 상반기 400만대로 작년 절반 육박 다나와 자동차",
-      "source": "다나와 자동차",
-      "domain": "news.google.com",
-      "category": "official",
-      "published": "2026-12-24T03:41:45+00:00",
-      "byd_ev": false
-    },
-    {
       "title": "19 of 19 Chinese Cars Scored Five Stars on Euro NCAP in 2026, Just as Washington Moves to Ban Them Until 2042",
       "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPdV9Rb0NOeVZvT1hxMGZqQjlRUnlxMmdUYW9scVhmZDY4TUFwdG1DNlB4N29nemtxUGlnS0stdG5EUUFpcU5JWG00Q2Y3em5TMGZ4aWZtSWFYc2wzLWhiQlEtZjVlREJkcm1Xd0lSLW5seS1UcGJhLXpUTFRVY2pkLV9xZTUtcHJzS1BBMG1WWFAyUHNLTVlDRmNhWkVrVmR5cVAzdmxvZFVfODBGTGlhaE5NdTd0MVNweW9tQnFEckM0RjlCZHB3OWoxckVUNFJpUWpjWTF6NnBiQi1IbnF5ag?oc=5",
       "summary": "19 of 19 Chinese Cars Scored Five Stars on Euro NCAP in 2026, Just as Washington Moves to Ban Them Until 2042 Auto Spies",
@@ -1700,16 +1550,6 @@
       "domain": "news.google.com",
       "category": "official",
       "published": "2026-12-24T03:23:43+00:00",
-      "byd_ev": false
-    },
-    {
-      "title": "자동차 리콜은 왜 99.9%가 '자발적'인가",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8xcmxyTlFMbmFoVHJJLVk5YmFkSmR2c0J6am9DRkdPXzRxd3JnX1NaVVFaRjVvc1o1c0QxMEZ5bEYzMmxxQmxjaGI4ZkN3WFRiTzhUYnpIdHBXemhtTWc?oc=5",
-      "summary": "자동차 리콜은 왜 99.9%가 '자발적'인가 다나와 자동차",
-      "source": "다나와 자동차",
-      "domain": "news.google.com",
-      "category": "official",
-      "published": "2026-12-24T03:00:39+00:00",
       "byd_ev": false
     },
     {
@@ -1803,14 +1643,174 @@
       "byd_ev": true
     },
     {
-      "title": "테슬라, 미국시장 오토파일럿 탑재 모델 200만대 리콜",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9pNGdJZWJydG5oZDhsRUo2TXpidkJwdW1VbGVHZHBRZEFvLWhhb2lwVFhra3FFLVcxZG94bF9mTTVPQTk0ZjZ1bE11TU5zYjZvV3NzSzd4ZV9QNU1HTXc?oc=5",
-      "summary": "테슬라, 미국시장 오토파일럿 탑재 모델 200만대 리콜 다나와 자동차",
+      "title": "Toyota recalls over 146,000 hybrid vehicles in US over possible engine stall, NHTSA says",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNc2V1Y0FVRXcyYnpWTk83MXJINmVnc3NCcE9nYVN1ZHhxSXgwSE1IaGs2U2x1eEs4eU5qVHg3TTRmSFNaSVhtUUdFaVAzVEREbmtadjdrLXVuMUlwUGlWVnBER01rbElRRkYyeG5wOV95LTJVOFk2WjNpM09lbzdiTzJiY1ZYOXU3UW1BNDJxemJBUXhjQW5EYUQ4SDlYRjFuaUxFVUw2a0ZmN1JqYXZSSTVhdkhBY3p3QnotSzFWV2JwR1Y4Nkhxcm00bw?oc=5",
+      "summary": "Toyota recalls over 146,000 hybrid vehicles in US over possible engine stall, NHTSA says Reuters",
+      "source": "Reuters",
+      "domain": "news.google.com",
+      "category": "official",
+      "published": "2026-12-23T16:02:37+00:00",
+      "byd_ev": false
+    },
+    {
+      "title": "만트럭버스코리아, 자발적 리콜 95.4% 완료",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE14WUNrXzZwaWYwdkdQbXREUk9FNlBqMVJMXzdUTW5PZmpoQmZDZ3NuR3ZQUHBjTFVYSFIzV0dqU0h1UHVuYVI5Rzd1ZDdYTUwzampXZGhIWHNwZzNLM2c?oc=5",
+      "summary": "만트럭버스코리아, 자발적 리콜 95.4% 완료 다나와 자동차",
       "source": "다나와 자동차",
       "domain": "news.google.com",
       "category": "official",
-      "published": "2026-12-23T16:40:04+00:00",
+      "published": "2026-12-23T15:34:14+00:00",
+      "byd_ev": false
+    },
+    {
+      "title": "Toyota Recalls 146,819 Tundra and Sequoia Hybrids in the U.S. Over Engine-Stalling Defects, With No Fix Yet for 122,407 Trucks",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5jaGJqUWZ5N0R6ZGVxak9WMExDX3NxQm5zMXdkYXlhQUtMcHktZm9UX2pYQjJtQ1h1VWxBZDlNaXpiVmlZSm8zdF9DU19VczlORndSXzFvMFdnZnBmM0RCSk5zbU43bVZyZGRRMnJR?oc=5",
+      "summary": "Toyota Recalls 146,819 Tundra and Sequoia Hybrids in the U.S. Over Engine-Stalling Defects, With No Fix Yet for 122,407 Trucks Auto Spies",
+      "source": "Auto Spies",
+      "domain": "news.google.com",
+      "category": "official",
+      "published": "2026-12-23T13:23:37+00:00",
+      "byd_ev": false
+    },
+    {
+      "title": "The Jaecoo J5 EV gets a five-star Euro NCAP rating",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE55NWVuWXdxdWpobTJyRnFreWRmVVMzUzRCckVZbkhxdzNDYU1iZ0lBdUN1Vk14WnpRelo4VVFidHJsbWFYajJPaHExRWhiaTJZODJRLXBiaXlrdDE3Z2NNR29TNVB5VXdRY3NfVEluNGNuSy1fcjJDNE5EMTFOUQ?oc=5",
+      "summary": "The Jaecoo J5 EV gets a five-star Euro NCAP rating Visor PH",
+      "source": "Visor PH",
+      "domain": "news.google.com",
+      "category": "official",
+      "published": "2026-12-23T12:00:24+00:00",
       "byd_ev": true
+    },
+    {
+      "title": "Toyota Recalls 122,407 Tundra, Sequoia Hybrids Over Engine Debris",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBwRXkwQm5XNWZCUUVYWWlZTnp5T3pwdTExNHdacERnRFlUQ3FHNXk3Qnc5c0NWZ2hHc3YyemR0RnBHUVhTYnNNbHdLenRXeU4xQTg5Um5ka2t3MDBRR1pzdEVKZEZVaTZMcE9Db2pUdzVNa0E1WHZEdUQweDI2QQ?oc=5",
+      "summary": "Toyota Recalls 122,407 Tundra, Sequoia Hybrids Over Engine Debris The EV Report",
+      "source": "The EV Report",
+      "domain": "news.google.com",
+      "category": "official",
+      "published": "2026-12-23T11:51:21+00:00",
+      "byd_ev": true
+    },
+    {
+      "title": "[이슈&논란] 한국서 신고했는데 미국서 먼저 10만6405대 리콜…BMW 미니 계기판 결함, 국내 일정 '묵묵부답'",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBKWW1HV0VzQXFoMXdHb3RYWC1PeFBRWEtoTnFnRkVnVUlGekJMVWxvY044QTJsN0ktNUNCY0R1YW5MZnhvd3ZGT2dBRVFLa09qUkx4eDdDZ3dFWGZ4N1VHdg?oc=5",
+      "summary": "[이슈&논란] 한국서 신고했는데 미국서 먼저 10만6405대 리콜…BMW 미니 계기판 결함, 국내 일정 '묵묵부답' 뉴스스페이스",
+      "source": "뉴스스페이스",
+      "domain": "news.google.com",
+      "category": "official",
+      "published": "2026-12-23T11:40:27+00:00",
+      "byd_ev": false
+    },
+    {
+      "title": "2018-2020 Ram 1500, 2500, 3500 Recall: 62K Air Bag Inflators May Rupture",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPSU0wVV9pVDFJb3RZdUs2TlJpc0E2WGw3VngtV0xfQzRJUmdaeUNtM184S3hjNVJaLXNyWE5oN082TnIzc3luZGttekgxcnhqcmJIaFF4MGxZSlBnWVdsWFdOLXRENG44Qk5xeGZkNlFsQkc1cGtHUHNwWFo4RTQ1YW5JRDdUYkxSR3FHMzFlalI4cWkzYk9yaFQ5R183NkNkSTFuclVEek85UQ?oc=5",
+      "summary": "2018-2020 Ram 1500, 2500, 3500 Recall: 62K Air Bag Inflators May Rupture Pickup Truck +SUV Talk",
+      "source": "Pickup Truck +SUV Talk",
+      "domain": "news.google.com",
+      "category": "official",
+      "published": "2026-12-23T11:04:20+00:00",
+      "byd_ev": false
+    },
+    {
+      "title": "Europe's toughest car safety tests yet: which models came out on top and which fell short?",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5PXzdNdmV1eFMyUnc2SVU1MzN6a0N1OEZGbU9MN1h2aHMyOVBnYjN3TmxYWmhTZ3BBbEZ3bXlCY3A3RElvaFhHcWFFX3BEQXJpamFVNkx3V0M4ei1QTG9VSFVDNHlHT2tZNkhFcWd3?oc=5",
+      "summary": "Europe's toughest car safety tests yet: which models came out on top and which fell short? Ynetnews",
+      "source": "Ynetnews",
+      "domain": "news.google.com",
+      "category": "official",
+      "published": "2026-12-23T10:45:01+00:00",
+      "byd_ev": false
+    },
+    {
+      "title": "중국 5월 자동차 판매 22.3% 급감…장기 침체 속 외자계 제조사 시련",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9YQmZrMXZhZmtSUUJKeGQ4bmMwcDJhYWxPWVc0aldpRFNZRWI0Y3N1cWhNUlVrWWR6eDNSSWl5TUUxMjVsSGZyLXZwZzJPQ0tn?oc=5",
+      "summary": "중국 5월 자동차 판매 22.3% 급감…장기 침체 속 외자계 제조사 시련 mauto.danawa.com",
+      "source": "mauto.danawa.com",
+      "domain": "news.google.com",
+      "category": "official",
+      "published": "2026-12-23T10:35:22+00:00",
+      "byd_ev": false
+    },
+    {
+      "title": "Watch A New Chevy Blazer Obliterate A 1996 Model In A Crash Test",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBuZlNIdks0X2pnamwyTkNENWxxNDNLZVFjWFhJMFhSbk1zR2x0MmlyMDRiNWJ4THlvMmppVFNiektKZVdJbUxJNzZpdVlMUzRMU0ZLZDZpdWZ2N3NRUWZwSU9fT05qNUVuYlJ0VDlnZ3pIQQ?oc=5",
+      "summary": "Watch A New Chevy Blazer Obliterate A 1996 Model In A Crash Test Motor1.com",
+      "source": "Motor1.com",
+      "domain": "news.google.com",
+      "category": "official",
+      "published": "2026-12-23T10:01:18+00:00",
+      "byd_ev": true
+    },
+    {
+      "title": "Toyota recalls over 146,000 hybrid vehicles in US over engine-stalling risk",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWXFIWFM5cGd1SjVFTWd5OWFyak1tZE5HSzVoT1BuelFGWHVqOVM3T1o1QjJKOVNTamM5OEhzdHZGVWt2bXMxY2ZXeGp4bklTTGRqNF9KR2JTaDFXRFQxTmVJdnRkNXlrZFdEMUhRRmVZSDB0aU50cGhrT3VPOUxwRGtiUFRoUmdWRXN5S2p6TlN0dWJMWEQwNi1BcGwwMGhHWGM4UDhfbG1qTTdpeXR5dVYxTzVTZGJl?oc=5",
+      "summary": "Toyota recalls over 146,000 hybrid vehicles in US over engine-stalling risk The Straits Times",
+      "source": "The Straits Times",
+      "domain": "news.google.com",
+      "category": "official",
+      "published": "2026-12-23T09:36:00+00:00",
+      "byd_ev": false
+    },
+    {
+      "title": "정의경 국토교통부 제2차관, \"안전한 자율주행 실증으로 상용화 기반 다질 것\"",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5jYTNPMmZfcHlydU5oTGtUNnFLejRjOVMwNVAwRWJmZzZ5eEJUMjF0M2MwRnlKNWZPMnRHX1dvSGdzMldWOGlJS0dDeUpRSnVDZXJBRVV5aW5OLUlka21xaGhXMmhyM0E?oc=5",
+      "summary": "정의경 국토교통부 제2차관, \"안전한 자율주행 실증으로 상용화 기반 다질 것\" 코리아방송",
+      "source": "코리아방송",
+      "domain": "news.google.com",
+      "category": "official",
+      "published": "2026-12-23T09:20:36+00:00",
+      "byd_ev": false
+    },
+    {
+      "title": "Toyota recalls over 146,000 hybrid vehicles in US over possible engine stall, NHTSA says",
+      "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNSUpVMVRJME9NSGl4MEFDQmRnNE1lNkZoUGJYV0I2eWNVM1pic3VhamFwSmJTNTBsT2hfMTZRa19iNll6a292eFVjYl8tNzVIYUxDSHdtQVdqaDV3Y1lQRE5ISFdJY011MXJzVEQ1N0hzUnVwMU0yWXpXOHRZRDItYXJUS1JkT2lvVXNBUGdzbTBhbEh1SUFMMlF0N1gzSmdfckY3ZENJWV9NSnhlNWdyRkVuelpfZUM0b3AzSWllYWc4LVcwbHp6R2xtQTR4MWVIaEpBbVQybzd4QjZQdzQxUnY2NXZpWXBGd2pfRmtLRjVRNktPQU1QUXIwNFMydjBCTXE3S0thbHhHZHRvVHdta05rYlB5QQ?oc=5",
+      "summary": "Toyota recalls over 146,000 hybrid vehicles in US over possible engine stall, NHTSA says The Lufkin Daily News",
+      "source": "The Lufkin Daily News",
+      "domain": "news.google.com",
+      "category": "official",
+      "published": "2026-12-23T08:47:20+00:00",
+      "byd_ev": false
+    },
+    {
+      "title": "[데스크칼럼] 잘됐으면 좋겠어, 대한민국이…그리고 KGM도",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1UenBfYXp1TUJGSGcxNi11Z3R0MzAwNWV6di1kU1lQR0Zzb1VsRjVELXBXbE9WcDlscUo0RDlCc1pnNjNrWVBDTm4yemprNVJaTk5IN1RCZjJVWEtLREN3LXlaVDY3cEdlbVE?oc=5",
+      "summary": "[데스크칼럼] 잘됐으면 좋겠어, 대한민국이…그리고 KGM도 월요신문",
+      "source": "월요신문",
+      "domain": "news.google.com",
+      "category": "official",
+      "published": "2026-12-23T08:20:29+00:00",
+      "byd_ev": false
+    },
+    {
+      "title": "Toyota Recalls Over 146,000 Hybrid Vehicles in US Over Possible Engine Stall, NHTSA Says",
+      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOT2U3WGpBMDRfVTltSEkxYVhNTENYMjFqRlpqZ1VZSVYxRGc2Nl9LemVsZkY4aElkeGc4TkVuLWRRMTlWNjQ4MXduV1ozNmRUenpYaFJQOTZpUGdXdFJWM19wQ1VuUW9IZUN5NU53ZU92RmoxcVJkdHgyR3I4SG9TdE9wMmktUVFpb0Y5QmY3T1Z0a3R0WlR1NHNnZk1YUDd5c2kwNHRBeFl3Qk96SWZhZ0dNOUpzLTg2WE9MYkNJR01paV9objA4Z3c4ckhpQkVJN3lzMGxtZkRCSC1HcklLeg?oc=5",
+      "summary": "Toyota Recalls Over 146,000 Hybrid Vehicles in US Over Possible Engine Stall, NHTSA Says US News Money",
+      "source": "US News Money",
+      "domain": "news.google.com",
+      "category": "official",
+      "published": "2026-12-23T08:18:00+00:00",
+      "byd_ev": false
+    },
+    {
+      "title": "\"내년 글로벌 자동차 생산 감소에도 판매는 증가 전망…공급망 경쟁도 심화될 듯\"",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9lRTVBTEdjUW9aYVdTelZ3U0xrRDZXdWdnNDktVkhpbXdVUFd4VzhGdklCbXcyZlNpSFA4RGRtbmlwb2Ytb1NfSjc0ODFRVGNXVWVoSG1FelNqSlhMVGZKMDBKQUVEa09mT25NcNIBcEFVX3lxTE9qX1FwdGhDQS1rd2lZWldJMjFKUkp1NTFuVFFfVTkwblFERk01cVhwYTNSdzZwTE9FM2N0RE9lSXQ3c2wzc1JoeWlYR2w3eU8wdTVQdkxlQlFfQkhNbVhQTV9ua1dGYk92MGZGeEFLSTE?oc=5",
+      "summary": "\"내년 글로벌 자동차 생산 감소에도 판매는 증가 전망…공급망 경쟁도 심화될 듯\" 글로벌경제신문",
+      "source": "글로벌경제신문",
+      "domain": "news.google.com",
+      "category": "official",
+      "published": "2026-12-23T08:12:56+00:00",
+      "byd_ev": false
+    },
+    {
+      "title": "정의경 국토2차관 \"자율주행 실증 여건 개선…필요한 지원 아끼지 않겠다\"",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAyV2U5eWVoU19PU0xtb0VwUnM1XzFJVG80aXEwNXR0SG43aE5wbDNKbGkzaE9Rc3B6QXVvLTdwc0VjQldhMVZRQmp4NkhhOWF0c3MxZEpmTFFBQQ?oc=5",
+      "summary": "정의경 국토2차관 \"자율주행 실증 여건 개선…필요한 지원 아끼지 않겠다\" 파이낸셜뉴스",
+      "source": "파이낸셜뉴스",
+      "domain": "news.google.com",
+      "category": "official",
+      "published": "2026-12-23T07:13:50+00:00",
+      "byd_ev": false
     }
   ],
   "byd_ev": [
@@ -1912,6 +1912,16 @@
       "domain": "news.google.com",
       "category": "domestic",
       "published": "2026-12-25T03:09:12+00:00",
+      "byd_ev": true
+    },
+    {
+      "title": "90% 충전해도 계기판엔 100%, 재규어 I-PACE 배터리 충전 영구 제한",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE02U25LTkVIYlpKLTNPb0VnVlpKLXZySDl4SGNVOFlKcHViNTZ4YXE1RGNocjJaWTEtSjl3aXMyMEFISmxmUDM5Z3dwVnM?oc=5",
+      "summary": "90% 충전해도 계기판엔 100%, 재규어 I-PACE 배터리 충전 영구 제한 다나와 자동차",
+      "source": "다나와 자동차",
+      "domain": "news.google.com",
+      "category": "domestic",
+      "published": "2026-12-25T03:08:04+00:00",
       "byd_ev": true
     },
     {
@@ -2365,16 +2375,6 @@
       "byd_ev": true
     },
     {
-      "title": "테슬라 일론 머스크, “완전자율주행 AI 마지막 퍼즐 작업 중”",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1nazMzakxpbUZhbXktclh1MWRuUmEtbFJMMnNQY3daU3ZJNF9YYmY3QzZpVGNvd0I5WkFsUk85akxUTldyWGRLU3k4cl9qUXNMQXctaU80U1dlYmYybXc?oc=5",
-      "summary": "테슬라 일론 머스크, “완전자율주행 AI 마지막 퍼즐 작업 중” 다나와 자동차",
-      "source": "다나와 자동차",
-      "domain": "news.google.com",
-      "category": "ai",
-      "published": "2026-12-24T20:34:17+00:00",
-      "byd_ev": true
-    },
-    {
       "title": "Hyundai Reveals More Details on the 2028 Santa Fe, Including a New Trim Level",
       "link": "https://www.caranddriver.com/news/a74790942/2028-hyundai-santa-fe-korea-details/",
       "summary": "The Santa Fe is getting a new design for 2028, and although the powertrains appear to carry over, there are new options in store.",
@@ -2405,13 +2405,13 @@
       "byd_ev": true
     },
     {
-      "title": "국토부, 배터리 수명 및 친환경 성능 국제 기준 논의...미국과 EU 등 주요국 참여",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1Tb3pZTVN0elpTTWFsZkpkWEY4aTBPckZDejlLalNkUE9sU0MteWtJd2J3b2FMS1gxNVE3NjU1NVY5YUV1c3BWLWcwVVRJTzdlNDFxRGxvWjEwd1IzbFctTU05d0NFQk5hbldkTFVZdw?oc=5",
-      "summary": "국토부, 배터리 수명 및 친환경 성능 국제 기준 논의...미국과 EU 등 주요국 참여 다나와 자동차",
-      "source": "다나와 자동차",
+      "title": "[세계의 지도자들] 왕촨푸와 BYD, 중국 전기차는 어떻게 세계 자동차산업을 뒤흔들었나",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0yOWZZbWdoQVo1d1ktWU91MEJkM0o5OVdSclQ5N2QyMEt4bnE1RjFYbmx0WUNZaE4yTE10MTNxVFlFbXN0VzJNd1BRclZJcFhELVNuWDIyVm8xLUFDaWVTdmhGa3Q2cVZoZ2JsQk1CSQ?oc=5",
+      "summary": "[세계의 지도자들] 왕촨푸와 BYD, 중국 전기차는 어떻게 세계 자동차산업을 뒤흔들었나 강릉뉴스",
+      "source": "강릉뉴스",
       "domain": "news.google.com",
-      "category": "official",
-      "published": "2026-12-24T17:44:26+00:00",
+      "category": "domestic",
+      "published": "2026-12-24T17:16:47+00:00",
       "byd_ev": true
     }
   ],
@@ -2437,16 +2437,6 @@
       "byd_ev": false
     },
     {
-      "title": "테슬라 일론 머스크, “완전자율주행 AI 마지막 퍼즐 작업 중”",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1nazMzakxpbUZhbXktclh1MWRuUmEtbFJMMnNQY3daU3ZJNF9YYmY3QzZpVGNvd0I5WkFsUk85akxUTldyWGRLU3k4cl9qUXNMQXctaU80U1dlYmYybXc?oc=5",
-      "summary": "테슬라 일론 머스크, “완전자율주행 AI 마지막 퍼즐 작업 중” 다나와 자동차",
-      "source": "다나와 자동차",
-      "domain": "news.google.com",
-      "category": "ai",
-      "published": "2026-12-24T20:34:17+00:00",
-      "byd_ev": true
-    },
-    {
       "title": "지리자동차그룹, CES 2026서 '풀 도메인 AI 2.0' 및 차세대 자율주행 기술 공개",
       "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE10N0UzVnJjaTEzSnVsV3ZYYTFvSWlxS0ZTaWtoMGdRR2dJYUdtWDlwQjJqRzIzVjN4Zm5EMmh5cmhrMXE0bUZVNU1xMzQ?oc=5",
       "summary": "지리자동차그룹, CES 2026서 '풀 도메인 AI 2.0' 및 차세대 자율주행 기술 공개 다나와 자동차",
@@ -2464,16 +2454,6 @@
       "domain": "news.google.com",
       "category": "ai",
       "published": "2026-12-24T14:03:15+00:00",
-      "byd_ev": false
-    },
-    {
-      "title": "중국 큐크래프트 CEO, 피지컬 AI가 자율주행의 해법…“가상 환경 바둑은 이겨도 도로 주행은 어렵다”",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5wUndibGJBdU14Mk1UM3lFam5nOU1yWVByOGdyNk1PTTNNSUs2RjhmUmRaZzhMcC1Ya2sxN2ppTEJnNjI2Y3Y2RjZ2Uk0tOW5DOFBvcGM4Zlo1TTJyZUtQMFJ3?oc=5",
-      "summary": "중국 큐크래프트 CEO, 피지컬 AI가 자율주행의 해법…“가상 환경 바둑은 이겨도 도로 주행은 어렵다” 다나와 자동차",
-      "source": "다나와 자동차",
-      "domain": "news.google.com",
-      "category": "ai",
-      "published": "2026-12-24T13:31:16+00:00",
       "byd_ev": false
     },
     {
@@ -2537,16 +2517,6 @@
       "byd_ev": false
     },
     {
-      "title": "CES 2026 개막, 인공지능이 부활시킨 자율주행 기술이 주도",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1LWlJYQzd6X1ZtTzk4YWczZzU0OGQyemNkTk1raUFHemN3bHRKbTI0QnlMZmRCMUpGVklHdzdLdGlMeFVwbG92WkFCaXRLZkh2alI5VFlmRU5JRFRoWGhrNnFB?oc=5",
-      "summary": "CES 2026 개막, 인공지능이 부활시킨 자율주행 기술이 주도 다나와 자동차",
-      "source": "다나와 자동차",
-      "domain": "news.google.com",
-      "category": "ai",
-      "published": "2026-12-24T07:20:00+00:00",
-      "byd_ev": false
-    },
-    {
       "title": "현대자동차그룹의 피지컬 AI: 아틀라스와 모셔널 아이오닉 5 로보택시의 만남",
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNOVdhdldQeGdUZ3QwbklMdV9SbzFUZHFmTk1CWklocTVmZ1VWQ2NqRFpuVkZkN21FSV9NQ0NDak82UFVZNEpzRV9nX1VNbDltVmJYLWFNU1N2NnZIRlk2Nm9GRXVGLXJhSjZRbTdTVmpHY3NLelNROHR1SWNKc0cwblJGNzhmcHBBNUxvNlY1VVF2THdtUE9yeERHeGpOc3RQ?oc=5",
       "summary": "현대자동차그룹의 피지컬 AI: 아틀라스와 모셔널 아이오닉 5 로보택시의 만남 hyundai.com",
@@ -2604,16 +2574,6 @@
       "domain": "news.google.com",
       "category": "ai",
       "published": "2026-12-24T05:38:24+00:00",
-      "byd_ev": false
-    },
-    {
-      "title": "레벨4 자율주행 AI 안전기준, 한.미.중.독.일 5개국 논의 본격화",
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBoQXhIVFI2T252Rzd4MlA1MHdkeXNZYzk5Z0ViQWpXdi03UFlWQURaOW5RNE82UGJsNkZEbEdPajZlV1VMNkxnVTBTRFE?oc=5",
-      "summary": "레벨4 자율주행 AI 안전기준, 한.미.중.독.일 5개국 논의 본격화 다나와 자동차",
-      "source": "다나와 자동차",
-      "domain": "news.google.com",
-      "category": "ai",
-      "published": "2026-12-24T04:31:07+00:00",
       "byd_ev": false
     },
     {
@@ -3014,6 +2974,46 @@
       "domain": "news.google.com",
       "category": "ai",
       "published": "2026-12-22T10:31:57+00:00",
+      "byd_ev": false
+    },
+    {
+      "title": "[자유廣場] AI 자율주행차와 인간 택시기사",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5ZSnVOQ2NDd09PQkFpaVBMR25EanVGMExiTUc1dFFJLUQtZlNtV3RvVElVNVAwd2ZtR3J3a1h2ZElTRmJSRHJ1OGdtMl9ocW5IbmJUN3ZNelB4VmV0ZGhRekI1Q1lhR0tsV2hr0gFvQVVfeXFMTld0OE9iSmxfRUxycEtqVE54aURYMVZ3dnA2Tko0VjhKUVd6dTNSbWpUWGQwb0JiS1JCUEVsUWE3TTBwUlAteU01RzVOLUFVdjZDaW1WRWc1Y2JYeklIczE4MnJqc0t1ZHZWMkNIUHBB?oc=5",
+      "summary": "[자유廣場] AI 자율주행차와 인간 택시기사 자유일보",
+      "source": "자유일보",
+      "domain": "news.google.com",
+      "category": "ai",
+      "published": "2026-12-22T05:44:00+00:00",
+      "byd_ev": false
+    },
+    {
+      "title": "에이블런, AI 에이전트 실습 도구 공개…업무별 자동화 설계부터 프롬프트 생성까지",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFByYVdVd3AzMG9wbDJsd3IxM0FBX25HcE1Ra1dYeS1iUzB0V3ZNUzNwU3QwZS14VWk5MDlwWXp4aTFBX0thSmJITDc0MW1MaFVWemduQ25HNVJTMEk4dlp5WVhmQ1VmdEFB0gFsQVVfeXFMTWM5dFpDUDdpeGxEWUVVZFd4SVNCSm5uRGZGYmsxQlpjRzFaRjUwMWh0eXNxYlRFbjlfME80bUxMOHhqeUV1bG9XckZmbmdsdjY2RzBUNF84bEhRRU9FaU10eC1Xc3laSktPY1d1?oc=5",
+      "summary": "에이블런, AI 에이전트 실습 도구 공개…업무별 자동화 설계부터 프롬프트 생성까지 스타트업엔(StartupN)",
+      "source": "스타트업엔(StartupN)",
+      "domain": "news.google.com",
+      "category": "ai",
+      "published": "2026-12-22T03:43:32+00:00",
+      "byd_ev": false
+    },
+    {
+      "title": "하나금융티아이, 금융 업무 자동화 플랫폼 구축",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1lZ0g5N0k0Yk9jLUFwRS0zemFuMGxNMGo3OFJqZlFJc19BV0gxbUI2WXo3U1FhMWJvaDVhZXR4SEs5VGdnNzhKTVlDYXFFb2M5Q3lra3g3NXppZFItTWllWmQzWWtDc3lRMHZJStIBcEFVX3lxTE9IcEVOLWFQYmtwRFVfdDJ2UGNOdzQ2T0RsSnoxdi1vMEpKQlAzYVo4aDdCcjdTcjVMVXhMTHY0OXRiYXJMdm5ndlExa0stOWZwNFdRZGl0WVpQQ0pURVdJMkZZUkRaTDNja0hycFJLRW4?oc=5",
+      "summary": "하나금융티아이, 금융 업무 자동화 플랫폼 구축 데이터솜",
+      "source": "데이터솜",
+      "domain": "news.google.com",
+      "category": "ai",
+      "published": "2026-12-22T03:11:20+00:00",
+      "byd_ev": false
+    },
+    {
+      "title": "하나금융, 금융 특화 AI 플랫폼 개발⋯은행부터 적용",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE16bFo5c2wyX05KVTlqUTNVMWRyMzVfc1BCcWxuWVg3ZWRUZWdhVWt1eFEzdlJ6bDd3M0s1eVJIYVQwMURsczg1NnMtSy0yTVpMN2VMdQ?oc=5",
+      "summary": "하나금융, 금융 특화 AI 플랫폼 개발⋯은행부터 적용 이투데이",
+      "source": "이투데이",
+      "domain": "news.google.com",
+      "category": "ai",
+      "published": "2026-12-22T02:16:00+00:00",
       "byd_ev": false
     }
   ]
