@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T05:09:13.040412+00:00",
+  "generated_at": "2026-12-27T12:55:32.670534+00:00",
   "counts": {
     "domestic": 60,
     "international": 60,
@@ -8,6 +8,286 @@
     "ai": 60
   },
   "domestic": [
+    {
+      "title": "현대차 기아 해외 생산 367만대 뛰는데, 국내 생산 410만대 갇혔다",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9VMy1naUpFbWpVODd3OWE2RlJQMElYUUxHbHcxTzl4SzV1b09GeGVoR1FhWVRLby0yN3BqcVE5Y3hkSHA3WWd1V2gwS2ZUMzA?oc=5",
+      "summary": "현대차 기아 해외 생산 367만대 뛰는데, 국내 생산 410만대 갇혔다 센머니",
+      "source": "센머니",
+      "domain": "news.google.com",
+      "category": "domestic",
+      "published": "2026-12-27T12:18:02+00:00",
+      "byd_ev": false
+    },
+    {
+      "title": "대구 수성못 밝히는 365개 자동차 불빛",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1kZ2NWMnQtUHZTMEh4bWFCTGdYR1dyV0Z2aEdjRnpQSlZMcjJOQWQwbGt6TE9WVU1aZkx5UHlnbzRaSlI2QkNpS1lKcExDZmpCZlh0Y1lWNFkzdWZXTF9ORWR2a1l5QlRXT1E?oc=5",
+      "summary": "대구 수성못 밝히는 365개 자동차 불빛 경북도민일보",
+      "source": "경북도민일보",
+      "domain": "news.google.com",
+      "category": "domestic",
+      "published": "2026-12-27T12:07:18+00:00",
+      "byd_ev": false
+    },
+    {
+      "title": "반도체·가전 ‘맑음’…자동차·부품 ‘흐림’",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1qejV1ZkJ4YVY4bG5CNXAycHJRbm1JMVcxb3VWSzVvMVR4QkhrUEQ3Z0dJcUhxbUNOTV9NMVUxanA1eDFPVF9hV2lUMWxfdGNfY05FM3lDQnB4QdIBX0FVX3lxTE92MVJQVkxFMU12a1JoZTBmY1dnU0o2cmdTUTVOU212X3hWY1NjV2ZHZkNIdmx0RF9BcGVrY1VtV1puWmJjd3VRSFZYYy1jYmQyQXhWSGpSZ25iMlMyT1RR?oc=5",
+      "summary": "반도체·가전 ‘맑음’…자동차·부품 ‘흐림’ 경향신문",
+      "source": "경향신문",
+      "domain": "news.google.com",
+      "category": "domestic",
+      "published": "2026-12-27T10:49:00+00:00",
+      "byd_ev": false
+    },
+    {
+      "title": "中 전기차 재고 106만대… '밀어내기 수출' 에 韓 안방 내줄라",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9wSGdNVlFGTTh3VEF2OEhfcW10NlBfUmhMeHptVHNpSjFUNVFLVGxhYndwMjhyME5VTG5YdnNOUy1kM3BORldtUDBnWVNVS3plamMwREVVR3lzZw?oc=5",
+      "summary": "中 전기차 재고 106만대… '밀어내기 수출' 에 韓 안방 내줄라 파이낸셜뉴스",
+      "source": "파이낸셜뉴스",
+      "domain": "news.google.com",
+      "category": "domestic",
+      "published": "2026-12-27T09:18:01+00:00",
+      "byd_ev": true
+    },
+    {
+      "title": "[CHINA 위클리(WEEKLY)] 전자산업 이익 103% 증가, 자동차 28% 감소…양극화하는 중국 경제",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8xMDliSURhYXl1azJWYU9WTGlrWlktR1J4U1JiUW10TUpxcV9fQzd2X3dndW5CR3NDVkhZMnJkSjAtTTlZeFVXSUktVkpuY25tc1A1SFdhT3NITVdrclhPRm5SdmtZdEdQdnUzRg?oc=5",
+      "summary": "[CHINA 위클리(WEEKLY)] 전자산업 이익 103% 증가, 자동차 28% 감소…양극화하는 중국 경제 www.climatepol.com",
+      "source": "www.climatepol.com",
+      "domain": "news.google.com",
+      "category": "domestic",
+      "published": "2026-12-27T09:12:09+00:00",
+      "byd_ev": false
+    },
+    {
+      "title": "자동차 팔고 원유·리튬 들여오고…한국이 남미에 공들이는 이유",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1fNklHaUhmX2pzWE1QOUpCUFY1aHFZVkN0TmdPcF9VQkMwSGpqaG9YVVA5anBrZWlSY1l5TVlJdXJ3TFVlbEJ5OTdzUWc2VnJhZFNhYWk3bGMxZlRWMk5fcw?oc=5",
+      "summary": "자동차 팔고 원유·리튬 들여오고…한국이 남미에 공들이는 이유 아시아경제",
+      "source": "아시아경제",
+      "domain": "news.google.com",
+      "category": "domestic",
+      "published": "2026-12-27T08:34:48+00:00",
+      "byd_ev": false
+    },
+    {
+      "title": "자동차 쌩쌩 달리는 도로에 친구 ‘내동댕이’…도 넘은 아이들 장난 논란",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA3YlhCaGZPejBfWG84dHFKSFJ1MTZFcmVXWEh3TFUxUXFiOWpqSzlid0lyWnVFd0lsVXJNTmdQb0QxVVFfUWRTVGpjdFlOUWZQS01RYg?oc=5",
+      "summary": "자동차 쌩쌩 달리는 도로에 친구 ‘내동댕이’…도 넘은 아이들 장난 논란 매일경제",
+      "source": "매일경제",
+      "domain": "news.google.com",
+      "category": "domestic",
+      "published": "2026-12-27T08:33:29+00:00",
+      "byd_ev": false
+    },
+    {
+      "title": "[친절한 경제] 중국 전자업계 이익률, 자동차의 2.2배…1년 만에 역전",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1ycHlLblVpTWRSUjNCOVRmOVdTWENJa09oYlJrZU5oQXRJQmtGQ1JnSE44MkxXckVOZHlTV3JOUms1S1N0dW5mbDR1Mnp0QnpSbXJBZkN2WlJGaDJrRnowTV9GRldWcnRjTVlJ?oc=5",
+      "summary": "[친절한 경제] 중국 전자업계 이익률, 자동차의 2.2배…1년 만에 역전 https://www.standingout.kr/",
+      "source": "https://www.standingout.kr/",
+      "domain": "news.google.com",
+      "category": "domestic",
+      "published": "2026-12-27T08:24:34+00:00",
+      "byd_ev": false
+    },
+    {
+      "title": "BYD 돌풍 속 내년 ‘신차 대전’… 코나·스포티지 세대교체 ‘맞불’",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1TcXVsc1lrQmdYMjc2Y0ZoT1VBWTJIaURuRi1kc1JKS29VUF9vcVdvRzkxenZHUDBnNVBBc242WHdiTXlXNWRzUW5aU0tDSGJZRGdiY2JIbVBWMWRqUjdYWmVaN1FueUx2eVZFVmlqODZfMDQ2?oc=5",
+      "summary": "BYD 돌풍 속 내년 ‘신차 대전’… 코나·스포티지 세대교체 ‘맞불’ 서울신문",
+      "source": "서울신문",
+      "domain": "news.google.com",
+      "category": "domestic",
+      "published": "2026-12-27T08:19:41+00:00",
+      "byd_ev": true
+    },
+    {
+      "title": "버려질 자동차 좌석이 소파로···경주 이동 지원센터에도 전달",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE40R1k0Zm1zY0lBVWR6bVQzdVhuLWlIZHJjazB6TzhPdWR1bl84ZnpnTDFuVHMyazhiNDJRQXExVEJub05wNVVDcVVPcGE?oc=5",
+      "summary": "버려질 자동차 좌석이 소파로···경주 이동 지원센터에도 전달 대구MBC",
+      "source": "대구MBC",
+      "domain": "news.google.com",
+      "category": "domestic",
+      "published": "2026-12-27T08:00:00+00:00",
+      "byd_ev": false
+    },
+    {
+      "title": "BYD 공세에 '브라질 지키기' 나선 현대차",
+      "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5UQTQxZ1JVb3l3OEhIWXh5QlAydWJmTGdDcmNBb0EtRlh4Z3Vnb0ZsZnEtOFl5aUVIV0F2RHNtaHk4Q1lGZHc?oc=5",
+      "summary": "BYD 공세에 '브라질 지키기' 나선 현대차 매일경제",
+      "source": "매일경제",
+      "domain": "news.google.com",
+      "category": "domestic",
+      "published": "2026-12-27T07:55:01+00:00",
+      "byd_ev": true
+    },
+    {
+      "title": "혼다 31일 자동차 사업 철수…오토바이 판매는 계속",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1yeUlDVHNOd1k5OHJsQ2hjWkxhQnNReHNPcGRxRkpBNHNrZDZ0THFCM0UweFBDRlVDRjFRYU5QM2xSeDRzeWpYTjNVeTJpQXAydEVpdnJmUXdjOUU0V0pfNDVJOHotYVNO?oc=5",
+      "summary": "혼다 31일 자동차 사업 철수…오토바이 판매는 계속 자본시장뉴스",
+      "source": "자본시장뉴스",
+      "domain": "news.google.com",
+      "category": "domestic",
+      "published": "2026-12-27T07:45:00+00:00",
+      "byd_ev": false
+    },
+    {
+      "title": "완성차 생산도시 '인천'…그 틈 노리는 '中전기차'",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5pZGI3SHRNaW5fU3Y3SWVjMXZHR21KN21XVFpEdzdUVV93ZURJYTNkMlVUSWpnb2Y2eVp0YnhleWFTMmk4MUJkSDVIWE52aUg4VU5CM2hwTldOTW4yMU40VWlnMUI2Q3IzYndhcEEwazU?oc=5",
+      "summary": "완성차 생산도시 '인천'…그 틈 노리는 '中전기차' 인천일보",
+      "source": "인천일보",
+      "domain": "news.google.com",
+      "category": "domestic",
+      "published": "2026-12-27T07:40:00+00:00",
+      "byd_ev": true
+    },
+    {
+      "title": "현대차, 엔비디아 기술 먼저 쓴다…2029년 자체 AI로 자율주행 승부수",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5pQzJPT0poLVd1S0FFeEtKRi15VFUxbGRhc3U0NURoN3ppNE52aWUtT0pBVmlRbUJQNldCUTJKV09pZG82TjhBa2xiSExOVzVLOXAzU01BZG5DampKOUZfNGM0SW1EckJpd1pCMkNR?oc=5",
+      "summary": "현대차, 엔비디아 기술 먼저 쓴다…2029년 자체 AI로 자율주행 승부수 데일리25",
+      "source": "데일리25",
+      "domain": "news.google.com",
+      "category": "domestic",
+      "published": "2026-12-27T07:38:24+00:00",
+      "byd_ev": false
+    },
+    {
+      "title": "6천만원대 가능할까? 제네시스 GV70 하이브리드 가격 예상해 보니",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4tVTc5WTlsY2l6UldnX3ZJZHNqNkZENzBEa2NxZm93QkdnOUdIRUhMMGVaZDU2U2NqX0F5b0RmVm84Z1JhSW5YdG4zTzktUFJHLXZuT2V3U2tfNWlscE51M3V0dUsxd0JEQk9RakdjUy3SAXRBVV95cUxPR2MxZ0JmMXo3VV83UWRNMGVtTC0wb1J2OVlVSWdFMEVmYTJkdTVzTFdYRGwtRHZ1R3lkRGU1d2djZ0NySXZTaENTUlROM2daa3Vfb1QxRkl5eTM1RUdINHMyZHpGUC1wdkxWNlV2cXAzVWNZWA?oc=5",
+      "summary": "6천만원대 가능할까? 제네시스 GV70 하이브리드 가격 예상해 보니 유카포스트",
+      "source": "유카포스트",
+      "domain": "news.google.com",
+      "category": "domestic",
+      "published": "2026-12-27T07:31:38+00:00",
+      "byd_ev": false
+    },
+    {
+      "title": "닛산, 中 전기차 추격에 도요타·혼다와 협력 모색",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8zZ0ZVQmZlbTFsYnRBLXZGeWZzMkNoVF82empOa2RUbEZFMVRGdU5JNHk1N1lTTXlyb2lad3Y2VlVWcjhrSW00aTJWN3JMenhQN1ZTc3dFRm9BWWpvV2EyWk56SlBNd1FQbUxN?oc=5",
+      "summary": "닛산, 中 전기차 추격에 도요타·혼다와 협력 모색 넘버스",
+      "source": "넘버스",
+      "domain": "news.google.com",
+      "category": "domestic",
+      "published": "2026-12-27T07:22:05+00:00",
+      "byd_ev": true
+    },
+    {
+      "title": "1억원짜리 전기차 샀는데 “운전하지 마세요”…르노, ‘화재위험’ 경고",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQaVlpOXZtdVNlRU01TzFGeENrMVBjT2QtZUlZajVlNVNDMU5pTjNHazVYWFVfSFo2MHc3NVF5X3NzNHQ2bWFuLVRHOUc2N05GSlBrR2F5aTV6R2dkNUlEQkZ0dmhmVjFQVTBnNTluaVZndGNQWWM1d2ZzOWYtTWlpNw?oc=5",
+      "summary": "1억원짜리 전기차 샀는데 “운전하지 마세요”…르노, ‘화재위험’ 경고 이데일리",
+      "source": "이데일리",
+      "domain": "news.google.com",
+      "category": "domestic",
+      "published": "2026-12-27T07:07:12+00:00",
+      "byd_ev": true
+    },
+    {
+      "title": "핵심 소재값만 100배…‘꿈의 배터리’ 전고체, 전기차 대신 로봇부터",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBFRGRrLVNUUTU4aVBCUkM3WVhOMzZxQ0FSRURKZkV4aVNUWG9QQWdIZUZOb0NlRTNHeDJxTTNIWHpIX1Q5dTJpc1BEbVZPTWZ6Tm8zbzM2SGhDZFhRQjFQcEN3?oc=5",
+      "summary": "핵심 소재값만 100배…‘꿈의 배터리’ 전고체, 전기차 대신 로봇부터 미주중앙일보",
+      "source": "미주중앙일보",
+      "domain": "news.google.com",
+      "category": "domestic",
+      "published": "2026-12-27T07:03:00+00:00",
+      "byd_ev": true
+    },
+    {
+      "title": "하이브리드차값 오르고 전기차값 내렸다",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5GS3NNR1VVdERBZE9Ha3d3SFNWTE1vREdFRE1yb2tZaVNzN0gyLW9JYWEzV2xOZTZXVTN3RkozSFlkTnExZ0JwdHdnQzB6U25iZjVoNE5MQlZ6M0FCaWhFR0IwWlBFSHhjTUE?oc=5",
+      "summary": "하이브리드차값 오르고 전기차값 내렸다 천지일보",
+      "source": "천지일보",
+      "domain": "news.google.com",
+      "category": "domestic",
+      "published": "2026-12-27T07:00:51+00:00",
+      "byd_ev": true
+    },
+    {
+      "title": "지리·샤오펑·체리·창청까지…내년 중국차 한국 상륙 '2라운드'",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1tcGlpUkZZWGkxNUNaRHRmOE5pajhtS3d5UWIxYmhVSVI1czNGaUFkMHFQck1FRVAwS3c1VGxDZE1UMnlTWkRwNy1WUnBhUQ?oc=5",
+      "summary": "지리·샤오펑·체리·창청까지…내년 중국차 한국 상륙 '2라운드' 전자신문",
+      "source": "전자신문",
+      "domain": "news.google.com",
+      "category": "domestic",
+      "published": "2026-12-27T07:00:00+00:00",
+      "byd_ev": true
+    },
+    {
+      "title": "새해 ‘신차 대전’ 펼쳐진다…코나·스포티지부터 BMW i3까지",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5yZkdhSWpReVdwT1dXMDI3REg5aEF2bVZWNG1fb3piMWZWMjR0MGdkNVh2UmJ5MkhCMWVScGxlSHloZVFFU3liYzJ0MGtRTWJjQmtkWA?oc=5",
+      "summary": "새해 ‘신차 대전’ 펼쳐진다…코나·스포티지부터 BMW i3까지 이투데이",
+      "source": "이투데이",
+      "domain": "news.google.com",
+      "category": "domestic",
+      "published": "2026-12-27T06:59:00+00:00",
+      "byd_ev": false
+    },
+    {
+      "title": "하이브리드차 8.3% 오를 때 전기차 1.0%↓…판매도 엇갈려",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBTWDlneFZReU5YX2tOTzI2U1RHZHpzS1lLZzQteVpNbXd4b1BpR3piZkcxbWlUMjhvTDNsZktMZDFncUVlR1BZTHhoTUlTNFNYV1hic3RwNjVzbXVHRHc?oc=5",
+      "summary": "하이브리드차 8.3% 오를 때 전기차 1.0%↓…판매도 엇갈려 뉴스투데이",
+      "source": "뉴스투데이",
+      "domain": "news.google.com",
+      "category": "domestic",
+      "published": "2026-12-27T06:37:00+00:00",
+      "byd_ev": true
+    },
+    {
+      "title": "현대차 주가 15% 급등…기아 로봇 공개에 그룹주 들썩",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE0zVXpJcEdQamRkbmlTSjU5U1pyMFBrQ2dpNkUwVDVabHd2eVFHRGdPclFYRzJZaHB3TFVRTkRvRWVlaUx6WUlxbmUzcw?oc=5",
+      "summary": "현대차 주가 15% 급등…기아 로봇 공개에 그룹주 들썩 재경일보",
+      "source": "재경일보",
+      "domain": "news.google.com",
+      "category": "domestic",
+      "published": "2026-12-27T06:26:43+00:00",
+      "byd_ev": false
+    },
+    {
+      "title": "삼양사, 식품 부산물로 자동차 소재 개발…고부가가치 사업 확대",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE16cWM2ZmEtT3JiT2Zic0EzQlhtZlJLbHhPT3B0Qk1SbXhzRzdESDMza1dkbDZicUJMWHItdzROVE1Bc0NWSnlQWjJ6ZTNDekE3SndRZw?oc=5",
+      "summary": "삼양사, 식품 부산물로 자동차 소재 개발…고부가가치 사업 확대 이투데이",
+      "source": "이투데이",
+      "domain": "news.google.com",
+      "category": "domestic",
+      "published": "2026-12-27T06:00:00+00:00",
+      "byd_ev": false
+    },
+    {
+      "title": "황운하, 전기차 정비 인프라 확충 논의…\"정비 사각지대 해소해야\"",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0zZEpmbnIzWU5IdFd1OUc3TXFpOEhOU3dtS09QM2M1OTZ5M2EySXcyalVaaVZ0Y3RfRm4taXl1Uk12c2VXeUVKdElnUDhfbzlka3NycE51Sm1BUmduVVFkUkx6TjcyckU5NXc?oc=5",
+      "summary": "황운하, 전기차 정비 인프라 확충 논의…\"정비 사각지대 해소해야\" 충청매일",
+      "source": "충청매일",
+      "domain": "news.google.com",
+      "category": "domestic",
+      "published": "2026-12-27T05:55:10+00:00",
+      "byd_ev": true
+    },
+    {
+      "title": "[산경칼럼] 전기차 탄생 200년, 2027년을 ‘대한민국 e-Mobility 수출 전진기지’ 원년으로",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9JbjZCc2hRODRQT09DUmhVZFYzcVZmTDFiYTJLNkl5R1A5bm5sY3RjUHpwTjBqUGgtNEx3TFN5aW1wYmhtOWRoaUJGaDNtcXFjMF85VG00SDhiYWNza19DTzMzY2xkRms?oc=5",
+      "summary": "[산경칼럼] 전기차 탄생 200년, 2027년을 ‘대한민국 e-Mobility 수출 전진기지’ 원년으로 산경e뉴스",
+      "source": "산경e뉴스",
+      "domain": "news.google.com",
+      "category": "domestic",
+      "published": "2026-12-27T05:52:14+00:00",
+      "byd_ev": true
+    },
+    {
+      "title": "광주시, 성남~장호원 자동차전용도로 진출입 램프 개통 태전교차로 교통혼잡 완화 기대",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5pWmNiRXJBeVhtZ2NvaEYtc1ZkVU5BdzkwUVczWFlSUlRtRDNHSDZ2SzNuR3hfa3AwRUVESWlPRTIwNWpsRjNsUGVSdnBxX2NrQ3NLVURjd05HdXhpWjFMZnVwUHBSWUhNYjd3UWl3?oc=5",
+      "summary": "광주시, 성남~장호원 자동차전용도로 진출입 램프 개통 태전교차로 교통혼잡 완화 기대 아시아투데이",
+      "source": "아시아투데이",
+      "domain": "news.google.com",
+      "category": "domestic",
+      "published": "2026-12-27T05:50:54+00:00",
+      "byd_ev": false
+    },
+    {
+      "title": "[기획-메르코스코프] 파라과이, 자동차 부품산업 급성장…중남미 新생산거점 부상",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1XNE9fdG9SZ2ZUMGlFZVBFYkQ5My14ZVU5V1NzREx5ZHpLMkhUdWtVLVJLcXRPTXlmaWsxenhXRnVCOGNHLTBTUTYxRmtwRWtlX1JzZVd2Rk03cTBJMHJtR3U1bDFMRVpI?oc=5",
+      "summary": "[기획-메르코스코프] 파라과이, 자동차 부품산업 급성장…중남미 新생산거점 부상 국제통상신문",
+      "source": "국제통상신문",
+      "domain": "news.google.com",
+      "category": "domestic",
+      "published": "2026-12-27T05:24:52+00:00",
+      "byd_ev": false
+    },
     {
       "title": "BMW도 제쳤던 혼다, 22년 만에 韓 철수",
       "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5MV0RENndnbVBuWl9Ua0FrT3BLUGpOQUQ4bUd6VVJuZ3hmLVJlRnJUMDA2emk5RkNESVdHbl95TkFEMkJWWUVJQXhXUVNvWGlEbE16cEY2N0plLThlc05BQlpUVXRKUkRXR0E?oc=5",
@@ -69,6 +349,16 @@
       "byd_ev": true
     },
     {
+      "title": "[EV 트렌드] '이젠 유럽도 중국차 시대?' BYD, 영국 전기차 시장 왕좌 차지",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNcm5pTDZla3M3MVJGYXJFRVdiOU9QRVFaU3dfVlU3ZnpybF9tREtZaERLV1R2dnAzN1BlZ2p1SE9oc1RFWnUwN2QwM2Y0S2xKWjRKVHVjYXBCLW9fdTN6WGhJV19tTlQyNjhlYWRJMHVlQjlrNzhQdDBHdTl6aHlxcVZRRnk1dGxtUjJqTTYtZXFXUQ?oc=5",
+      "summary": "[EV 트렌드] '이젠 유럽도 중국차 시대?' BYD, 영국 전기차 시장 왕좌 차지 다나와 자동차",
+      "source": "다나와 자동차",
+      "domain": "news.google.com",
+      "category": "domestic",
+      "published": "2026-12-27T03:57:28+00:00",
+      "byd_ev": true
+    },
+    {
       "title": "[세계 수소경제 대전환 ⑩] 현대자동차의 수소 승부수…정의선의 HTWO는 성공할 것인가",
       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAzOEc0MjNnWGlEQU0zcnlEMmo5eVJJbVl2VW5KbDBwVjd0ZDFVUkktdkt1Tkpqai1rOEdWbnoyNHpNdGNoYkx5a3RrV1JjWWszMFZUdE5sclllb09wSDJFSktPUW02VUNvVkx5TA?oc=5",
       "summary": "[세계 수소경제 대전환 ⑩] 현대자동차의 수소 승부수…정의선의 HTWO는 성공할 것인가 https://www.climatepol.com/",
@@ -106,16 +396,6 @@
       "domain": "news.google.com",
       "category": "domestic",
       "published": "2026-12-27T02:31:22+00:00",
-      "byd_ev": false
-    },
-    {
-      "title": "해남군자원순환복합센터, 12월 환경기획전시 연계 ‘캔 자동차 경주’ 체험 성료",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9lWmJUWDhMZUtlRnVMdHNzeUNrcVR2cWFRWjhmSG44SHg5Nk5rUzF1Sm85Unlmam9hekFObWdVZWxKZUFZTEsza09sZDFYMU1uNDVXUkgwT1pPZGhnNWJwbmxDZG15YTlGcS1z?oc=5",
-      "summary": "해남군자원순환복합센터, 12월 환경기획전시 연계 ‘캔 자동차 경주’ 체험 성료 서울뉴스통신",
-      "source": "서울뉴스통신",
-      "domain": "news.google.com",
-      "category": "domestic",
-      "published": "2026-12-27T02:04:06+00:00",
       "byd_ev": false
     },
     {
@@ -209,16 +489,6 @@
       "byd_ev": true
     },
     {
-      "title": "전기차 정비 가능 업체 8.3%... 황운하·장종태, 제도 개선 모색",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBIZjVnZjFrRTJjVkR2aWE4RUllUngxU0d5OVZwYVBiLXJ2cU5PeVlMUFUtV1hpNGRQdlpxa0ZBd3pQZjh5ek1vVFFjdVNOOVJtVENreXpMUlRtdW9zeE1YVWdxR08xaFQxQjR1WmV1NGZXQW8?oc=5",
-      "summary": "전기차 정비 가능 업체 8.3%... 황운하·장종태, 제도 개선 모색 충남일보",
-      "source": "충남일보",
-      "domain": "news.google.com",
-      "category": "domestic",
-      "published": "2026-12-27T00:48:30+00:00",
-      "byd_ev": true
-    },
-    {
       "title": "신형 코나부터 BMW 3시리즈까지...새해 신차 줄줄이 등장",
       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5ULTNCUGpVeXN3U18xdFFsZW02V1lRMUUwZThkMkxYbTJlR2Z0eTNZY2d6REI2Zm1FY3Z2ejlHZ1pPVnBjbUFpcjJySDlVRHNqNWZRdkJvLVZCcnJadElpQTJvaXZIcWQ1VThyaw?oc=5",
       "summary": "신형 코나부터 BMW 3시리즈까지...새해 신차 줄줄이 등장 생생비즈플러스",
@@ -269,16 +539,6 @@
       "byd_ev": true
     },
     {
-      "title": "현대차, 빈패스트·토요타 이어 베트남 '3위' 굳히기…기아 '톱5' 추격",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBxRjRYUTNWWFRxQW9zaWFzMUFONFlqTEMxZEkzdFAxM3pvYUIzSHZ0azVIZ3RaQTQzUUc4QXN3b214UHZWYnIxUU1IUU1XRGVGNTNQb3NFLVNIZVM0cFVjNEpRaw?oc=5",
-      "summary": "현대차, 빈패스트·토요타 이어 베트남 '3위' 굳히기…기아 '톱5' 추격 더구루",
-      "source": "더구루",
-      "domain": "news.google.com",
-      "category": "domestic",
-      "published": "2026-12-27T00:17:30+00:00",
-      "byd_ev": false
-    },
-    {
       "title": "AI와 딜러가 함께 바꾸는 자동차 구매 공식",
       "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1QYkVsU1FuT1doam1MYjRKNWdwUHYzSGlsNVNKNDJDLTVfQW41SlFQeGhSWHJCZzhtbFM4Qm9aOUR6SmhQTVhhMlJQY3pXVFl1RzAzdGxR?oc=5",
       "summary": "AI와 딜러가 함께 바꾸는 자동차 구매 공식 지디넷코리아",
@@ -309,6 +569,16 @@
       "byd_ev": false
     },
     {
+      "title": "광주시, 성남~장호원 자동차전용도로 진출입로 개통…교통혼잡 완화 기대",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5QakhrdFdHa3UzbGhuR3AzVlgxelhxcS1tam9OTnlRa3JaWjk4MTFubWVwUnpYWDMta3RDSW9oOVBDUm1TWFhxaHV3RGthTXVvc1BKSHMyaHpRbjNoYVpnSkRsdk5VeTVvUG8tc2dtV3I?oc=5",
+      "summary": "광주시, 성남~장호원 자동차전용도로 진출입로 개통…교통혼잡 완화 기대 신아일보",
+      "source": "신아일보",
+      "domain": "news.google.com",
+      "category": "domestic",
+      "published": "2026-12-27T00:03:05+00:00",
+      "byd_ev": false
+    },
+    {
       "title": "팰리세이드보다 더 큰데 싸다! BYD 덴자 N8, 44일 만에 1만대 돌파..한국 온다",
       "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5LM1lQM1U5dG9vZ1FVSXpMbnR2U2RHS3RVY2NWamoxd1JobDVhNDdkb3FiRWZNZVhrVFNTQkNTa1RIV0dOUEdiMlktLWhBbk92ZzEyX2xlalBVcmV5Mm9PT3VkMmFpdw?oc=5",
       "summary": "팰리세이드보다 더 큰데 싸다! BYD 덴자 N8, 44일 만에 1만대 돌파..한국 온다 카가이",
@@ -316,6 +586,16 @@
       "domain": "news.google.com",
       "category": "domestic",
       "published": "2026-12-26T23:59:22+00:00",
+      "byd_ev": true
+    },
+    {
+      "title": "독일에 이어 프랑스도 올 해부터 전기차 보조금 삭감",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5YTUs5WVQ0dVFVaWo0dGRzQk1XQkJKanpkSkE2X2pmeTBjY0NTX1BsSUJTcHQyb1MwTHozQjdjUmdScUtuMzVIQlhvNmpnMmhESzEySE1lVHdxX0ZrSWc?oc=5",
+      "summary": "독일에 이어 프랑스도 올 해부터 전기차 보조금 삭감 다나와 자동차",
+      "source": "다나와 자동차",
+      "domain": "news.google.com",
+      "category": "domestic",
+      "published": "2026-12-26T23:57:15+00:00",
       "byd_ev": true
     },
     {
@@ -327,289 +607,69 @@
       "category": "domestic",
       "published": "2026-12-26T23:39:09+00:00",
       "byd_ev": true
-    },
-    {
-      "title": "[2026결산⑩/배터리] 전기차 빈자리 채운 ESS…보조금 없는 수익화 과제로",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1KYU00c0o5VjBvZXJoLXR4Qjk4WTFZUi0wTHc5ZVNjcW5PWElyUUZPdW5iY3Rpb1hpSTdkdWtuN1RJeHZCMXJQRHpZZlNGNWtnT0JiMFlYMWpIaVVGUFZWcjBoa1kzLTNYWXpfRFVRUS1MUkk?oc=5",
-      "summary": "[2026결산⑩/배터리] 전기차 빈자리 채운 ESS…보조금 없는 수익화 과제로 디지털투데이",
-      "source": "디지털투데이",
-      "domain": "news.google.com",
-      "category": "domestic",
-      "published": "2026-12-26T23:30:00+00:00",
-      "byd_ev": true
-    },
-    {
-      "title": "[미리보는 CES 2027]④기아 PBV에 아틀라스·로보택시까지…현대차그룹, 피지컬 AI 생태계 확장",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE44X1ZjNTZ0QUlrNExvMEkySjBkS2hyeVBNRjFjS013Q21nWUxSdm01RHJIbUxpWjQwYWozQXRfdFM4Vk05ano3M0R6TGlNdnpqYldGSUVDQnlwWk44blhOZg?oc=5",
-      "summary": "[미리보는 CES 2027]④기아 PBV에 아틀라스·로보택시까지…현대차그룹, 피지컬 AI 생태계 확장 아시아경제",
-      "source": "아시아경제",
-      "domain": "news.google.com",
-      "category": "domestic",
-      "published": "2026-12-26T23:00:00+00:00",
-      "byd_ev": false
-    },
-    {
-      "title": "내년 국내 자동차 시장, 하이브리드·전기차 신차 출시 예정",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1vMGxzSUNLZ0l5Y21vWmM4OGlEZXBpSnRHc1Y3QTAwTU5FNjlWMmptRWlTeE42UDdvQzBaY2pTaEZWOE1ZOUUtcklVdw?oc=5",
-      "summary": "내년 국내 자동차 시장, 하이브리드·전기차 신차 출시 예정 재경일보",
-      "source": "재경일보",
-      "domain": "news.google.com",
-      "category": "domestic",
-      "published": "2026-12-26T22:11:00+00:00",
-      "byd_ev": true
-    },
-    {
-      "title": "[자동차인사이드]BYD, 中 고속도로 충전소 3000곳 완공…내년 6000곳·유럽 3000곳으로 확대",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOZHNzcjAzN2RIdTVnR2tvdGJDMHd1R29tNW45MVB5a2lFM19vZk1XSl9IMnpWNlZHVnJ4bXRLbS1IdFFldFFZQk5OdWZEa19rSTRXYVN6ZHM3eTcyd3dQWDNTOEVBUWhiSDA3eDczZGlyT1ZMTEdNRG1xdVI5VkY2dEpB?oc=5",
-      "summary": "[자동차인사이드]BYD, 中 고속도로 충전소 3000곳 완공…내년 6000곳·유럽 3000곳으로 확대 글로벌이코노믹",
-      "source": "글로벌이코노믹",
-      "domain": "news.google.com",
-      "category": "domestic",
-      "published": "2026-12-26T22:06:09+00:00",
-      "byd_ev": true
-    },
-    {
-      "title": "현대차·기아·KGM, 내년 신차 경쟁 본격화...‘코나·스포티지·렉스턴 PHEV’ 출격",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5UeU9oM0xiTHBadHVXbXhrWXVCcDNzZUZnbTZmVTdFd1YtaS1fRTZBanlfWWJmTzJMVGR5ZjNWVFk0NVEzNi1xNFpPV3kzZjZwd1lwN0JaS3lHN3VjQ2hlMVVB?oc=5",
-      "summary": "현대차·기아·KGM, 내년 신차 경쟁 본격화...‘코나·스포티지·렉스턴 PHEV’ 출격 CWN",
-      "source": "CWN",
-      "domain": "news.google.com",
-      "category": "domestic",
-      "published": "2026-12-26T22:05:54+00:00",
-      "byd_ev": true
-    },
-    {
-      "title": "코나·스포티지·렉스턴 PHEV…중국차 공세 맞설 내년 신차는",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5xSlBPS0w3QUxza0xLYnc1RlVHN21YdHR1bnhXZ2VpWHg3MXNka0Q5VkdjS2hGQjRVZVNiVllueW5idHFsTmVYNklOSlNaajNDbDZJSGZFdl9XODTSAWBBVV95cUxNd29Fczk5c1hVQ1B6eXZyVHYtS3c3QXR2OXlsSzdkTFdHbV9zcDgzdjRrWDRlTlpwQy1xU1l6dEx1NXNBUHo4YS1kcWQweGdya3RVa1N5MHJ3Rk1pYUt1Zko?oc=5",
-      "summary": "코나·스포티지·렉스턴 PHEV…중국차 공세 맞설 내년 신차는 연합뉴스",
-      "source": "연합뉴스",
-      "domain": "news.google.com",
-      "category": "domestic",
-      "published": "2026-12-26T22:01:00+00:00",
-      "byd_ev": true
-    },
-    {
-      "title": "오세아니아 권역본부 신설한 현대차, 뉴질랜드 직영 법인 설립…19년 총판 체제 흔들리나",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1oZnRDUno0a0pXYUVTT2VfblVzQmgzVmdpMWZRMzVGaGwtZnBuMGJkRDFZTzFqQV9hS0Z0U0RvaVhCRU5oVU14a3UteDFaeV9SMk10WFp6Q3BUZ2xmVjdteDgycw?oc=5",
-      "summary": "오세아니아 권역본부 신설한 현대차, 뉴질랜드 직영 법인 설립…19년 총판 체제 흔들리나 더구루",
-      "source": "더구루",
-      "domain": "news.google.com",
-      "category": "domestic",
-      "published": "2026-12-26T22:00:19+00:00",
-      "byd_ev": false
-    },
-    {
-      "title": "[현대코퍼레이션50년-26]자동차부품 수출과 일본 시장 개척 선두에 서다",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1pZE55RnNhMUhGLXNPRUJ6Vm1LM1dwTDBJVzJFZVZmYXcyRmxiYU5SX29iWlVVQnhoa3RpaElLY1ZNNlh5WGROWDR3VXhYbGJaV3FMRnNGRmN2empxZGpjX0FCZGF2TXRwVFZvVzV3OWlkQ2Y3NlhnQXhfUFU?oc=5",
-      "summary": "[현대코퍼레이션50년-26]자동차부품 수출과 일본 시장 개척 선두에 서다 빅데이터뉴스",
-      "source": "빅데이터뉴스",
-      "domain": "news.google.com",
-      "category": "domestic",
-      "published": "2026-12-26T22:00:00+00:00",
-      "byd_ev": false
-    },
-    {
-      "title": "[아이! 지식공장] 전기차도 추위를 탄다?⋯冬 배터리가 힘을 못 쓰는 이유",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9WLWVLZm1zbUhId3I2OFhwS0ZiYUdhMkE3QzBwLXlCRE1pUW5wTDBzR1V5ZTRsdVVLYVNEQVZPMF9VZDlmbVJVT1FITQ?oc=5",
-      "summary": "[아이! 지식공장] 전기차도 추위를 탄다?⋯冬 배터리가 힘을 못 쓰는 이유 아이뉴스24",
-      "source": "아이뉴스24",
-      "domain": "news.google.com",
-      "category": "domestic",
-      "published": "2026-12-26T22:00:00+00:00",
-      "byd_ev": true
-    },
-    {
-      "title": "하이브리드차, 물가 8.3% 상승…전기차는 가격 경쟁에 1% 하락",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4weFVUQUktd3hEV3U2ZnFJUDhvV0tNSzZWZWxjVG5wNnUtQ0dBcHhQNmVuOWQzRXdRRlB1aWNGRGROTmRFSE81LUFjTllOdkk5SjlQY0FaUnRIUjlkTS1rMnBR?oc=5",
-      "summary": "하이브리드차, 물가 8.3% 상승…전기차는 가격 경쟁에 1% 하락 CWN",
-      "source": "CWN",
-      "domain": "news.google.com",
-      "category": "domestic",
-      "published": "2026-12-26T21:54:13+00:00",
-      "byd_ev": true
-    },
-    {
-      "title": "하이브리드차 8% 오르고 전기차 1% 내리고…엇갈린 자동차 물가",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE12UXB4U3VwUVRFYUl6MDR5Wjk3a2ZrSk83Rzc5NjMtQm9tMWZ3MVdZUEx0N0xJMHBGS2NNQkthTTNNanZZMFU5SV9FT3pfeHJuUFVuaFZsT0pCaEnSAWBBVV95cUxPaHZVcFA1a1FsMzU2MW5PQUh2V0FTVDl2RGQ0ZEFTcFgyVmV3Z3NCQ3pvX1BmZXpPT3FWZW9kTkd0dWpGcS1hSS0zVlJvSlA2YkVmamlLc1JUNDFJdEFOVFY?oc=5",
-      "summary": "하이브리드차 8% 오르고 전기차 1% 내리고…엇갈린 자동차 물가 연합뉴스",
-      "source": "연합뉴스",
-      "domain": "news.google.com",
-      "category": "domestic",
-      "published": "2026-12-26T21:31:01+00:00",
-      "byd_ev": true
-    },
-    {
-      "title": "‘中 물류 대란’ 피해 직항로 뚫은 마쓰다… 日 자동차의 동남아 생존 전략",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNbTRGX0pjdTJZUjJvV1NFV2xTalA3cWhoelluM0U1YW5UWTJvdHlURWhYZkxwNi1zSXJrS0NDa2MwNUdjUDY0NHBoSXYzakdxR1hUUjAwWWZrY1FrVldvMF9FWkhWUXFWRjVQTHZfU2dNOHUzZGE1UWNsS2c3NzBMaGh3?oc=5",
-      "summary": "‘中 물류 대란’ 피해 직항로 뚫은 마쓰다… 日 자동차의 동남아 생존 전략 글로벌이코노믹",
-      "source": "글로벌이코노믹",
-      "domain": "news.google.com",
-      "category": "domestic",
-      "published": "2026-12-26T21:25:00+00:00",
-      "byd_ev": false
-    },
-    {
-      "title": "‘가성비’로 세계 뚫던 中 전기차, 해외서 ‘수리·보험 장벽’에 발목",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOdTVHeXNtU1JEOVdwdlZsVE93Y1RNU2hjTUlaaG9mYW5aMDBrVUNGZ2NNS3B1YWhRN2ZYcno1dGxzRXNUQlV2NjhDQ2lNSWhURTNTR0ljTGZJS3lETnhzYWtQRHQ1bUppNXI2WVplV3pXbnpibGdLQ1lRdUdWUHlWeXBn?oc=5",
-      "summary": "‘가성비’로 세계 뚫던 中 전기차, 해외서 ‘수리·보험 장벽’에 발목 글로벌이코노믹",
-      "source": "글로벌이코노믹",
-      "domain": "news.google.com",
-      "category": "domestic",
-      "published": "2026-12-26T21:15:00+00:00",
-      "byd_ev": true
-    },
-    {
-      "title": "日 자동차 對中 투자, 반기 만에 역대 최악… EV 쇼크에 무너진 성장 신화",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQdXZ2MXhqX3preGZaWXhOcDBFbUtDUHk1bEJYdnZPMmtWWWtjMkJrc0V6VFdPNUwyN1dybTRuN3VIOFJ3M0hTaUp1bjYzT0htMUxHYkRkeXVTbG9tbDF4RFVCMXZPR0RDeTBNYkcwT0FHTlladjhsSFo0WEUxUzhodHVn?oc=5",
-      "summary": "日 자동차 對中 투자, 반기 만에 역대 최악… EV 쇼크에 무너진 성장 신화 글로벌이코노믹",
-      "source": "글로벌이코노믹",
-      "domain": "news.google.com",
-      "category": "domestic",
-      "published": "2026-12-26T21:05:00+00:00",
-      "byd_ev": true
-    },
-    {
-      "title": "〔자동차 인사이드〕 인도 車시장 542만대 전망…현대차·기아 점유율 희비",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPM0lJYmJzd1pham0zWnk1QWY4MFJ1bm9VSFNLMGRQMVM2b21BaDh4S0h0T2pTVkFNMUVUR2VtRk1scHBMZk9HRlBuSlJmZlNRUnpLS2d5M1pvOEZDZ3ZpUEJmbDZUTVFNZzZYTVljZGlxUjdmUGJfTXVNYVdLNEtpVFBB?oc=5",
-      "summary": "〔자동차 인사이드〕 인도 車시장 542만대 전망…현대차·기아 점유율 희비 글로벌이코노믹",
-      "source": "글로벌이코노믹",
-      "domain": "news.google.com",
-      "category": "domestic",
-      "published": "2026-12-26T20:15:26+00:00",
-      "byd_ev": false
-    },
-    {
-      "title": "한파에 자동차도 비상…겨울철 안전운전 위한 차량 관리 7가지",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE52aDRqWjFFRXRTLTlCQkxwR3EtVEZkeDN4NGxVeC1WbGxOVFRYamo3c09XTFFORGk0bE1kQWYzYmFGNmNHdXpEOXByMGh3bndIaVJnb3FFWmdTNk1fM0wwRzU2TTNYanRlZTN1bVFYZw?oc=5",
-      "summary": "한파에 자동차도 비상…겨울철 안전운전 위한 차량 관리 7가지 전남일보|진일보",
-      "source": "전남일보|진일보",
-      "domain": "news.google.com",
-      "category": "domestic",
-      "published": "2026-12-26T20:07:00+00:00",
-      "byd_ev": false
-    },
-    {
-      "title": "제네시스, 2030년까지 22종 신차 투입 '북미 시장 공략 가속'",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE10aUxtbkpQUFVWVlEtUmFUM0VydVpyYzREYl9YSHNWWmNwUTZlbmRCdTVvVmZuNHAydkNQTE1adl85cXRueGF2SV9MS1c1NGN4MDd3bjRNMk8yTzVkeFMybHp3?oc=5",
-      "summary": "제네시스, 2030년까지 22종 신차 투입 '북미 시장 공략 가속' mauto.danawa.com",
-      "source": "mauto.danawa.com",
-      "domain": "news.google.com",
-      "category": "domestic",
-      "published": "2026-12-26T19:21:34+00:00",
-      "byd_ev": false
-    },
-    {
-      "title": "캐나다 올해 전기차 리베이트 4억6천만 불 규모",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1iM3RWaWhUTjl6UGR3TnV6aTh6TnJONnluaXJLN0RUQ1ZoQTVGeEVQbUVHYkNmNVphZTY5MDdzeDRQNGxHT3FkQndpTDIwbDFMUE5j?oc=5",
-      "summary": "캐나다 올해 전기차 리베이트 4억6천만 불 규모 캐나다 한국일보",
-      "source": "캐나다 한국일보",
-      "domain": "news.google.com",
-      "category": "domestic",
-      "published": "2026-12-26T18:17:07+00:00",
-      "byd_ev": true
-    },
-    {
-      "title": "日 전기차 보조금 40% 삭감…현대차 인스터 28만2000엔",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPRWUwRGhxSE5VOGtEQlVSeDFKMklxOXRuNzFVVHllcEd3Z3ZGVUNGdWZtbTc2WklEY0xBM1hWdnJPcDBXdnY0SjJVZ1dVdEVOamlNdENWMF8wdFkteWFaSE1ibzI4WjhkRVN5ZVBVanVDbW4tNVJ4Q3dpTXVrVWN4WmRB?oc=5",
-      "summary": "日 전기차 보조금 40% 삭감…현대차 인스터 28만2000엔 글로벌이코노믹",
-      "source": "글로벌이코노믹",
-      "domain": "news.google.com",
-      "category": "domestic",
-      "published": "2026-12-26T18:00:00+00:00",
-      "byd_ev": true
-    },
-    {
-      "title": "BYD, 터키 전기차 공장 건설 강행…2026년 말 가동 목표",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5JRnN5MUtDWHZObjlvTFgzakNtUXQwWWJvVlpuZjZfbld0QXU5Z3hsZllrODFSSEZMVm9PeDJYVzRaYlVCU05LR2tmZHRSYmV4VGI0RUtsNDR4emV4dXc?oc=5",
-      "summary": "BYD, 터키 전기차 공장 건설 강행…2026년 말 가동 목표 다나와 자동차",
-      "source": "다나와 자동차",
-      "domain": "news.google.com",
-      "category": "domestic",
-      "published": "2026-12-26T17:40:17+00:00",
-      "byd_ev": true
-    },
-    {
-      "title": "정부, 민간 자동차 불법·부실 검사소 201곳 합동점검",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5ZaV9vOExYZDVwck1SSHctU19PMVlUalJWV2txOV9CMGFHVHYzMEVUNmVhb2dUOTl6blNGdEhpc3dUdkJDd09aempFYnZEZnB2ZU1nUmFkc2dHZUtlcFltY0M3bEVKT3Bkd1JEdQ?oc=5",
-      "summary": "정부, 민간 자동차 불법·부실 검사소 201곳 합동점검 교통뉴스",
-      "source": "교통뉴스",
-      "domain": "news.google.com",
-      "category": "domestic",
-      "published": "2026-12-26T17:00:00+00:00",
-      "byd_ev": false
-    },
-    {
-      "title": "반값 전기차를 구현하는 방법은?",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBCemdjY1NGUlhqZVJVTDhmUVVmTWhqbDRTX0NCMjRPZm5CdHBXOXpDdE5Vc2YyYXA3Rk45R1VuNFJ3Mmd6ZEtJNU01Y3R1N3A2MXFRUGJ3Smpiem1NN1E?oc=5",
-      "summary": "반값 전기차를 구현하는 방법은? 다나와 자동차",
-      "source": "다나와 자동차",
-      "domain": "news.google.com",
-      "category": "domestic",
-      "published": "2026-12-26T15:35:52+00:00",
-      "byd_ev": true
-    },
-    {
-      "title": "[우리 집 패밀리카 안전성은?③] 중국차는 위험하다?…BYD, 어린이 보호 성능 BMW 앞서고 테슬라와 동점",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9ENXdXRWZPQk0xYlRMSG90TGdGcGtrVlV0MnNoQ2JBREpLdHNrclcycEdWbE8wXzRHd05kRXRHdnozbFBYdkREQUZBR3pvQ1YxWC1WY01Ob01KQ2liRnc?oc=5",
-      "summary": "[우리 집 패밀리카 안전성은?③] 중국차는 위험하다?…BYD, 어린이 보호 성능 BMW 앞서고 테슬라와 동점 더구루",
-      "source": "더구루",
-      "domain": "news.google.com",
-      "category": "domestic",
-      "published": "2026-12-26T15:00:24+00:00",
-      "byd_ev": true
-    },
-    {
-      "title": "다나와자동차, 9월 신차 견적문의 1위는 '기아차 쏘렌토'",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5xY21QbGxqZGU1ZGpNeUgtQm9iZFJNVjZjZXZ2U0NwUkl1OFByU0tkZk1SbXZrMlZpY1k3WXU1LThzODVPdDdydUFaUHRfU3FqUGkwRURycHV0N2lQUGc?oc=5",
-      "summary": "다나와자동차, 9월 신차 견적문의 1위는 '기아차 쏘렌토' 다나와 자동차",
-      "source": "다나와 자동차",
-      "domain": "news.google.com",
-      "category": "domestic",
-      "published": "2026-12-26T15:00:12+00:00",
-      "byd_ev": false
-    },
-    {
-      "title": "현대차·기아, 국내 3개 대학과 전기차 에너지 관리 공동연구실 설립",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5IQm5MZW5hYzBpSkZrSlR1dWg1VGdOb2tMcS1iY2pkRndRZUtrZ2pka3ZmZkRGNG9NQ1IwNWhJdXBJQlVtaFF6TU9uWm14WWotUmQ5cmxHUms1QTlZTmc?oc=5",
-      "summary": "현대차·기아, 국내 3개 대학과 전기차 에너지 관리 공동연구실 설립 다나와 자동차",
-      "source": "다나와 자동차",
-      "domain": "news.google.com",
-      "category": "domestic",
-      "published": "2026-12-26T15:00:00+00:00",
-      "byd_ev": true
-    },
-    {
-      "title": "중국 BYD, 태국에 전기차 공장 건설 개시",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE13NU5vVEt1QkI0SjFXR3ZncHlOZEw4d2UyMHBEQ1pnYUpXMS1QZ1NvY1luOWtkWGl5TTA4RDQzaUgzdTkzVEhpdkRLLVJPeGVrQmtuSEZMTW15YkxOWTYtTXUyLUhrWlM3NnBnSlNCU3ZoaXM?oc=5",
-      "summary": "중국 BYD, 태국에 전기차 공장 건설 개시 mauto.danawa.com",
-      "source": "mauto.danawa.com",
-      "domain": "news.google.com",
-      "category": "domestic",
-      "published": "2026-12-26T14:52:53+00:00",
-      "byd_ev": true
-    },
-    {
-      "title": "[김흥식 칼럼] 토요타, 70년 앙숙 \"더 큰 적 막으려 더 가벼운 적을 품을까?\"",
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9Xd3R4MDdTN3A0M1lxeHJHQ3Fpb2g1ZTlGN0l6T0l4NlBVclZoMHJNTldZclU3NVZmN2VxQzlaNEhwM0xHZzR6WER0Mzg?oc=5",
-      "summary": "[김흥식 칼럼] 토요타, 70년 앙숙 \"더 큰 적 막으려 더 가벼운 적을 품을까?\" 다나와 자동차",
-      "source": "다나와 자동차",
-      "domain": "news.google.com",
-      "category": "domestic",
-      "published": "2026-12-26T14:34:46+00:00",
-      "byd_ev": false
-    },
-    {
-      "title": "테슬라식 터치스크린 변속에 제동… 중국, 자동차 핵심 기능 안전기준 강화",
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBmdXZkWG5BUlhGV2g2b214Smd0dXNhMUFpM2d1ODBwcXBkSzV3Y2JpNTFYMXNUWl9BZE91MXkzU3NDQXFieUhfUGFEd0I?oc=5",
-      "summary": "테슬라식 터치스크린 변속에 제동… 중국, 자동차 핵심 기능 안전기준 강화 다나와 자동차",
-      "source": "다나와 자동차",
-      "domain": "news.google.com",
-      "category": "domestic",
-      "published": "2026-12-26T14:34:46+00:00",
-      "byd_ev": true
     }
   ],
   "international": [
+    {
+      "title": "BYD brings Tesla FSD-like city navigation to budget models like Seagull, covering 3 million users in China",
+      "link": "https://cnevpost.com/2026/12/27/byd-brings-tesla-fsd-like-city-navigation-to-budget-models/?ref=rss",
+      "summary": "BYD has launched its largest-ever driver-assistance OTA upgrade, adding free city navigation to its entry-level vision-only God's Eye C syst…",
+      "source": "CnEVPost",
+      "domain": "cnevpost.com",
+      "category": "international",
+      "published": "2026-12-27T12:35:33+00:00",
+      "byd_ev": true
+    },
+    {
+      "title": "BYD brings Tesla FSD-like city navigation to budget models like Seagull, covering 3 million users in China",
+      "link": "https://cnevpost.com/2026/12/27/byd-brings-tesla-fsd-like-city-navigation-to-budget-models/?ref=rss_byd",
+      "summary": "BYD has launched its largest-ever driver-assistance OTA upgrade, adding free city navigation to its entry-level vision-only God's Eye C syst…",
+      "source": "CnEVPost-BYD",
+      "domain": "cnevpost.com",
+      "category": "international",
+      "published": "2026-12-27T12:35:33+00:00",
+      "byd_ev": true
+    },
+    {
+      "title": "BYD to increase stake in Horizon Robotics, deepening smart driving and embodied AI ties",
+      "link": "https://cnevpost.com/2026/12/27/byd-increase-stake-horizon-robotics-deepening-smart-driving-ties/?ref=rss",
+      "summary": "BYD plans to spend about HK$390 million ($49.8 million) to subscribe for 113.4 million Class B ordinary shares of Horizon Robotics. Read the…",
+      "source": "CnEVPost",
+      "domain": "cnevpost.com",
+      "category": "international",
+      "published": "2026-12-27T11:28:20+00:00",
+      "byd_ev": true
+    },
+    {
+      "title": "BYD to increase stake in Horizon Robotics, deepening smart driving and embodied AI ties",
+      "link": "https://cnevpost.com/2026/12/27/byd-increase-stake-horizon-robotics-deepening-smart-driving-ties/?ref=rss_byd",
+      "summary": "BYD plans to spend about HK$390 million ($49.8 million) to subscribe for 113.4 million Class B ordinary shares of Horizon Robotics. Read the…",
+      "source": "CnEVPost-BYD",
+      "domain": "cnevpost.com",
+      "category": "international",
+      "published": "2026-12-27T11:28:20+00:00",
+      "byd_ev": true
+    },
+    {
+      "title": "Nio flagship SUV ES9 reaches 50,000 cumulative deliveries, latest 10,000 taking 46 days",
+      "link": "https://cnevpost.com/2026/12/27/nio-es9-50000-cumulative-deliveries/?ref=rss",
+      "summary": "The latest milestone means at least 4,670 units of the ES9 were delivered in the first 27 days of December. Read the full article on CnEVPos…",
+      "source": "CnEVPost",
+      "domain": "cnevpost.com",
+      "category": "international",
+      "published": "2026-12-27T10:25:00+00:00",
+      "byd_ev": true
+    },
+    {
+      "title": "SpaceX Trump Accounts get a second wave of 2 share transfers, Musk says",
+      "link": "https://www.teslarati.com/spacex-trump-accounts-two-shares-transfer/",
+      "summary": "Musk says SpaceX will transfer 2 shares to Trump Accounts claimed after last week's distribution. The post SpaceX Trump Accounts get a secon…",
+      "source": "Teslarati",
+      "domain": "teslarati.com",
+      "category": "international",
+      "published": "2026-12-27T08:23:11+00:00",
+      "byd_ev": false
+    },
     {
       "title": "Xiaomi's updated SU7 Ultra to arrive in Q2 2027 amid intensifying performance EV rivalry",
       "link": "https://cnevpost.com/2026/12/27/xiaomi-updated-su7-ultra-to-q2-2027/?ref=rss",
@@ -631,7 +691,7 @@
       "byd_ev": true
     },
     {
-      "title": "This 1981 Corvette Sat In A Garage For Years. Then It Was Brought It Back To Life",
+      "title": "This 1981 Corvette Sat In A Garage For Years. Then It Was Brought Back To Life",
       "link": "https://www.motor1.com/news/819959/1981-corvette-detailing-revival/",
       "summary": "Despite the grime, the C3 is in remarkable condition.",
       "source": "Motor1",
@@ -1149,69 +1209,99 @@
       "category": "international",
       "published": "2026-12-24T09:35:52+00:00",
       "byd_ev": true
-    },
-    {
-      "title": "Aston Martin's New $1.3 Million Supercar Just Ran A 9-Second Quarter-Mile",
-      "link": "https://www.motor1.com/news/819995/aston-martin-valhalla-drag-record/",
-      "summary": "Shane's hybrid Aston Martin Valhalla clocks 9.66 seconds at 142.49 mph and a rollout-corrected 2.1-second 0-60 on Dragy's timer.",
-      "source": "Motor1",
-      "domain": "motor1.com",
-      "category": "international",
-      "published": "2026-12-24T09:13:30+00:00",
-      "byd_ev": false
-    },
-    {
-      "title": "Nissan Reportedly Ditches Plans For An All-Electric GT-R",
-      "link": "https://www.motor1.com/news/819991/nissan-gtr-r36-electric-hybrid/",
-      "summary": "Best Car reports an all-electric Nissan GT-R is off the table, while Nissan’s own comments keep a hybrid R36 path open.",
-      "source": "Motor1",
-      "domain": "motor1.com",
-      "category": "international",
-      "published": "2026-12-24T08:40:15+00:00",
-      "byd_ev": false
-    },
-    {
-      "title": "Nio battery asset operator Mirattery completes $83.2 million first expansion of power battery REIT",
-      "link": "https://cnevpost.com/2026/12/24/mirattery-completes-first-expansion-power-battery-reit/?ref=rss",
-      "summary": "The expansion raised 558 million yuan ($83.2 million), with proceeds used to acquire new power battery assets. Read the full article on CnEV…",
-      "source": "CnEVPost",
-      "domain": "cnevpost.com",
-      "category": "international",
-      "published": "2026-12-24T08:31:34+00:00",
-      "byd_ev": true
-    },
-    {
-      "title": "Feds May Let Cars Hit Pedestrians During Emergency Braking Tests",
-      "link": "https://www.motor1.com/news/819986/nhtsa-pedestrian-aeb-contact-rules/",
-      "summary": "Public comments on FMVSS No. 127 ask whether lab tests should count minor pedestrian dummies contact while keeping real-world no-contact exp…",
-      "source": "Motor1",
-      "domain": "motor1.com",
-      "category": "international",
-      "published": "2026-12-24T08:09:03+00:00",
-      "byd_ev": false
-    },
-    {
-      "title": "Tesla Cybercab army spotted in downtown Dallas right after a massive Texas registration surge",
-      "link": "https://www.teslarati.com/tesla-cybercab-downtown-dallas-staging-lot/",
-      "summary": "A downtown Dallas Cybercab lot with an estimated 60 to 80 Tesla vehicles surfaced Wednesday. The post Tesla Cybercab army spotted in downtow…",
-      "source": "Teslarati",
-      "domain": "teslarati.com",
-      "category": "international",
-      "published": "2026-12-24T07:40:05+00:00",
-      "byd_ev": true
-    },
-    {
-      "title": "Nissan Reportedly Turns To Toyota For Help With Its Hybrid Future",
-      "link": "https://www.motor1.com/news/819980/toyota-nissan-hybrid-talks/",
-      "summary": "Nissan's US hybrid strategy could shift if Toyota supplies systems, but both automakers stress discussions are ongoing and no deal exists.",
-      "source": "Motor1",
-      "domain": "motor1.com",
-      "category": "international",
-      "published": "2026-12-24T07:20:00+00:00",
-      "byd_ev": false
     }
   ],
   "official": [
+    {
+      "title": "에어백 금속 파편 튈 위험…혼다 1,472대 다카타 가스발생기 리콜",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1hU0k5YXhndDdPXzMxX1hVSHdjSHY3ckRLeHRvaWJvX2xzRDhWQlFvV19QSUFQRUdIWHlrekR6YjZIdjdhRXYzX1gzOTI0VTk5Nm9NeFhNbnJKVndDckcxaHBaOXBxMVU?oc=5",
+      "summary": "에어백 금속 파편 튈 위험…혼다 1,472대 다카타 가스발생기 리콜 씨원뉴스",
+      "source": "씨원뉴스",
+      "domain": "news.google.com",
+      "category": "official",
+      "published": "2026-12-27T12:09:12+00:00",
+      "byd_ev": false
+    },
+    {
+      "title": "현대차 하이브리드 질주…2030년 영업이익률 9% 넘는다 [스타즈IR]",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5ENkc3QThUYWdhaE0teEwxQUJPTHoydDk5SWZ3a0JxRTYtYlkzSERsZ19xN2ZvZFRMU1NpZ1NxdXVjU1BWWjNFdm52VGlGQWFNelHSAVNBVV95cUxPRmxJc09OTFNxenRadUM4NmU1ckxLYWVNRlI5NnBkQUFhYUtVczBJS2RXU1FWNHpnemJRZVZhQzZ4Wm14bnpEbnlnLUgtWkVWa1lMYw?oc=5",
+      "summary": "현대차 하이브리드 질주…2030년 영업이익률 9% 넘는다 [스타즈IR] 서울경제",
+      "source": "서울경제",
+      "domain": "news.google.com",
+      "category": "official",
+      "published": "2026-12-27T08:41:51+00:00",
+      "byd_ev": false
+    },
+    {
+      "title": "폭스바겐 그룹, 2014년 판매량, 매출, 이익 역대 최고",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1sTmg1cXdKV011X3J2Skp6V0VZLWJCUjdyalVKOUkyR3Y5dVZvbHItS2dMLUFidE1TQkpUSHRXaHdYT25EM0h4bm4wZWdhaWdxOGZ6ZWJlUlRWMWY5SVE?oc=5",
+      "summary": "폭스바겐 그룹, 2014년 판매량, 매출, 이익 역대 최고 다나와 자동차",
+      "source": "다나와 자동차",
+      "domain": "news.google.com",
+      "category": "official",
+      "published": "2026-12-27T07:52:05+00:00",
+      "byd_ev": false
+    },
+    {
+      "title": "접지 연결부 끊어지면 구동력·전조등 잃을 위험…포드 머스탱 19만296대 리콜",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBSNzlxeWlhTjBRajhMM1YwVFNhd0Z4cGhjQ3YzeHdJZVdVeFNmNlRrbmszZXozaUZsYS1BTTc1WVZzU3hVRkc3dlVCT0VRSm10R1JzMlJTNnBOVUNUd2laQmRGMUVJdUU?oc=5",
+      "summary": "접지 연결부 끊어지면 구동력·전조등 잃을 위험…포드 머스탱 19만296대 리콜 씨원뉴스",
+      "source": "씨원뉴스",
+      "domain": "news.google.com",
+      "category": "official",
+      "published": "2026-12-27T07:17:06+00:00",
+      "byd_ev": false
+    },
+    {
+      "title": "브레이크 보조 잃거나 페달 무거워질 위험…MOPAR 전자식 브레이크 부스터 206개 리콜",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE10d1BKdTV5R1RRYjlfc2g4SldhU3dYTnFlUmwwdTc3WG5TcURkUDVENUU1OUtHZndrSzdLSkw3Qjk1NzhKcGlzdzRFdk9IQl9uN3VCanJxakIxd3gtc2dFSWVLU21NQkU?oc=5",
+      "summary": "브레이크 보조 잃거나 페달 무거워질 위험…MOPAR 전자식 브레이크 부스터 206개 리콜 씨원뉴스",
+      "source": "씨원뉴스",
+      "domain": "news.google.com",
+      "category": "official",
+      "published": "2026-12-27T07:17:06+00:00",
+      "byd_ev": false
+    },
+    {
+      "title": "Cadillac CT5’s Shocking IIHS Failure: Driver’s Head Hit Sill",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5jRUFxd2dYNjFLNEI5M3VjbmlLYkFmRXRmcENUbGlMcTBUWEZaZnR5V0VnQXV6TDc4cWRDMlhBS2xjVU1zcURsR0ZfNk5vb0ZUMC1xWVJrMk9pd0NtelVkdFJYck83R2VJcFJGUV9iY09xZw?oc=5",
+      "summary": "Cadillac CT5’s Shocking IIHS Failure: Driver’s Head Hit Sill Motor1.com",
+      "source": "Motor1.com",
+      "domain": "news.google.com",
+      "category": "official",
+      "published": "2026-12-27T06:45:33+00:00",
+      "byd_ev": false
+    },
+    {
+      "title": "중국에서 발생하는 많은 자동차 리콜은 단 하나의 결함 때문에 발생합니다.",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB6UG1RQ3pvbzB0aG9yQkxsRVdFYmtTRUJrX28tN1NJT2VNV1JjM19Jc2FFbXFjU3Y4cm51eFF3bkVVNHRmQ1Vza0staVdwZEM0M1czVkd2N1N0bW1ZeGRNSF9WanhQUEdpaWQ0TDR4WGtBVGY4bzNzbVlFNFM?oc=5",
+      "summary": "중국에서 발생하는 많은 자동차 리콜은 단 하나의 결함 때문에 발생합니다. Vietnam.vn",
+      "source": "Vietnam.vn",
+      "domain": "news.google.com",
+      "category": "official",
+      "published": "2026-12-27T06:05:04+00:00",
+      "byd_ev": false
+    },
+    {
+      "title": "Volkswagen ID. Polo Scores Five Stars, But There's A Catch For The Base Model",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1jOHVCZmZoaWJaN29tNUk5eHN2cTFZMEd0TE1fb3V5aEVtM2k1c2pod0NfSDQ1QXA0bExvT3pwU1EwMEtzdmFXWHk5d2RJZTJjbWxia3p6eU11SWpjTkM0VnREUnNlLV9BOTVqdFdOZW8tQQ?oc=5",
+      "summary": "Volkswagen ID. Polo Scores Five Stars, But There's A Catch For The Base Model Motor1.com",
+      "source": "Motor1.com",
+      "domain": "news.google.com",
+      "category": "official",
+      "published": "2026-12-27T05:53:06+00:00",
+      "byd_ev": false
+    },
+    {
+      "title": "GM, 북미에서 SUV 등 82만 5천대 리콜",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA3ZE5KbzY5UzhGaTVaX1E1emlKb0tOMUdyRE1DcUhvMF9YSERIWXZnNF9GajlaQUJ3MjhnbTEtT2JZUHNxNGptU0xSY0RaSi13X0FIeGhfTmkzUURjOHc?oc=5",
+      "summary": "GM, 북미에서 SUV 등 82만 5천대 리콜 다나와 자동차",
+      "source": "다나와 자동차",
+      "domain": "news.google.com",
+      "category": "official",
+      "published": "2026-12-27T05:10:34+00:00",
+      "byd_ev": false
+    },
     {
       "title": "BMW도 제쳤던 혼다, 22년 만에 韓 철수",
       "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5MV0RENndnbVBuWl9Ua0FrT3BLUGpOQUQ4bUd6VVJuZ3hmLVJlRnJUMDA2emk5RkNESVdHbl95TkFEMkJWWUVJQXhXUVNvWGlEbE16cEY2N0plLThlc05BQlpUVXRKUkRXR0E?oc=5",
@@ -1220,6 +1310,16 @@
       "domain": "news.google.com",
       "category": "official",
       "published": "2026-12-27T05:00:00+00:00",
+      "byd_ev": false
+    },
+    {
+      "title": "고유가 직격탄 맞은 아시아 자동차 시장, 에너지 위기가 불러온 판도 변화",
+      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNd01MdFRtMlM4U1pFVGR5cUhqTk1OUXJqd2hNUnBuYmJ5OVliTm5INUt0cWlaNzRLUW1OelhjaFp6T2Fyck9aUHJKUkE3ZEtoVEk1ZFVkaU5xRmRwcnFuVHB6UGZuci1SQ3Q5akk2OWFYOVZfbWxZREdSdTkteE5yMkJTZ05jcEt0Wm5ndU9VcU5oSExnNEZGTnRDcmNMQnhTS3RYYXRZMXd4QWt0My1Lb0FKb1NvTG1VSXZMSFhFdGlyWXd3NHFDa1ZwVHViSlRUUjNxNHpOOGZIclU?oc=5",
+      "summary": "고유가 직격탄 맞은 아시아 자동차 시장, 에너지 위기가 불러온 판도 변화 다나와 자동차",
+      "source": "다나와 자동차",
+      "domain": "news.google.com",
+      "category": "official",
+      "published": "2026-12-27T04:33:28+00:00",
       "byd_ev": false
     },
     {
@@ -1243,6 +1343,16 @@
       "byd_ev": false
     },
     {
+      "title": "비싸진 하이브리드차, 몸값 낮춘 전기차... 전기차 판매 75.6% 급증",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE94bzBidmxKams5eTNHUktqNVZwU1BKVlRqXzhBek9Vb0tpakFsd0VidzZWdnMxMV9ROW5YRnQtZ0VYWWlYaXhnMS1Fb3h5eVZEYXFKRGtwTUkweHBxSDVTekdR?oc=5",
+      "summary": "비싸진 하이브리드차, 몸값 낮춘 전기차... 전기차 판매 75.6% 급증 스포츠월드",
+      "source": "스포츠월드",
+      "domain": "news.google.com",
+      "category": "official",
+      "published": "2026-12-27T02:01:35+00:00",
+      "byd_ev": true
+    },
+    {
       "title": "일본 자동차 업계가 갑자기 중국에서 사상 최대 규모의 순자본을 빼내는 이유는 무엇일까요?",
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQVXByem9FTU9OcV9HdFY0b05RemYybHZJbEhpc2pYQWwwTUp6YXlibEtCbExXTWN5ZW1FQzNPVDV6RzBxeGNPZG9PdF9EWW9RTG1naGJZRlFvbFhwWmJhdWc3QVhxTzBWYnBBZWxNY2c4ajYyMmIwMzM2MmtlUjFlejVNMGR1djZkOXM1cnlMSWJkelFhMEs2a0xVTmh1MWxQ?oc=5",
       "summary": "일본 자동차 업계가 갑자기 중국에서 사상 최대 규모의 순자본을 빼내는 이유는 무엇일까요? Vietnam.vn",
@@ -1251,16 +1361,6 @@
       "category": "official",
       "published": "2026-12-27T01:38:08+00:00",
       "byd_ev": false
-    },
-    {
-      "title": "[이슈&논란] 벤츠 EQB 배터리 화재 리콜에 美 집단소송…獨 법원은 환불 판결, 한국은?",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1tRU9OTFkzUWc3OXNvai1YS3RRV3NlelpNSmRYcDJoU3dEZzd2UURjYU1nMlk0OHJ0V1Z1Y2tCSGxfLWRINlBiNG5YWmdDelRWZENQSkVfTW5JLVYzdW94MQ?oc=5",
-      "summary": "[이슈&논란] 벤츠 EQB 배터리 화재 리콜에 美 집단소송…獨 법원은 환불 판결, 한국은? 뉴스스페이스",
-      "source": "뉴스스페이스",
-      "domain": "news.google.com",
-      "category": "official",
-      "published": "2026-12-27T00:48:46+00:00",
-      "byd_ev": true
     },
     {
       "title": "하이브리드차 값 뛰는데 전기차는 할인 경쟁… 전기차 판매 75.6% 급증",
@@ -1273,13 +1373,33 @@
       "byd_ev": true
     },
     {
+      "title": "[이슈&논란] 벤츠 EQB 배터리 화재 리콜에 美 집단소송…獨 법원은 환불 판결, 한국은?",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1tRU9OTFkzUWc3OXNvai1YS3RRV3NlelpNSmRYcDJoU3dEZzd2UURjYU1nMlk0OHJ0V1Z1Y2tCSGxfLWRINlBiNG5YWmdDelRWZENQSkVfTW5JLVYzdW94MQ?oc=5",
+      "summary": "[이슈&논란] 벤츠 EQB 배터리 화재 리콜에 美 집단소송…獨 법원은 환불 판결, 한국은? 뉴스스페이스",
+      "source": "뉴스스페이스",
+      "domain": "news.google.com",
+      "category": "official",
+      "published": "2026-12-26T23:20:10+00:00",
+      "byd_ev": true
+    },
+    {
       "title": "현대차, 빈패스트·토요타 이어 베트남 '3위' 굳히기…기아 '톱5' 추격",
       "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBxRjRYUTNWWFRxQW9zaWFzMUFONFlqTEMxZEkzdFAxM3pvYUIzSHZ0azVIZ3RaQTQzUUc4QXN3b214UHZWYnIxUU1IUU1XRGVGNTNQb3NFLVNIZVM0cFVjNEpRaw?oc=5",
       "summary": "현대차, 빈패스트·토요타 이어 베트남 '3위' 굳히기…기아 '톱5' 추격 더구루",
       "source": "더구루",
       "domain": "news.google.com",
       "category": "official",
-      "published": "2026-12-27T00:17:30+00:00",
+      "published": "2026-12-26T22:00:17+00:00",
+      "byd_ev": false
+    },
+    {
+      "title": "리어 서브프레임 균열로 충돌 부상 위험…레인지로버 스포츠 136대 리콜",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE41RG4xXzdQc1JGMHQ4dHViOHFLVnVwY1lUQ0FPUEY3ZFZadGdHZkp5T2tlYS12LXJ4MXUwdkZZMEh0NHpiSFhWZVdzWVEzWEpPQVU1aTA1V1g4dzVLMV82bkZCMGdXU00?oc=5",
+      "summary": "리어 서브프레임 균열로 충돌 부상 위험…레인지로버 스포츠 136대 리콜 씨원뉴스",
+      "source": "씨원뉴스",
+      "domain": "news.google.com",
+      "category": "official",
+      "published": "2026-12-26T21:57:43+00:00",
       "byd_ev": false
     },
     {
@@ -1323,13 +1443,13 @@
       "byd_ev": true
     },
     {
-      "title": "독일 자동차 3사, 중국 시장서 고전… 판매량 30% 급감",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE01dkVLNWZuSFUtWFc4THFHSXE2Z3ZVbG9hRm5lM25fQ0QyQnhXX2hCRzFkS0tjM1RNM2RNaHpHcFR2OWg5RXA0WnVnU1labUt5VmFxRTUxNzNsS0ZGZ05ua1F3?oc=5",
-      "summary": "독일 자동차 3사, 중국 시장서 고전… 판매량 30% 급감 mauto.danawa.com",
+      "title": "안전제일이라는 볼보자동차, 제동장치 결함으로 XC60 등 10만 6000대 리콜",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1MMGF5ZUphV2hOV1gydk9yN25FNldsTVhEdkdUdlI2SjVVX0ZhMzdLajU0d2YzOURJcE53aG1nOUlac0Z1V3N1NnF2S04yRy0xN01FS3RUZE5tTjJOMUV3RkZNYkVBaUsxWU9FMklYM3Bib1E?oc=5",
+      "summary": "안전제일이라는 볼보자동차, 제동장치 결함으로 XC60 등 10만 6000대 리콜 mauto.danawa.com",
       "source": "mauto.danawa.com",
       "domain": "news.google.com",
       "category": "official",
-      "published": "2026-12-26T21:21:06+00:00",
+      "published": "2026-12-26T21:25:12+00:00",
       "byd_ev": false
     },
     {
@@ -1341,6 +1461,16 @@
       "category": "official",
       "published": "2026-12-26T18:57:40+00:00",
       "byd_ev": false
+    },
+    {
+      "title": "테슬라, FSD 베타 버전 리콜한다",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE84REp1NXliR1BlWFRDanRhbTdpWDJxMnFlRjVjdzBnejN2aXdiVWI5U1RoV2t5U1p1djVwSkNjb0VfWnItX1NXSWp0SEJBaXVKRlhXX3p5Wk5jdXlLbHc?oc=5",
+      "summary": "테슬라, FSD 베타 버전 리콜한다 다나와 자동차",
+      "source": "다나와 자동차",
+      "domain": "news.google.com",
+      "category": "official",
+      "published": "2026-12-26T18:20:42+00:00",
+      "byd_ev": true
     },
     {
       "title": "포드, 리콜 신기록 벌써 깰 기세... 상반기 400만대로 작년 절반 육박",
@@ -1360,16 +1490,6 @@
       "domain": "news.google.com",
       "category": "official",
       "published": "2026-12-26T17:51:22+00:00",
-      "byd_ev": true
-    },
-    {
-      "title": "테슬라, FSD 베타 버전 리콜한다",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE51TkNJQ05zcTB6WURYUDBxcHE1OHNWWnFiM2Nxd2J3N3JZdmJ6bUxBOThDekw5d3BEYWlaSGh4NVBPWlpZOFNMSU1scm9XSWR3WUZ5U0ozNGdpMkxJZkFvRlRB?oc=5",
-      "summary": "테슬라, FSD 베타 버전 리콜한다 mauto.danawa.com",
-      "source": "mauto.danawa.com",
-      "domain": "news.google.com",
-      "category": "official",
-      "published": "2026-12-26T17:44:29+00:00",
       "byd_ev": true
     },
     {
@@ -1393,13 +1513,13 @@
       "byd_ev": true
     },
     {
-      "title": "Range Rover Sport Recalled Over Rear Subframes That Can Crack",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOdkFVbkxBWTlCQ1ExSmxheTVpcmNaLTdWLWl3S2MwNmgwcWllSXd6UG1LcUcwMVJ2MHBjVlZKWFhwQk5VZi1oZ2EtNS0xN3F3SDhPWGtETkp6Z1lMcFo3WGY5YUVwb29pVkJMMXNYMGd5V0tTdnYtQ1l5LXkxM0F3Mm5R?oc=5",
-      "summary": "Range Rover Sport Recalled Over Rear Subframes That Can Crack Motor1.com",
-      "source": "Motor1.com",
+      "title": "GAC Aion UT earns five-star 2026 Euro NCAP safety rating",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQWGlnV2dBaUlualZ6cDRLV21yV01BTWxQeEZDLWpNODZ4U01tTGJVWnNqSkJDOTJRWGJEcl9PR04zcU5aMi0wbklHcHBERjlucHdLTDJXazRpRmhJQVFPTGFJTklYdkhxVGN5RDlBbENpbTlpZHhCRVY4TlNqelpUeUVFMUJDRTR6SWxqZFJYRWZNeW9HeUZv?oc=5",
+      "summary": "GAC Aion UT earns five-star 2026 Euro NCAP safety rating Manila Standard",
+      "source": "Manila Standard",
       "domain": "news.google.com",
       "category": "official",
-      "published": "2026-12-26T16:16:55+00:00",
+      "published": "2026-12-26T16:22:04+00:00",
       "byd_ev": false
     },
     {
@@ -1423,13 +1543,13 @@
       "byd_ev": true
     },
     {
-      "title": "2월 수입차 판매실적 공개 - 부진한 판매의 연장",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0yZ2VmNHE4LURXZ0ZMRFNRNG5TUUlsbEpOUVpWOUlzbmtuSUpHMmRlODZXQzlIMms3V09sUlotS19jZERhd1FVbDZ0TENESHV1cXp2UlpQX1BzNDY3a3c?oc=5",
-      "summary": "2월 수입차 판매실적 공개 - 부진한 판매의 연장 다나와 자동차",
-      "source": "다나와 자동차",
+      "title": "중국 5월 자동차 판매 22.3% 급감…장기 침체 속 외자계 제조사 시련",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBabDBlTGxuWUM3YU9jZjZGLUhOaFpTWGVsaWhyX3p4TG12Y21vN1ctbmJzNW5PaE4zRnpkbUlZUVdfWVdvUGZXNHpIN2ZlNkJjMHZTQlFTYWtoMWRUdFJ6VFBB?oc=5",
+      "summary": "중국 5월 자동차 판매 22.3% 급감…장기 침체 속 외자계 제조사 시련 mauto.danawa.com",
+      "source": "mauto.danawa.com",
       "domain": "news.google.com",
       "category": "official",
-      "published": "2026-12-26T15:01:54+00:00",
+      "published": "2026-12-26T15:07:18+00:00",
       "byd_ev": false
     },
     {
@@ -1463,16 +1583,6 @@
       "byd_ev": false
     },
     {
-      "title": "SUV 및 중형 크로스오버: 판매량 감소에도 불구하고 마쓰다 CX-5는 여전히 해당 부문에서 선두를 달리고 있습니다.",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNb3MxNXBPVEFLUFlmUTJJMG1IMXBybW5ZNVZ5NVJEQVBER21sVGJjZEMtdVdidnFsTklyTVFXdC1FVUVraF9hWE9MZFliUmpYbnRTQTBsQ1BYV0lQOXkzU2xrMTNRQmg2Y0NEY3hIYmdVRVRoTEY3aTZ5MnV5RXBCUVNDV2RUSjNNVHdYSFprM2dOM0htZEdiRTZQbw?oc=5",
-      "summary": "SUV 및 중형 크로스오버: 판매량 감소에도 불구하고 마쓰다 CX-5는 여전히 해당 부문에서 선두를 달리고 있습니다. Vietnam.vn",
-      "source": "Vietnam.vn",
-      "domain": "news.google.com",
-      "category": "official",
-      "published": "2026-12-26T12:31:35+00:00",
-      "byd_ev": false
-    },
-    {
       "title": "Ford trucks, SUVs lead the biggest U.S. vehicle recalls of 2026",
       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQcXV4VXdDdThHZ2lJM1ZZLUd3QlJuU1UzQnc1am5kY3F1UVhlS1Q4M1pLZzF3dU9NVVhOZEx6NDBqODZRQW9icnE3T0dBQkRkTTJVN2ZXdXBxTEtON1ZiYjJaWWhKd1lyOGpQYzJfd1VkRGhUbkoxT1Q4LW1Fdy1sNUl0RFk1Mmk4ZDkwUjNGdGFvdHExN0dYMDFqODZzWU92anktM1BGaWNCN3o3NWszb09uMi0wOTl5YnZUVlNKLWI?oc=5",
       "summary": "Ford trucks, SUVs lead the biggest U.S. vehicle recalls of 2026 Houston Chronicle",
@@ -1490,6 +1600,16 @@
       "domain": "news.google.com",
       "category": "official",
       "published": "2026-12-26T11:58:28+00:00",
+      "byd_ev": false
+    },
+    {
+      "title": "Range Rover Sport Recalled Over Rear Subframes That Can Crack",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOdkFVbkxBWTlCQ1ExSmxheTVpcmNaLTdWLWl3S2MwNmgwcWllSXd6UG1LcUcwMVJ2MHBjVlZKWFhwQk5VZi1oZ2EtNS0xN3F3SDhPWGtETkp6Z1lMcFo3WGY5YUVwb29pVkJMMXNYMGd5V0tTdnYtQ1l5LXkxM0F3Mm5R?oc=5",
+      "summary": "Range Rover Sport Recalled Over Rear Subframes That Can Crack Motor1.com",
+      "source": "Motor1.com",
+      "domain": "news.google.com",
+      "category": "official",
+      "published": "2026-12-26T11:41:18+00:00",
       "byd_ev": false
     },
     {
@@ -1523,6 +1643,16 @@
       "byd_ev": false
     },
     {
+      "title": "현대차그룹 임직원 출신 스타트업 창업자, 국토교통부 장관과 '커피챗' 미팅",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE95bFYwTHprUmEzRlgzS1lDTXUzMEZEMDJMTWNYYTRMXzJjWThwbUZoLWdpX3Y5RmJ3WlNwYXlMMXhJazdvejNtMFNJZVp2a2RMZm5Mb0hqajR1bDFfa0E?oc=5",
+      "summary": "현대차그룹 임직원 출신 스타트업 창업자, 국토교통부 장관과 '커피챗' 미팅 다나와 자동차",
+      "source": "다나와 자동차",
+      "domain": "news.google.com",
+      "category": "official",
+      "published": "2026-12-26T09:58:48+00:00",
+      "byd_ev": false
+    },
+    {
       "title": "주차보조 종료 뒤 주차브레이크 미작동 위험…GAC 토요타 铂智3X 5만191대 리콜",
       "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1yQ0FDNWdfd1prQzJsak9SNHExVGYwbUtDX1lZcEd1U05ZOS1WOE9zdV92MXRlWlExenJ4VFF2cjR1eDdMbWhTSXZXU0JxRnZ1UmJnVFBaSWNCWHNYOGtQYjZiNUo3Zms?oc=5",
       "summary": "주차보조 종료 뒤 주차브레이크 미작동 위험…GAC 토요타 铂智3X 5만191대 리콜 씨원뉴스",
@@ -1550,26 +1680,6 @@
       "domain": "news.google.com",
       "category": "official",
       "published": "2026-12-26T09:28:39+00:00",
-      "byd_ev": false
-    },
-    {
-      "title": "30 Million More Vehicles Could Have Dangerous Takata Airbags, Report Warns",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBZRE11S0VIbDdhaDdkSmltVjRBbk5hb2VZdzBYbGRyb29GRTBnd3E3cEFTZENCdmgzX2JJWU5waE1JTV9NZThjVVo2R25CVmxBTVJaeF9Tc3lCcHRpYXRNRXhnR3VfLXM4QW9sMWZGWUFJZFVu?oc=5",
-      "summary": "30 Million More Vehicles Could Have Dangerous Takata Airbags, Report Warns Motor1.com",
-      "source": "Motor1.com",
-      "domain": "news.google.com",
-      "category": "official",
-      "published": "2026-12-26T09:09:19+00:00",
-      "byd_ev": false
-    },
-    {
-      "title": "토요타, 수소연료차 ‘미라이’ 전량 리콜..미래차 선점 차질",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1aeUJLY1BndFZoNEMxdGw3QnU2WVJxbm5NYVpwb1VKZXJwSjJHVTNOdGplVjZ5SDNMVGdjWVV5Znc2MEFFRzd4OTgzSnFOc3AwbG9tT2J5aC1fM1hyV3c?oc=5",
-      "summary": "토요타, 수소연료차 ‘미라이’ 전량 리콜..미래차 선점 차질 다나와 자동차",
-      "source": "다나와 자동차",
-      "domain": "news.google.com",
-      "category": "official",
-      "published": "2026-12-26T09:09:17+00:00",
       "byd_ev": false
     },
     {
@@ -1603,6 +1713,16 @@
       "byd_ev": true
     },
     {
+      "title": "현대차 신형 그랜저 리콜과 무상수리 반복...'품질 이슈 어쩌나'",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE90N1JMWWJ3Z21ZcjhSLXN4Mm5TOHljU2ROakRwSkhuczlYNEFXRVNMV1NQcjlXWkFyal9DajdNdmEyWmNHTHdOTzFqaDh3Vkt5WU1oNjZFd1lMSmlKNVE?oc=5",
+      "summary": "현대차 신형 그랜저 리콜과 무상수리 반복...'품질 이슈 어쩌나' 다나와 자동차",
+      "source": "다나와 자동차",
+      "domain": "news.google.com",
+      "category": "official",
+      "published": "2026-12-26T07:44:23+00:00",
+      "byd_ev": false
+    },
+    {
       "title": "자동차 리콜 확인 방법과 무상수리 받는 법 총정리",
       "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE83SEFDOHFxVU0yM29IbGlLYzExWEVwUHVORTNMOWZlMUl4X1dISk1iclR6LVJoM05sTkZzLWRkQUpIMDRpLTNVTHdqMA?oc=5",
       "summary": "자동차 리콜 확인 방법과 무상수리 받는 법 총정리 재경일보",
@@ -1610,26 +1730,6 @@
       "domain": "news.google.com",
       "category": "official",
       "published": "2026-12-26T07:01:16+00:00",
-      "byd_ev": false
-    },
-    {
-      "title": "Volkswagen ID. Polo Scores Five Stars, But There's A Catch For The Base Model",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1jOHVCZmZoaWJaN29tNUk5eHN2cTFZMEd0TE1fb3V5aEVtM2k1c2pod0NfSDQ1QXA0bExvT3pwU1EwMEtzdmFXWHk5d2RJZTJjbWxia3p6eU11SWpjTkM0VnREUnNlLV9BOTVqdFdOZW8tQQ?oc=5",
-      "summary": "Volkswagen ID. Polo Scores Five Stars, But There's A Catch For The Base Model Motor1.com",
-      "source": "Motor1.com",
-      "domain": "news.google.com",
-      "category": "official",
-      "published": "2026-12-26T05:45:01+00:00",
-      "byd_ev": false
-    },
-    {
-      "title": "美 NHTSA, 현대차 등 6700만 대 불량 에어백 리콜...제조사 결함 인정 거부",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1uR0tqY2ZLOGZCWUVlXzFxWDBkSV9RZFJGcVRCUWt1MEZib0FNZzlqT1RvTEZQR0JIRExFQzVQV1RHWGRPMFRubUFrZHRFeUZuMm9RYkF2Vmg3YmV6cXc?oc=5",
-      "summary": "美 NHTSA, 현대차 등 6700만 대 불량 에어백 리콜...제조사 결함 인정 거부 다나와 자동차",
-      "source": "다나와 자동차",
-      "domain": "news.google.com",
-      "category": "official",
-      "published": "2026-12-26T04:17:00+00:00",
       "byd_ev": false
     },
     {
@@ -1683,16 +1783,6 @@
       "byd_ev": false
     },
     {
-      "title": "테슬라, 중국에서 대규모 리콜 실시",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1qUW9lVmlrTkEyckc0LS0tVWZ5b3l0NTNkcDFEclRONkhsQng1ZnhTU3hxcEp5WjBVZ3lGWHhpbkZSNllHVzZ5RTJsNE1Cd2g4ZUhLczhrQWx6WllmQnc?oc=5",
-      "summary": "테슬라, 중국에서 대규모 리콜 실시 다나와 자동차",
-      "source": "다나와 자동차",
-      "domain": "news.google.com",
-      "category": "official",
-      "published": "2026-12-26T02:24:52+00:00",
-      "byd_ev": true
-    },
-    {
       "title": "현대차·기아, 전기차 배터리관리시스템·BMW 스타터 모터 결함 리콜",
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVVNMMHN0TFBiTnNWNGthb0l3d2hxd2hUYXFRUktnMGVFRkhqYnVFbVA1SllBSGtSU0dDLTBxXzQwTHpYLVhneXdzbVBzM19aUm4wTEZjNjV3ZzZSMUw1b2FlaTdkdUV5MFlJZEJ2SDNtdFdLU0dmQmJMeWJDcjdDMWJrYnZHeHRXTXRPcHVYSEtzOTZ5dTVMd1pJeHQwc1Y3NVY2YVRPb1g?oc=5",
       "summary": "현대차·기아, 전기차 배터리관리시스템·BMW 스타터 모터 결함 리콜 다나와 자동차",
@@ -1700,16 +1790,6 @@
       "domain": "news.google.com",
       "category": "official",
       "published": "2026-12-26T01:57:48+00:00",
-      "byd_ev": true
-    },
-    {
-      "title": "유럽 전기차 판매 첫 300만 대 돌파…내연기관차 시장 위축",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQTUs5MDdwVlB2azNhQWRFWTZCbDZudVNkWWhVNnhtQzhldkxJMDBkX0N4TkF4aFB4OXd4T1g1Zmx5RlFfZHY2Qjl3NUVFcTB4eWpQZkl0VWdZeFIwT01RWDRRMUNXRXlqMWhwRWFQaVNQNkJFNnc0eXFlR2dPZ2pFOXFGY2o?oc=5",
-      "summary": "유럽 전기차 판매 첫 300만 대 돌파…내연기관차 시장 위축 글로벌이코노믹",
-      "source": "글로벌이코노믹",
-      "domain": "news.google.com",
-      "category": "official",
-      "published": "2026-12-26T01:39:36+00:00",
       "byd_ev": true
     },
     {
@@ -1731,89 +1811,179 @@
       "category": "official",
       "published": "2026-12-26T00:43:33+00:00",
       "byd_ev": false
-    },
-    {
-      "title": "중국 전기차, 올해 내연기관차 판매량 처음 앞질러",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBiVmJ1VFhQUDJpalU1WUx5dFRZaXlaaE5KQkRpWUtVZVFHS1pSU29UOU9uTERMOTBPeExLRW1pUHI1d0UwSTRRanZUNA?oc=5",
-      "summary": "중국 전기차, 올해 내연기관차 판매량 처음 앞질러 재경일보",
-      "source": "재경일보",
-      "domain": "news.google.com",
-      "category": "official",
-      "published": "2026-12-26T00:07:00+00:00",
-      "byd_ev": true
-    },
-    {
-      "title": "현대차, 팰리세이드 결함 언제 확인했나…미국 리콜 결정에도 국내 공고 없어",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4xMmpsLWFvNElaSGllcDJWeGxCT3RCbzI2blRWTDdDM0NCWTBnRk0xd1pNb0dOUl9pdU8xT2JaYlpnb1c0ZGEweks3aE1TQS12SlRYNkhjVmctRUF0OHR0MTlsUTFCY1Mz?oc=5",
-      "summary": "현대차, 팰리세이드 결함 언제 확인했나…미국 리콜 결정에도 국내 공고 없어 녹색경제신문",
-      "source": "녹색경제신문",
-      "domain": "news.google.com",
-      "category": "official",
-      "published": "2026-12-25T23:58:27+00:00",
-      "byd_ev": false
-    },
-    {
-      "title": "현대차그룹-국토교통부, ‘배터리 안전성 인증제’ 조기 시행 MOU 체결",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE92T2l6WTg3R1RzaVNFaHZpeXgzZUxGTXR0eXFNMUNrSkdBTzM5dHlxZzYtZnZOVUVHVFhNdFBKWXd1WERqam5tdHJzMUdfTWZlbmN0MDdnS0xZTVlva3c?oc=5",
-      "summary": "현대차그룹-국토교통부, ‘배터리 안전성 인증제’ 조기 시행 MOU 체결 다나와 자동차",
-      "source": "다나와 자동차",
-      "domain": "news.google.com",
-      "category": "official",
-      "published": "2026-12-25T22:20:26+00:00",
-      "byd_ev": true
-    },
-    {
-      "title": "볼보자동차, 글로벌 및 국내 판매량 지속적 증가",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1Rdm1zdkplR2UxZzYtUTd2YVhucHd4azhFSWd3TjdJX0tGbzJQZnpBbVh3WlYta1hQdUI0X0diN3MyT3lWdThUalE1azVab19wT2tKV3FCb0dYaGZEcWc?oc=5",
-      "summary": "볼보자동차, 글로벌 및 국내 판매량 지속적 증가 다나와 자동차",
-      "source": "다나와 자동차",
-      "domain": "news.google.com",
-      "category": "official",
-      "published": "2026-12-25T22:19:42+00:00",
-      "byd_ev": false
-    },
-    {
-      "title": "2027 MINI Countryman Gets Two Marginal Safety Ratings From the IIHS",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPOTJlWVNISUdFcVJRa2VwVjNDNnJzbmZ5YTExaHEtRG5EVlQ1OE1IWTNqampvNEE0MWEzd1hpN2ZzQkY3M0RuVDdobjY1YUI1UDd4dkRRMnZKT1dqNmxBd3NabEdkTzNVaDduaXpVazRoZkQxMGlJREJ0WjE4blp5MnRaNnFoN2ZtR3RHeHQxRFBDeG5zSThlTVdJc01Tb2tsZTdndnVtQlhXUzJyWlNaczVLNU8?oc=5",
-      "summary": "2027 MINI Countryman Gets Two Marginal Safety Ratings From the IIHS autoevolution",
-      "source": "autoevolution",
-      "domain": "news.google.com",
-      "category": "official",
-      "published": "2026-12-25T21:49:30+00:00",
-      "byd_ev": true
-    },
-    {
-      "title": "9 Luxury SUVs With Top IIHS Crash Awards for 2027",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQV2VpbFRNOE9jTFY5Y1ZMUjgyUnhPajRsMGJHSUVORUN6NmUxR3kwVWF0X0ZhRE14TldqM3VkSUJEbHlPZmRmd0xfdlA4WUxpRWhTeF9sV29iTDZQUkR5S21Xc004MlZBdGxZbWpRcEVyVGVsdm5nVVdaUDhYTmpRMUVtUkR5X2JyeWlGQWp5YVZYeFE0OWxNV0l2WGEwTWVCanAyYllVWGE2RDdSbWc?oc=5",
-      "summary": "9 Luxury SUVs With Top IIHS Crash Awards for 2027 NewsBreak: Local News & Alerts",
-      "source": "NewsBreak: Local News & Alerts",
-      "domain": "news.google.com",
-      "category": "official",
-      "published": "2026-12-25T21:21:22+00:00",
-      "byd_ev": false
-    },
-    {
-      "title": "The 2025 Ram 1500 Drew 400 NHTSA Complaints—More Than the Silverado and Sierra Combined",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNcThrU0dQbFNRYzBhQjc3UnhXS3BhV1RsN0oxRkhHSlY4QUZXSE5sWkJ6Q1dacGdoV25WTWdFeGtVb2Vqdlp4UzlldFRvcjlxRGM1MkNFY0hWY25IaUdDbDQ1MmNMQUdIOWt3azBJTnFvZloybHQxcVBoejBPTUVRU3NTTk5rV1NvdlJQSTQ4bk5CaXpfaFRIRW15LXdmVnAxM29TU2FhQ25YLUxtLU9UeUdBREM3WWp2?oc=5",
-      "summary": "The 2025 Ram 1500 Drew 400 NHTSA Complaints—More Than the Silverado and Sierra Combined MotorBiscuit",
-      "source": "MotorBiscuit",
-      "domain": "news.google.com",
-      "category": "official",
-      "published": "2026-12-25T16:29:02+00:00",
-      "byd_ev": false
-    },
-    {
-      "title": "아태 자동차 브랜드는 미국 시장 총 자동차 판매량의 46% 차지",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE50cFpseW8zMGJqUUZpUGpaR0phWUtmQlhJSUd0bGZFdkV2bVd1cEFvNGxsYTlUcDY1WEZNVVJ4UXRldExpWlRrTFVZeTBxdkJIRjBaLVhsNzUtVlBKMmc?oc=5",
-      "summary": "아태 자동차 브랜드는 미국 시장 총 자동차 판매량의 46% 차지 다나와 자동차",
-      "source": "다나와 자동차",
-      "domain": "news.google.com",
-      "category": "official",
-      "published": "2026-12-25T16:09:35+00:00",
-      "byd_ev": false
     }
   ],
   "byd_ev": [
+    {
+      "title": "BYD brings Tesla FSD-like city navigation to budget models like Seagull, covering 3 million users in China",
+      "link": "https://cnevpost.com/2026/12/27/byd-brings-tesla-fsd-like-city-navigation-to-budget-models/?ref=rss",
+      "summary": "BYD has launched its largest-ever driver-assistance OTA upgrade, adding free city navigation to its entry-level vision-only God's Eye C syst…",
+      "source": "CnEVPost",
+      "domain": "cnevpost.com",
+      "category": "international",
+      "published": "2026-12-27T12:35:33+00:00",
+      "byd_ev": true
+    },
+    {
+      "title": "BYD brings Tesla FSD-like city navigation to budget models like Seagull, covering 3 million users in China",
+      "link": "https://cnevpost.com/2026/12/27/byd-brings-tesla-fsd-like-city-navigation-to-budget-models/?ref=rss_byd",
+      "summary": "BYD has launched its largest-ever driver-assistance OTA upgrade, adding free city navigation to its entry-level vision-only God's Eye C syst…",
+      "source": "CnEVPost-BYD",
+      "domain": "cnevpost.com",
+      "category": "international",
+      "published": "2026-12-27T12:35:33+00:00",
+      "byd_ev": true
+    },
+    {
+      "title": "BYD to increase stake in Horizon Robotics, deepening smart driving and embodied AI ties",
+      "link": "https://cnevpost.com/2026/12/27/byd-increase-stake-horizon-robotics-deepening-smart-driving-ties/?ref=rss",
+      "summary": "BYD plans to spend about HK$390 million ($49.8 million) to subscribe for 113.4 million Class B ordinary shares of Horizon Robotics. Read the…",
+      "source": "CnEVPost",
+      "domain": "cnevpost.com",
+      "category": "international",
+      "published": "2026-12-27T11:28:20+00:00",
+      "byd_ev": true
+    },
+    {
+      "title": "BYD to increase stake in Horizon Robotics, deepening smart driving and embodied AI ties",
+      "link": "https://cnevpost.com/2026/12/27/byd-increase-stake-horizon-robotics-deepening-smart-driving-ties/?ref=rss_byd",
+      "summary": "BYD plans to spend about HK$390 million ($49.8 million) to subscribe for 113.4 million Class B ordinary shares of Horizon Robotics. Read the…",
+      "source": "CnEVPost-BYD",
+      "domain": "cnevpost.com",
+      "category": "international",
+      "published": "2026-12-27T11:28:20+00:00",
+      "byd_ev": true
+    },
+    {
+      "title": "Nio flagship SUV ES9 reaches 50,000 cumulative deliveries, latest 10,000 taking 46 days",
+      "link": "https://cnevpost.com/2026/12/27/nio-es9-50000-cumulative-deliveries/?ref=rss",
+      "summary": "The latest milestone means at least 4,670 units of the ES9 were delivered in the first 27 days of December. Read the full article on CnEVPos…",
+      "source": "CnEVPost",
+      "domain": "cnevpost.com",
+      "category": "international",
+      "published": "2026-12-27T10:25:00+00:00",
+      "byd_ev": true
+    },
+    {
+      "title": "中 전기차 재고 106만대… '밀어내기 수출' 에 韓 안방 내줄라",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9wSGdNVlFGTTh3VEF2OEhfcW10NlBfUmhMeHptVHNpSjFUNVFLVGxhYndwMjhyME5VTG5YdnNOUy1kM3BORldtUDBnWVNVS3plamMwREVVR3lzZw?oc=5",
+      "summary": "中 전기차 재고 106만대… '밀어내기 수출' 에 韓 안방 내줄라 파이낸셜뉴스",
+      "source": "파이낸셜뉴스",
+      "domain": "news.google.com",
+      "category": "domestic",
+      "published": "2026-12-27T09:18:01+00:00",
+      "byd_ev": true
+    },
+    {
+      "title": "BYD 돌풍 속 내년 ‘신차 대전’… 코나·스포티지 세대교체 ‘맞불’",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1TcXVsc1lrQmdYMjc2Y0ZoT1VBWTJIaURuRi1kc1JKS29VUF9vcVdvRzkxenZHUDBnNVBBc242WHdiTXlXNWRzUW5aU0tDSGJZRGdiY2JIbVBWMWRqUjdYWmVaN1FueUx2eVZFVmlqODZfMDQ2?oc=5",
+      "summary": "BYD 돌풍 속 내년 ‘신차 대전’… 코나·스포티지 세대교체 ‘맞불’ 서울신문",
+      "source": "서울신문",
+      "domain": "news.google.com",
+      "category": "domestic",
+      "published": "2026-12-27T08:19:41+00:00",
+      "byd_ev": true
+    },
+    {
+      "title": "BYD 공세에 '브라질 지키기' 나선 현대차",
+      "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5UQTQxZ1JVb3l3OEhIWXh5QlAydWJmTGdDcmNBb0EtRlh4Z3Vnb0ZsZnEtOFl5aUVIV0F2RHNtaHk4Q1lGZHc?oc=5",
+      "summary": "BYD 공세에 '브라질 지키기' 나선 현대차 매일경제",
+      "source": "매일경제",
+      "domain": "news.google.com",
+      "category": "domestic",
+      "published": "2026-12-27T07:55:01+00:00",
+      "byd_ev": true
+    },
+    {
+      "title": "완성차 생산도시 '인천'…그 틈 노리는 '中전기차'",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5pZGI3SHRNaW5fU3Y3SWVjMXZHR21KN21XVFpEdzdUVV93ZURJYTNkMlVUSWpnb2Y2eVp0YnhleWFTMmk4MUJkSDVIWE52aUg4VU5CM2hwTldOTW4yMU40VWlnMUI2Q3IzYndhcEEwazU?oc=5",
+      "summary": "완성차 생산도시 '인천'…그 틈 노리는 '中전기차' 인천일보",
+      "source": "인천일보",
+      "domain": "news.google.com",
+      "category": "domestic",
+      "published": "2026-12-27T07:40:00+00:00",
+      "byd_ev": true
+    },
+    {
+      "title": "닛산, 中 전기차 추격에 도요타·혼다와 협력 모색",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8zZ0ZVQmZlbTFsYnRBLXZGeWZzMkNoVF82empOa2RUbEZFMVRGdU5JNHk1N1lTTXlyb2lad3Y2VlVWcjhrSW00aTJWN3JMenhQN1ZTc3dFRm9BWWpvV2EyWk56SlBNd1FQbUxN?oc=5",
+      "summary": "닛산, 中 전기차 추격에 도요타·혼다와 협력 모색 넘버스",
+      "source": "넘버스",
+      "domain": "news.google.com",
+      "category": "domestic",
+      "published": "2026-12-27T07:22:05+00:00",
+      "byd_ev": true
+    },
+    {
+      "title": "1억원짜리 전기차 샀는데 “운전하지 마세요”…르노, ‘화재위험’ 경고",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQaVlpOXZtdVNlRU01TzFGeENrMVBjT2QtZUlZajVlNVNDMU5pTjNHazVYWFVfSFo2MHc3NVF5X3NzNHQ2bWFuLVRHOUc2N05GSlBrR2F5aTV6R2dkNUlEQkZ0dmhmVjFQVTBnNTluaVZndGNQWWM1d2ZzOWYtTWlpNw?oc=5",
+      "summary": "1억원짜리 전기차 샀는데 “운전하지 마세요”…르노, ‘화재위험’ 경고 이데일리",
+      "source": "이데일리",
+      "domain": "news.google.com",
+      "category": "domestic",
+      "published": "2026-12-27T07:07:12+00:00",
+      "byd_ev": true
+    },
+    {
+      "title": "핵심 소재값만 100배…‘꿈의 배터리’ 전고체, 전기차 대신 로봇부터",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBFRGRrLVNUUTU4aVBCUkM3WVhOMzZxQ0FSRURKZkV4aVNUWG9QQWdIZUZOb0NlRTNHeDJxTTNIWHpIX1Q5dTJpc1BEbVZPTWZ6Tm8zbzM2SGhDZFhRQjFQcEN3?oc=5",
+      "summary": "핵심 소재값만 100배…‘꿈의 배터리’ 전고체, 전기차 대신 로봇부터 미주중앙일보",
+      "source": "미주중앙일보",
+      "domain": "news.google.com",
+      "category": "domestic",
+      "published": "2026-12-27T07:03:00+00:00",
+      "byd_ev": true
+    },
+    {
+      "title": "하이브리드차값 오르고 전기차값 내렸다",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5GS3NNR1VVdERBZE9Ha3d3SFNWTE1vREdFRE1yb2tZaVNzN0gyLW9JYWEzV2xOZTZXVTN3RkozSFlkTnExZ0JwdHdnQzB6U25iZjVoNE5MQlZ6M0FCaWhFR0IwWlBFSHhjTUE?oc=5",
+      "summary": "하이브리드차값 오르고 전기차값 내렸다 천지일보",
+      "source": "천지일보",
+      "domain": "news.google.com",
+      "category": "domestic",
+      "published": "2026-12-27T07:00:51+00:00",
+      "byd_ev": true
+    },
+    {
+      "title": "지리·샤오펑·체리·창청까지…내년 중국차 한국 상륙 '2라운드'",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1tcGlpUkZZWGkxNUNaRHRmOE5pajhtS3d5UWIxYmhVSVI1czNGaUFkMHFQck1FRVAwS3c1VGxDZE1UMnlTWkRwNy1WUnBhUQ?oc=5",
+      "summary": "지리·샤오펑·체리·창청까지…내년 중국차 한국 상륙 '2라운드' 전자신문",
+      "source": "전자신문",
+      "domain": "news.google.com",
+      "category": "domestic",
+      "published": "2026-12-27T07:00:00+00:00",
+      "byd_ev": true
+    },
+    {
+      "title": "하이브리드차 8.3% 오를 때 전기차 1.0%↓…판매도 엇갈려",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBTWDlneFZReU5YX2tOTzI2U1RHZHpzS1lLZzQteVpNbXd4b1BpR3piZkcxbWlUMjhvTDNsZktMZDFncUVlR1BZTHhoTUlTNFNYV1hic3RwNjVzbXVHRHc?oc=5",
+      "summary": "하이브리드차 8.3% 오를 때 전기차 1.0%↓…판매도 엇갈려 뉴스투데이",
+      "source": "뉴스투데이",
+      "domain": "news.google.com",
+      "category": "domestic",
+      "published": "2026-12-27T06:37:00+00:00",
+      "byd_ev": true
+    },
+    {
+      "title": "황운하, 전기차 정비 인프라 확충 논의…\"정비 사각지대 해소해야\"",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0zZEpmbnIzWU5IdFd1OUc3TXFpOEhOU3dtS09QM2M1OTZ5M2EySXcyalVaaVZ0Y3RfRm4taXl1Uk12c2VXeUVKdElnUDhfbzlka3NycE51Sm1BUmduVVFkUkx6TjcyckU5NXc?oc=5",
+      "summary": "황운하, 전기차 정비 인프라 확충 논의…\"정비 사각지대 해소해야\" 충청매일",
+      "source": "충청매일",
+      "domain": "news.google.com",
+      "category": "domestic",
+      "published": "2026-12-27T05:55:10+00:00",
+      "byd_ev": true
+    },
+    {
+      "title": "[산경칼럼] 전기차 탄생 200년, 2027년을 ‘대한민국 e-Mobility 수출 전진기지’ 원년으로",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9JbjZCc2hRODRQT09DUmhVZFYzcVZmTDFiYTJLNkl5R1A5bm5sY3RjUHpwTjBqUGgtNEx3TFN5aW1wYmhtOWRoaUJGaDNtcXFjMF85VG00SDhiYWNza19DTzMzY2xkRms?oc=5",
+      "summary": "[산경칼럼] 전기차 탄생 200년, 2027년을 ‘대한민국 e-Mobility 수출 전진기지’ 원년으로 산경e뉴스",
+      "source": "산경e뉴스",
+      "domain": "news.google.com",
+      "category": "domestic",
+      "published": "2026-12-27T05:52:14+00:00",
+      "byd_ev": true
+    },
     {
       "title": "Xiaomi's updated SU7 Ultra to arrive in Q2 2027 amid intensifying performance EV rivalry",
       "link": "https://cnevpost.com/2026/12/27/xiaomi-updated-su7-ultra-to-q2-2027/?ref=rss",
@@ -1842,6 +2012,16 @@
       "domain": "news.google.com",
       "category": "domestic",
       "published": "2026-12-27T04:00:00+00:00",
+      "byd_ev": true
+    },
+    {
+      "title": "[EV 트렌드] '이젠 유럽도 중국차 시대?' BYD, 영국 전기차 시장 왕좌 차지",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNcm5pTDZla3M3MVJGYXJFRVdiOU9QRVFaU3dfVlU3ZnpybF9tREtZaERLV1R2dnAzN1BlZ2p1SE9oc1RFWnUwN2QwM2Y0S2xKWjRKVHVjYXBCLW9fdTN6WGhJV19tTlQyNjhlYWRJMHVlQjlrNzhQdDBHdTl6aHlxcVZRRnk1dGxtUjJqTTYtZXFXUQ?oc=5",
+      "summary": "[EV 트렌드] '이젠 유럽도 중국차 시대?' BYD, 영국 전기차 시장 왕좌 차지 다나와 자동차",
+      "source": "다나와 자동차",
+      "domain": "news.google.com",
+      "category": "domestic",
+      "published": "2026-12-27T03:57:28+00:00",
       "byd_ev": true
     },
     {
@@ -1895,26 +2075,6 @@
       "byd_ev": true
     },
     {
-      "title": "[이슈&논란] 벤츠 EQB 배터리 화재 리콜에 美 집단소송…獨 법원은 환불 판결, 한국은?",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1tRU9OTFkzUWc3OXNvai1YS3RRV3NlelpNSmRYcDJoU3dEZzd2UURjYU1nMlk0OHJ0V1Z1Y2tCSGxfLWRINlBiNG5YWmdDelRWZENQSkVfTW5JLVYzdW94MQ?oc=5",
-      "summary": "[이슈&논란] 벤츠 EQB 배터리 화재 리콜에 美 집단소송…獨 법원은 환불 판결, 한국은? 뉴스스페이스",
-      "source": "뉴스스페이스",
-      "domain": "news.google.com",
-      "category": "official",
-      "published": "2026-12-27T00:48:46+00:00",
-      "byd_ev": true
-    },
-    {
-      "title": "전기차 정비 가능 업체 8.3%... 황운하·장종태, 제도 개선 모색",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBIZjVnZjFrRTJjVkR2aWE4RUllUngxU0d5OVZwYVBiLXJ2cU5PeVlMUFUtV1hpNGRQdlpxa0ZBd3pQZjh5ek1vVFFjdVNOOVJtVENreXpMUlRtdW9zeE1YVWdxR08xaFQxQjR1WmV1NGZXQW8?oc=5",
-      "summary": "전기차 정비 가능 업체 8.3%... 황운하·장종태, 제도 개선 모색 충남일보",
-      "source": "충남일보",
-      "domain": "news.google.com",
-      "category": "domestic",
-      "published": "2026-12-27T00:48:30+00:00",
-      "byd_ev": true
-    },
-    {
       "title": "하이브리드차 물가 상승률 전체 물가의 3배...전기차는 가격 경쟁에 하락",
       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1OOXU2SzBxRGxmT1I2N2s3VjBranc5REdBWHJhdTZTUlBQWWp5VHFCdmNWelJFYjMtSnJUYlRxcHc0emVFLUFLOV9wUUpZdDZ1ZUVmcGp0QkgzaURLdHd3dkdRSWNtRE5nSHh2eA?oc=5",
       "summary": "하이브리드차 물가 상승률 전체 물가의 3배...전기차는 가격 경쟁에 하락 생생비즈플러스",
@@ -1965,6 +2125,16 @@
       "byd_ev": true
     },
     {
+      "title": "독일에 이어 프랑스도 올 해부터 전기차 보조금 삭감",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5YTUs5WVQ0dVFVaWo0dGRzQk1XQkJKanpkSkE2X2pmeTBjY0NTX1BsSUJTcHQyb1MwTHozQjdjUmdScUtuMzVIQlhvNmpnMmhESzEySE1lVHdxX0ZrSWc?oc=5",
+      "summary": "독일에 이어 프랑스도 올 해부터 전기차 보조금 삭감 다나와 자동차",
+      "source": "다나와 자동차",
+      "domain": "news.google.com",
+      "category": "domestic",
+      "published": "2026-12-26T23:57:15+00:00",
+      "byd_ev": true
+    },
+    {
       "title": "\"전기차만 뜬 게 아니다\"…올해 눈길 끈 수입 하이브리드 5종",
       "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5xYllYOWNHeHpQc1A1dS1OQm1PUDU1bUsxbl9zMUxydTJCTWJIdEliSnZ5MmRaUkRuRUwxZkpYSUpqT1lzeS1uVm9pQkgxRGg2amR3cjVYVTNtNlVUT1ktZ2hlaW5ob2VueUE?oc=5",
       "summary": "\"전기차만 뜬 게 아니다\"…올해 눈길 끈 수입 하이브리드 5종 지피코리아",
@@ -1985,6 +2155,16 @@
       "byd_ev": true
     },
     {
+      "title": "[이슈&논란] 벤츠 EQB 배터리 화재 리콜에 美 집단소송…獨 법원은 환불 판결, 한국은?",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1tRU9OTFkzUWc3OXNvai1YS3RRV3NlelpNSmRYcDJoU3dEZzd2UURjYU1nMlk0OHJ0V1Z1Y2tCSGxfLWRINlBiNG5YWmdDelRWZENQSkVfTW5JLVYzdW94MQ?oc=5",
+      "summary": "[이슈&논란] 벤츠 EQB 배터리 화재 리콜에 美 집단소송…獨 법원은 환불 판결, 한국은? 뉴스스페이스",
+      "source": "뉴스스페이스",
+      "domain": "news.google.com",
+      "category": "official",
+      "published": "2026-12-26T23:20:10+00:00",
+      "byd_ev": true
+    },
+    {
       "title": "Tesla Tap to Go first look shows drivers picking a Supercharger stall",
       "link": "https://www.teslarati.com/tesla-tap-to-go-supercharger-first-look/",
       "summary": "Teslarati video gives a first look at Tesla Tap to Go picking a Supercharger stall. The post Tesla Tap to Go first look shows drivers pickin…",
@@ -1992,6 +2172,16 @@
       "domain": "teslarati.com",
       "category": "international",
       "published": "2026-12-26T22:50:01+00:00",
+      "byd_ev": true
+    },
+    {
+      "title": "중국 BYD, 8,000 달러선의 저가 전기차 3월 출시한다",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5ZRUxEZlBpZGcxeTA2aUh2RF9udGVvaFJmSHQtMmZIODJKdHBWdTBJb21zckNtaHpZOS1qT2VSaHppWUVQNmU2Wjd4Tmw1bmROU1dMSjhsNEl5cTYyTlE?oc=5",
+      "summary": "중국 BYD, 8,000 달러선의 저가 전기차 3월 출시한다 다나와 자동차",
+      "source": "다나와 자동차",
+      "domain": "news.google.com",
+      "category": "domestic",
+      "published": "2026-12-26T22:48:44+00:00",
       "byd_ev": true
     },
     {
@@ -2045,16 +2235,6 @@
       "byd_ev": true
     },
     {
-      "title": "하이브리드차, 물가 8.3% 상승…전기차는 가격 경쟁에 1% 하락",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4weFVUQUktd3hEV3U2ZnFJUDhvV0tNSzZWZWxjVG5wNnUtQ0dBcHhQNmVuOWQzRXdRRlB1aWNGRGROTmRFSE81LUFjTllOdkk5SjlQY0FaUnRIUjlkTS1rMnBR?oc=5",
-      "summary": "하이브리드차, 물가 8.3% 상승…전기차는 가격 경쟁에 1% 하락 CWN",
-      "source": "CWN",
-      "domain": "news.google.com",
-      "category": "domestic",
-      "published": "2026-12-26T21:54:13+00:00",
-      "byd_ev": true
-    },
-    {
       "title": "Watch A New Chevy Blazer Demolish An Old One In A Crash Test",
       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5uZHhOTV9icksyMlQ0RkZuOWpoNndodEROSWd4RGJFakVFQTNFVHJ4b3FIUTA0TS1aWEpZZXVqSFpZendRZUlLdnVsMVlXa19BSGZQRF93c1BpSEhQNDBrSkdtWlFtVER2QV9jd3JzYlA?oc=5",
       "summary": "Watch A New Chevy Blazer Demolish An Old One In A Crash Test Motor1.com",
@@ -2062,6 +2242,16 @@
       "domain": "news.google.com",
       "category": "official",
       "published": "2026-12-26T21:37:49+00:00",
+      "byd_ev": true
+    },
+    {
+      "title": "하이브리드차 8% 오르고 전기차 1% 내리고…엇갈린 자동차 물가",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB0eEN3MEJEME5Kc0Fncl8zVUdSZG1Jem5TejlVYThFX2lPZkFZbjNkdzFVUERoYnZYSWJ1OFFJaVhWV0h5YzNjQjhNRmNDeGV5NnE3dnlmdTRZUQ?oc=5",
+      "summary": "하이브리드차 8% 오르고 전기차 1% 내리고…엇갈린 자동차 물가 파이낸셜뉴스",
+      "source": "파이낸셜뉴스",
+      "domain": "news.google.com",
+      "category": "domestic",
+      "published": "2026-12-26T21:31:56+00:00",
       "byd_ev": true
     },
     {
@@ -2095,13 +2285,43 @@
       "byd_ev": true
     },
     {
-      "title": "캐나다 올해 전기차 리베이트 4억6천만 불 규모",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1iM3RWaWhUTjl6UGR3TnV6aTh6TnJONnluaXJLN0RUQ1ZoQTVGeEVQbUVHYkNmNVphZTY5MDdzeDRQNGxHT3FkQndpTDIwbDFMUE5j?oc=5",
-      "summary": "캐나다 올해 전기차 리베이트 4억6천만 불 규모 캐나다 한국일보",
-      "source": "캐나다 한국일보",
+      "title": "BYD, 전기차 아토 3ㆍPHEV 씨라이언 6 ‘듀얼 전동화’ 코엑스 출격",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5DeXlsdkg0bERKdWZrQmQzdGFpTXN2R211TmNLdWppeU9CUVJtUGNtRTV5RXB4SjdmeGN2ZEFRa2p3VDZJOHVvR3cwMV9Yb21JSFUwVHJfanUtSTdmbUN4MDBn?oc=5",
+      "summary": "BYD, 전기차 아토 3ㆍPHEV 씨라이언 6 ‘듀얼 전동화’ 코엑스 출격 mauto.danawa.com",
+      "source": "mauto.danawa.com",
       "domain": "news.google.com",
       "category": "domestic",
-      "published": "2026-12-26T18:17:07+00:00",
+      "published": "2026-12-26T19:24:08+00:00",
+      "byd_ev": true
+    },
+    {
+      "title": "전기차 보조금 500만 원으로 줄고 배터리 성능별 차등 지원...환경부 개편안 발표",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBIb1FiNFZ6dWpNSEtYck04SkN2ak1PNkpHbTBoT2pib1FKOWNLckJ4YVpETmwxTG9EZ1h0cC02TzU0NGV3YUE3Z1luNUZXMGl3NldUXzlMZ3dTS2pjaWc?oc=5",
+      "summary": "전기차 보조금 500만 원으로 줄고 배터리 성능별 차등 지원...환경부 개편안 발표 다나와 자동차",
+      "source": "다나와 자동차",
+      "domain": "news.google.com",
+      "category": "domestic",
+      "published": "2026-12-26T19:08:30+00:00",
+      "byd_ev": true
+    },
+    {
+      "title": "BYD, 세르비아 전기차 시장 진출…아토 2 포함 다양한 신모델 선보여",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQWFIS3UwM2F6bHlWbmp6dXl3N0c3RWVwOHhtUHZFbHI0d1dJa0xhakx5bFJKVk9obmtwZVNQcTVsU2xwRDN6UDY0YVcyNEZWY3BMRnRkWTNubXZELUEzT1VDX2p4LV9wLWs1Z0hpUWx4TkIxcVFOd0JfWjZ1bmc3Q2IyckduYUtqUm1mYnV4RFBpNC1oMnRsMXBheUVKcDBWYmdldWhmcTU?oc=5",
+      "summary": "BYD, 세르비아 전기차 시장 진출…아토 2 포함 다양한 신모델 선보여 mauto.danawa.com",
+      "source": "mauto.danawa.com",
+      "domain": "news.google.com",
+      "category": "domestic",
+      "published": "2026-12-26T18:39:53+00:00",
+      "byd_ev": true
+    },
+    {
+      "title": "테슬라, FSD 베타 버전 리콜한다",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE84REp1NXliR1BlWFRDanRhbTdpWDJxMnFlRjVjdzBnejN2aXdiVWI5U1RoV2t5U1p1djVwSkNjb0VfWnItX1NXSWp0SEJBaXVKRlhXX3p5Wk5jdXlLbHc?oc=5",
+      "summary": "테슬라, FSD 베타 버전 리콜한다 다나와 자동차",
+      "source": "다나와 자동차",
+      "domain": "news.google.com",
+      "category": "official",
+      "published": "2026-12-26T18:20:42+00:00",
       "byd_ev": true
     },
     {
@@ -2122,26 +2342,6 @@
       "domain": "news.google.com",
       "category": "official",
       "published": "2026-12-26T17:51:22+00:00",
-      "byd_ev": true
-    },
-    {
-      "title": "테슬라, FSD 베타 버전 리콜한다",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE51TkNJQ05zcTB6WURYUDBxcHE1OHNWWnFiM2Nxd2J3N3JZdmJ6bUxBOThDekw5d3BEYWlaSGh4NVBPWlpZOFNMSU1scm9XSWR3WUZ5U0ozNGdpMkxJZkFvRlRB?oc=5",
-      "summary": "테슬라, FSD 베타 버전 리콜한다 mauto.danawa.com",
-      "source": "mauto.danawa.com",
-      "domain": "news.google.com",
-      "category": "official",
-      "published": "2026-12-26T17:44:29+00:00",
-      "byd_ev": true
-    },
-    {
-      "title": "BYD, 터키 전기차 공장 건설 강행…2026년 말 가동 목표",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5JRnN5MUtDWHZObjlvTFgzakNtUXQwWWJvVlpuZjZfbld0QXU5Z3hsZllrODFSSEZMVm9PeDJYVzRaYlVCU05LR2tmZHRSYmV4VGI0RUtsNDR4emV4dXc?oc=5",
-      "summary": "BYD, 터키 전기차 공장 건설 강행…2026년 말 가동 목표 다나와 자동차",
-      "source": "다나와 자동차",
-      "domain": "news.google.com",
-      "category": "domestic",
-      "published": "2026-12-26T17:40:17+00:00",
       "byd_ev": true
     },
     {
@@ -2175,6 +2375,16 @@
       "byd_ev": true
     },
     {
+      "title": "BYD, 전기차 아토 3ㆍPHEV 씨라이언 6 ‘듀얼 전동화’ 코엑스 출격",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPckx2eW1nYmlYTk82SHItb3VwM1FQVDFTdXBiekphZnJ6ZG9VVGcxcnZ5OUlGekk5VHZDYUk5cGZtajgyeE9iR1pjeUotaGJTUW92czQyMWhhMEVmcS1OcXJrbG1rOEN0MzdZcnlwUXhSbDl5NlJ3eWx1bTg5Y1Zoa0Y1Zjk?oc=5",
+      "summary": "BYD, 전기차 아토 3ㆍPHEV 씨라이언 6 ‘듀얼 전동화’ 코엑스 출격 다나와 자동차",
+      "source": "다나와 자동차",
+      "domain": "news.google.com",
+      "category": "domestic",
+      "published": "2026-12-26T15:47:36+00:00",
+      "byd_ev": true
+    },
+    {
       "title": "반값 전기차를 구현하는 방법은?",
       "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBCemdjY1NGUlhqZVJVTDhmUVVmTWhqbDRTX0NCMjRPZm5CdHBXOXpDdE5Vc2YyYXA3Rk45R1VuNFJ3Mmd6ZEtJNU01Y3R1N3A2MXFRUGJ3Smpiem1NN1E?oc=5",
       "summary": "반값 전기차를 구현하는 방법은? 다나와 자동차",
@@ -2203,219 +2413,19 @@
       "category": "domestic",
       "published": "2026-12-26T15:00:24+00:00",
       "byd_ev": true
-    },
-    {
-      "title": "현대차·기아, 국내 3개 대학과 전기차 에너지 관리 공동연구실 설립",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5IQm5MZW5hYzBpSkZrSlR1dWg1VGdOb2tMcS1iY2pkRndRZUtrZ2pka3ZmZkRGNG9NQ1IwNWhJdXBJQlVtaFF6TU9uWm14WWotUmQ5cmxHUms1QTlZTmc?oc=5",
-      "summary": "현대차·기아, 국내 3개 대학과 전기차 에너지 관리 공동연구실 설립 다나와 자동차",
-      "source": "다나와 자동차",
-      "domain": "news.google.com",
-      "category": "domestic",
-      "published": "2026-12-26T15:00:00+00:00",
-      "byd_ev": true
-    },
-    {
-      "title": "중국 BYD, 태국에 전기차 공장 건설 개시",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE13NU5vVEt1QkI0SjFXR3ZncHlOZEw4d2UyMHBEQ1pnYUpXMS1QZ1NvY1luOWtkWGl5TTA4RDQzaUgzdTkzVEhpdkRLLVJPeGVrQmtuSEZMTW15YkxOWTYtTXUyLUhrWlM3NnBnSlNCU3ZoaXM?oc=5",
-      "summary": "중국 BYD, 태국에 전기차 공장 건설 개시 mauto.danawa.com",
-      "source": "mauto.danawa.com",
-      "domain": "news.google.com",
-      "category": "domestic",
-      "published": "2026-12-26T14:52:53+00:00",
-      "byd_ev": true
-    },
-    {
-      "title": "Nio Firefly reaches 110,000th delivery, just 29 days after hitting 100,000",
-      "link": "https://cnevpost.com/2026/12/26/nio-firefly-110000th-delivery/?ref=rss",
-      "summary": "Firefly took about 20 months to reach the 110,000th milestone since beginning its first deliveries in April 2025. Read the full article on C…",
-      "source": "CnEVPost",
-      "domain": "cnevpost.com",
-      "category": "international",
-      "published": "2026-12-26T14:38:22+00:00",
-      "byd_ev": true
-    },
-    {
-      "title": "테슬라식 터치스크린 변속에 제동… 중국, 자동차 핵심 기능 안전기준 강화",
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBmdXZkWG5BUlhGV2g2b214Smd0dXNhMUFpM2d1ODBwcXBkSzV3Y2JpNTFYMXNUWl9BZE91MXkzU3NDQXFieUhfUGFEd0I?oc=5",
-      "summary": "테슬라식 터치스크린 변속에 제동… 중국, 자동차 핵심 기능 안전기준 강화 다나와 자동차",
-      "source": "다나와 자동차",
-      "domain": "news.google.com",
-      "category": "domestic",
-      "published": "2026-12-26T14:34:46+00:00",
-      "byd_ev": true
-    },
-    {
-      "title": "캐나다, 9,700만 달러 투입해 전국에 8,000개 전기차 충전소 구축",
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBaWDJxR0RMWlN4U1Z6MndmRVRRX2NWak5Fb09GN0dYUGVCOWZUblBreVliSUlfWndCbUUtSXpBellsbGhFNVpqZExWYWc?oc=5",
-      "summary": "캐나다, 9,700만 달러 투입해 전국에 8,000개 전기차 충전소 구축 다나와 자동차",
-      "source": "다나와 자동차",
-      "domain": "news.google.com",
-      "category": "domestic",
-      "published": "2026-12-26T13:59:38+00:00",
-      "byd_ev": true
-    },
-    {
-      "title": "[김대환의 특별기고] 전기차의 탄생 200년, 이제 대한민국 e-Mobility의 미래를 열자",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAteWw1NjZpT0t3MVVPRkhXVC0xVjh1TktCSE15NlpMbTVYVi10TFk5c3Q4WmtxVlZQdFplMy1tOG10WWtaREhXeVFQOWpkQnMxVDN4QnFUOWx3a3hZU244R014TkxxWDFaY3c?oc=5",
-      "summary": "[김대환의 특별기고] 전기차의 탄생 200년, 이제 대한민국 e-Mobility의 미래를 열자 한라일보",
-      "source": "한라일보",
-      "domain": "news.google.com",
-      "category": "domestic",
-      "published": "2026-12-26T12:05:36+00:00",
-      "byd_ev": true
-    },
-    {
-      "title": "EV5 신차 견적내기",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPakduaDVuRFQ5ZF91aXhfVDB6UEw4aTFiWjNXeHhiU2tLaVV0OGpsdFYybUtieUdrREhzNnlPSFN5OFpOSnVBMGdNeXF5VndoQUE1bVVPM3FndmlSam9JbFJKcU0wYVFSSDl2cklhaTVZMDBEdE9uX3dtNWpZa0Ftdnpadw?oc=5",
-      "summary": "EV5 신차 견적내기 mauto.danawa.com",
-      "source": "mauto.danawa.com",
-      "domain": "news.google.com",
-      "category": "domestic",
-      "published": "2026-12-26T12:01:53+00:00",
-      "byd_ev": true
-    },
-    {
-      "title": "BYD opens 3,000th highway flash-charging station in China, plans 3,000 more in 2027",
-      "link": "https://cnevpost.com/2026/12/26/byd-opens-3000th-highway-flash-charging-station-china/?ref=rss",
-      "summary": "As of December 25, BYD had 31,894 flash-charging connectors across 356 cities in China. Read the full article on CnEVPost .",
-      "source": "CnEVPost",
-      "domain": "cnevpost.com",
-      "category": "international",
-      "published": "2026-12-26T10:51:10+00:00",
-      "byd_ev": true
-    },
-    {
-      "title": "BYD opens 3,000th highway flash-charging station in China, plans 3,000 more in 2027",
-      "link": "https://cnevpost.com/2026/12/26/byd-opens-3000th-highway-flash-charging-station-china/?ref=rss_byd",
-      "summary": "As of December 25, BYD had 31,894 flash-charging connectors across 356 cities in China. Read the full article on CnEVPost .",
-      "source": "CnEVPost-BYD",
-      "domain": "cnevpost.com",
-      "category": "international",
-      "published": "2026-12-26T10:51:10+00:00",
-      "byd_ev": true
-    },
-    {
-      "title": "현대차그룹 ’30년까지 국내 전기차 분야에 24조 투자",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBGWUh2UGp2VDFsbjJrM3N0SWM2eDNHOEFhUTBDOTNYdEpaZFd3X1RXVFJlVnRIQjdZWkJZZE5JM0Roa3hjelE5WjExV1dGWTByM3psOWttNjE3dUhtZUE?oc=5",
-      "summary": "현대차그룹 ’30년까지 국내 전기차 분야에 24조 투자 다나와 자동차",
-      "source": "다나와 자동차",
-      "domain": "news.google.com",
-      "category": "domestic",
-      "published": "2026-12-26T10:47:08+00:00",
-      "byd_ev": true
-    },
-    {
-      "title": "영국 전기차 등록대수 180만 대, 점유율은 5%",
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5SbjZ5OVhPRERuYmF6OTFwTFpORE1NT25zSjBHYmMzbVpGWmZGbnlWcnYyTEZKUzl6YWs0ZzZWdm5xWnF2U1ZwMHRzaUk?oc=5",
-      "summary": "영국 전기차 등록대수 180만 대, 점유율은 5% 다나와 자동차",
-      "source": "다나와 자동차",
-      "domain": "news.google.com",
-      "category": "domestic",
-      "published": "2026-12-26T08:39:51+00:00",
-      "byd_ev": true
-    },
-    {
-      "title": "미국 일부 주 정부, 전기차 보조금 일시 중단",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5KeUVpNlBuUXAwRHZoXzVtdzVQbEdnOS1oYkE5SHpLVkhVQW8wU0FnUUFrWFRWZjFjZDVtREFGMXFQVllvenZsZnBsejMxY0FVY21BNUNoVTA3YzdBZFE?oc=5",
-      "summary": "미국 일부 주 정부, 전기차 보조금 일시 중단 다나와 자동차",
-      "source": "다나와 자동차",
-      "domain": "news.google.com",
-      "category": "domestic",
-      "published": "2026-12-26T08:03:45+00:00",
-      "byd_ev": true
-    },
-    {
-      "title": "BYD, 중국서 11만 5천 대 리콜…배터리·구동계 설계 결함 확인",
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1hVWcyWGxlOVkwSGdLYVpYbFpSazBUaW1meG10MzlCanVMcHNjS2RHSllERktJdXNlRUc3TDVVZzhrc2JvbkpaQTFwTks?oc=5",
-      "summary": "BYD, 중국서 11만 5천 대 리콜…배터리·구동계 설계 결함 확인 다나와 자동차",
-      "source": "다나와 자동차",
-      "domain": "news.google.com",
-      "category": "official",
-      "published": "2026-12-26T08:02:19+00:00",
-      "byd_ev": true
-    },
-    {
-      "title": "Tesla Cybercab clears a key regulatory hurdle as Japan drops steering wheel requirements",
-      "link": "https://www.teslarati.com/japan-driverless-car-rules-tesla-cybercab/",
-      "summary": "Japan drops steering wheel and pedal rules on December 27, opening doors for Tesla Cybercab. The post Tesla Cybercab clears a key regulatory…",
-      "source": "Teslarati",
-      "domain": "teslarati.com",
-      "category": "international",
-      "published": "2026-12-26T07:12:59+00:00",
-      "byd_ev": true
-    },
-    {
-      "title": "[시승기] 충전 부담 덜고, 전기차 감성 살렸다…'렉서스 RX 450h+'",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8zYWUwNFhoRnNHSVRKVzJNLVNHc3ZTeDlCX09pMC1hSVlUT1gxRF85VlU1RzJMSERpclZSU3hsX0ptRVVrRTg2Q2JFeDljTEZlc0JwOHFWRmRTV25zYlhiWtIBeEFVX3lxTE9zaUxlZ3E0bE4zV01KeFhNV20zSUVYNHFaYy1SOXZKYVh0Nml1aWJsQjhkQUk4cXZRYzZKdG05bEtrNXJDX2NmVW9GVjJVVXRocTlIT2dCQnZWYzBsdkhZaGdZa2NIUDlGa0FLbEFYQ3dZbVphS2dkSw?oc=5",
-      "summary": "[시승기] 충전 부담 덜고, 전기차 감성 살렸다…'렉서스 RX 450h+' 뉴시스",
-      "source": "뉴시스",
-      "domain": "news.google.com",
-      "category": "domestic",
-      "published": "2026-12-26T05:00:00+00:00",
-      "byd_ev": true
-    },
-    {
-      "title": "Nio's semi-solid-state battery supplier WeLion completes nearly $300 million pre-IPO financing",
-      "link": "https://cnevpost.com/2026/12/26/welion-completes-pre-ipo-financing/?ref=rss",
-      "summary": "WeLion completed about 2 billion yuan in pre-IPO financing, with the proceeds earmarked for R&D, production line construction, and business…",
-      "source": "CnEVPost",
-      "domain": "cnevpost.com",
-      "category": "international",
-      "published": "2026-12-26T04:44:07+00:00",
-      "byd_ev": true
-    },
-    {
-      "title": "유럽 2025년 자동차 판매 1,330만 대 기록… BYD 230% 폭증",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQTm83WHJoRGtVR0E1NXlUU3RmNnRiYnNRdG1OaEZsTGh2YjhMVlpEUGx3cXhsRjB5RlpWMUtWVXdrYTg2QnNEc25zSDdtYzdMWGhFczE3WXB2Skk1WDFrRDczdzlHc0NiR05tcllYQ1V6UEYyRDllcVpJZm5UQ2I0cnhucnU?oc=5",
-      "summary": "유럽 2025년 자동차 판매 1,330만 대 기록… BYD 230% 폭증 다나와 자동차",
-      "source": "다나와 자동차",
-      "domain": "news.google.com",
-      "category": "official",
-      "published": "2026-12-26T03:56:39+00:00",
-      "byd_ev": true
-    },
-    {
-      "title": "중국에서는 테슬라를 필두로 1,080만 대 이상의 차량 리콜이 기록되었습니다.",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNS3FtcVZfZzdHb05UZkFXX2s5bGRUVmN6bHUtdHh6RTBtTE5VVDR5WTZBc3dXNHF4LVZCVjRzVURmbm9GUVFBaVd0SmZacFdMUDBaSmxGdDJraFJ3bDNkOFpWZHA4ZFR2S24xSDYxVTFkRng0VTdtR0hzN0JnNXV3OWdWNmZxWnFsYTZTOURjUGFaNHRXN2NQTTR3?oc=5",
-      "summary": "중국에서는 테슬라를 필두로 1,080만 대 이상의 차량 리콜이 기록되었습니다. Vietnam.vn",
-      "source": "Vietnam.vn",
-      "domain": "news.google.com",
-      "category": "official",
-      "published": "2026-12-26T03:55:31+00:00",
-      "byd_ev": true
-    },
-    {
-      "title": "현대차·기아, 전기차 충전 생태계 강화 한국전기차충전서비스에 300억원 규모 유상증자",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5nZHBGeTA2V0N3c04xZS12dGVRM3V3T1FMRGlFMk5oQmUyM0VxeEJ2ajA5YVJseVVKSGpHcVI2cXc2V2Q3WV9vVHRkckFwd3dfTTR6MnZKbzJLSDM1alE?oc=5",
-      "summary": "현대차·기아, 전기차 충전 생태계 강화 한국전기차충전서비스에 300억원 규모 유상증자 다나와 자동차",
-      "source": "다나와 자동차",
-      "domain": "news.google.com",
-      "category": "domestic",
-      "published": "2026-12-26T03:49:39+00:00",
-      "byd_ev": true
-    },
-    {
-      "title": "'테슬라 독주 끝' 유럽 전기차, BYDㆍ폭스바겐 가세한 3강 체제로 전환",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8xZ3NHamNNOU8tSnppbGZfa0xtWGQzQkJBQUtDSHZYeGJfaEctNnNackl1U0NwbDgzQ0ZwTzNLVzJSTDlHSUUtNVM4ZUd2OUxVdUJZbjI0ekxDSEZRSGxLVGJR?oc=5",
-      "summary": "'테슬라 독주 끝' 유럽 전기차, BYDㆍ폭스바겐 가세한 3강 체제로 전환 다나와 자동차",
-      "source": "다나와 자동차",
-      "domain": "news.google.com",
-      "category": "domestic",
-      "published": "2026-12-26T03:47:54+00:00",
-      "byd_ev": true
-    },
-    {
-      "title": "테슬라, 중국에서 대규모 리콜 실시",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1qUW9lVmlrTkEyckc0LS0tVWZ5b3l0NTNkcDFEclRONkhsQng1ZnhTU3hxcEp5WjBVZ3lGWHhpbkZSNllHVzZ5RTJsNE1Cd2g4ZUhLczhrQWx6WllmQnc?oc=5",
-      "summary": "테슬라, 중국에서 대규모 리콜 실시 다나와 자동차",
-      "source": "다나와 자동차",
-      "domain": "news.google.com",
-      "category": "official",
-      "published": "2026-12-26T02:24:52+00:00",
-      "byd_ev": true
     }
   ],
   "ai": [
+    {
+      "title": "현대차, 엔비디아 기술 먼저 쓴다…2029년 자체 AI로 자율주행 승부수",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5pQzJPT0poLVd1S0FFeEtKRi15VFUxbGRhc3U0NURoN3ppNE52aWUtT0pBVmlRbUJQNldCUTJKV09pZG82TjhBa2xiSExOVzVLOXAzU01BZG5DampKOUZfNGM0SW1EckJpd1pCMkNR?oc=5",
+      "summary": "현대차, 엔비디아 기술 먼저 쓴다…2029년 자체 AI로 자율주행 승부수 데일리25",
+      "source": "데일리25",
+      "domain": "news.google.com",
+      "category": "ai",
+      "published": "2026-12-27T07:38:24+00:00",
+      "byd_ev": false
+    },
     {
       "title": "서울의 밤길, AI 자율주행택시가 달린다",
       "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1PUkxKaW5meTctdFpMcl9jMnJUQTZDQW9IeUJLS1FXVThCc3ZSYmNLNWR4ZHFHMTZBbFFuOUJRZVpCNU0wZEZYY2I0LXJsbF9yY3lVak9R?oc=5",
@@ -2424,6 +2434,16 @@
       "domain": "news.google.com",
       "category": "ai",
       "published": "2026-12-27T03:29:12+00:00",
+      "byd_ev": false
+    },
+    {
+      "title": "중국 하오모.AI, 중국 최대 자율주행 컴퓨팅 센터 출범",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1xeVVXRmx3UGhXazctSVBBc0hFNTZxbDZ0azNNcGl6NHJTaFRaTFYyN1l5Z0ZSczAxWF91bDZZbG83UnJtZXNtZmkyakFGSmRwdmczdm1kNlRqajdwUGc?oc=5",
+      "summary": "중국 하오모.AI, 중국 최대 자율주행 컴퓨팅 센터 출범 다나와 자동차",
+      "source": "다나와 자동차",
+      "domain": "news.google.com",
+      "category": "ai",
+      "published": "2026-12-27T00:08:19+00:00",
       "byd_ev": false
     },
     {
@@ -2437,6 +2457,26 @@
       "byd_ev": false
     },
     {
+      "title": "마그나-엔비디아, 차세대 자율주행 위한 AI 솔루션 공동 개발",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNa2J6MnJiWE13ZmxMc21YNkl6aUJOMExvcTZnOFVlRm8yei15MjJiTmF1bnFhT3FZbkU4Y1F4R2NyUVJaMjlXYUxjaEllZE15TkFQeHZVTlZmWWM3bnRPdUhjaGdGRVlWVFk3Z3gzQ0RJb0ZBYWxESXlFWEV4NTh1X0NQTFNYRnpST1JKcGg1Qm5QUmVBQTJfR2g5VmdTeWRUUmtwWXowNVY?oc=5",
+      "summary": "마그나-엔비디아, 차세대 자율주행 위한 AI 솔루션 공동 개발 mauto.danawa.com",
+      "source": "mauto.danawa.com",
+      "domain": "news.google.com",
+      "category": "ai",
+      "published": "2026-12-26T18:01:42+00:00",
+      "byd_ev": false
+    },
+    {
+      "title": "포드, 자율주행기술 개발 자회사 래티튜드 AI 설립",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE42NDRMX0NsVVEtN0lEUU5ZbjFSZm5YUXlRZWZHWWZ3Z0NNbEl5QWJNVEY1dV9GRFdlSm9nS1dwd0FEc3F0NG9tbkd1anQ0SkNlMTFqQWZReGJnQ0ppd0E?oc=5",
+      "summary": "포드, 자율주행기술 개발 자회사 래티튜드 AI 설립 다나와 자동차",
+      "source": "다나와 자동차",
+      "domain": "news.google.com",
+      "category": "ai",
+      "published": "2026-12-26T17:25:14+00:00",
+      "byd_ev": false
+    },
+    {
       "title": "인간 운전자 과실 대체할 자율주행 AI 의사결정, 신뢰와 책임 규제가 중요",
       "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBDcXdDcloyRXl3cWFUR09VZF8zV1pUUjVhWmEtaThZUmlvaFREUkktYVFCYVZ6dlZUNGdoV1F4TXpuSkpsWXlrZWxPWVJ4SUNxWG1FVjZnck8xaDIwdjR2R05n?oc=5",
       "summary": "인간 운전자 과실 대체할 자율주행 AI 의사결정, 신뢰와 책임 규제가 중요 mauto.danawa.com",
@@ -2444,6 +2484,16 @@
       "domain": "news.google.com",
       "category": "ai",
       "published": "2026-12-26T16:52:16+00:00",
+      "byd_ev": false
+    },
+    {
+      "title": "한국자동차연구원·HL클레무브, AI·자율주행 기술 협력 MOU 체결",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBFRktOQTYxbWxRRlE2ZmtST2tsTVZ5cjJrX1VUNHQ3U0lDY1ZtNTVXenNmTTM3RnB4V0huVFZpS1ByMGtWUC00MHpocUR2elR3S19VRWhoT2tyRTRDYkpqSHp3?oc=5",
+      "summary": "한국자동차연구원·HL클레무브, AI·자율주행 기술 협력 MOU 체결 mauto.danawa.com",
+      "source": "mauto.danawa.com",
+      "domain": "news.google.com",
+      "category": "ai",
+      "published": "2026-12-26T16:36:15+00:00",
       "byd_ev": false
     },
     {
@@ -2464,16 +2514,6 @@
       "domain": "news.google.com",
       "category": "ai",
       "published": "2026-12-26T11:50:33+00:00",
-      "byd_ev": false
-    },
-    {
-      "title": "우버, 웨이브와 AI 기반 자율주행 기술 협력",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9YOGd1RE1zZHBpVUhiS28xNVZ0Tk5FVVpNZTFGazBmZFdpRVBIX1NlT3puRTU5ZnhSVF9BN1NrclBvMDE4c2hBdkhQdFB4NGFQNjRuY0ZIYmxDM0RDTnc?oc=5",
-      "summary": "우버, 웨이브와 AI 기반 자율주행 기술 협력 다나와 자동차",
-      "source": "다나와 자동차",
-      "domain": "news.google.com",
-      "category": "ai",
-      "published": "2026-12-26T02:45:53+00:00",
       "byd_ev": false
     },
     {
@@ -2554,6 +2594,16 @@
       "domain": "news.google.com",
       "category": "ai",
       "published": "2026-12-25T00:42:14+00:00",
+      "byd_ev": false
+    },
+    {
+      "title": "Apex.AI, 자동차 양산 소프트웨어로 우크라이나 전선을 달리다",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5RV2F4dUdQU2s3RXBoUGNjRnhMaDZ5WUZOMEtEc0didmxmTDJRUG5IXzBMTE4yT2VfaXZfdDAwU3JyUEI2eEs4TWFEamlPdjdTM1RpZ3l4SnRfTmdpVDhxcjc1MG1XbGxxc0NaWGNzTU03ODA5?oc=5",
+      "summary": "Apex.AI, 자동차 양산 소프트웨어로 우크라이나 전선을 달리다 https://www.autoelectronics.co.kr/",
+      "source": "https://www.autoelectronics.co.kr/",
+      "domain": "news.google.com",
+      "category": "ai",
+      "published": "2026-12-25T00:08:17+00:00",
       "byd_ev": false
     },
     {
@@ -2717,6 +2767,16 @@
       "byd_ev": false
     },
     {
+      "title": "전 테슬라 AI·자율주행 리더들, 일론 머스크의 FSD 예측에 경고",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1JODdscTdaWWhpbC1yYnRBMDFjd2JUSFRMUlU1a3B0Qndjb0FHcXFjOGpPalZrZDRrWTRScGYyS19Ya3d6LWVpeC13ZC0?oc=5",
+      "summary": "전 테슬라 AI·자율주행 리더들, 일론 머스크의 FSD 예측에 경고 다나와 자동차",
+      "source": "다나와 자동차",
+      "domain": "news.google.com",
+      "category": "ai",
+      "published": "2026-12-24T04:40:44+00:00",
+      "byd_ev": true
+    },
+    {
       "title": "레벨4 자율주행 AI 안전기준, 한.미.중.독.일 5개국 논의 본격화",
       "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBoQXhIVFI2T252Rzd4MlA1MHdkeXNZYzk5Z0ViQWpXdi03UFlWQURaOW5RNE82UGJsNkZEbEdPajZlV1VMNkxnVTBTRFE?oc=5",
       "summary": "레벨4 자율주행 AI 안전기준, 한.미.중.독.일 5개국 논의 본격화 다나와 자동차",
@@ -2724,16 +2784,6 @@
       "domain": "news.google.com",
       "category": "ai",
       "published": "2026-12-24T04:31:07+00:00",
-      "byd_ev": false
-    },
-    {
-      "title": "현대차그룹, AI 엔드 투 엔드 자율주행 기술력 ‘2025 자율주행 챌린지’ 개최",
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFB2U3JYMEctZ21DNV84N3VicVlYYUJjV0RMdWN4RmFUOHl4Z2dKWVlvRnBtUzNsQ2doU1RJWWRjYXFuRGhtVlFnQjM5VUo?oc=5",
-      "summary": "현대차그룹, AI 엔드 투 엔드 자율주행 기술력 ‘2025 자율주행 챌린지’ 개최 다나와 자동차",
-      "source": "다나와 자동차",
-      "domain": "news.google.com",
-      "category": "ai",
-      "published": "2026-12-24T04:12:06+00:00",
       "byd_ev": false
     },
     {
@@ -2767,13 +2817,13 @@
       "byd_ev": false
     },
     {
-      "title": "한국자동차연구원·HL클레무브, AI·자율주행 기술 협력 MOU 체결",
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFB1YWFtR0FsTWkxOEpfMWZCRmVTMUZjYmpIN1BQY0t1YURoNkVBNVZhQkxWSG9qR2FrTGdpbHJTa242VzliY0ptblNBbTQ?oc=5",
-      "summary": "한국자동차연구원·HL클레무브, AI·자율주행 기술 협력 MOU 체결 다나와 자동차",
+      "title": "닛산, 2027년 차세대 프로파일럿 자율주행 시스템 출시... AI 기술로 안전성 강화",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE40X01RVWZTM191UlZfTWdTbV9fSmNZWDdMc2xRejVBUU12aktmOGg2OWlGODBIRXczMXJjSE5NNXowTExHQWp4dmVFbTE?oc=5",
+      "summary": "닛산, 2027년 차세대 프로파일럿 자율주행 시스템 출시... AI 기술로 안전성 강화 다나와 자동차",
       "source": "다나와 자동차",
       "domain": "news.google.com",
       "category": "ai",
-      "published": "2026-12-24T03:26:23+00:00",
+      "published": "2026-12-24T03:16:41+00:00",
       "byd_ev": false
     },
     {
@@ -2804,16 +2854,6 @@
       "domain": "news.google.com",
       "category": "ai",
       "published": "2026-12-24T02:20:00+00:00",
-      "byd_ev": false
-    },
-    {
-      "title": "현대차그룹, 모셔널 신임 CEO '로라 메이저' AI 기반 자율주행 가속화",
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFA0T3phU3VlZmNXSTVwLXBWSUpvY1I0bUxhQmxIZWxIWlpFZjlIZzBXUTRXYWtvRm92NTl6ck1GV0llLXc4R012N2VUeDU?oc=5",
-      "summary": "현대차그룹, 모셔널 신임 CEO '로라 메이저' AI 기반 자율주행 가속화 다나와 자동차",
-      "source": "다나와 자동차",
-      "domain": "news.google.com",
-      "category": "ai",
-      "published": "2026-12-24T02:14:22+00:00",
       "byd_ev": false
     },
     {
@@ -2897,16 +2937,6 @@
       "byd_ev": true
     },
     {
-      "title": "광주·전남서 AI 자율주행 실증도시 어떻게 성공시킬까…산·학·연·관 머리 맞댄다",
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5TeTRIQmZxeEMzR0pVRmJ1TTBoQWl6RzRIU0E4WkRJSlA0LXJidDJDWDVvYjE3c0pTY082TjNxbDUxM1hPMzQ3VkRhMDE?oc=5",
-      "summary": "광주·전남서 AI 자율주행 실증도시 어떻게 성공시킬까…산·학·연·관 머리 맞댄다 다나와 자동차",
-      "source": "다나와 자동차",
-      "domain": "news.google.com",
-      "category": "ai",
-      "published": "2026-12-23T14:26:30+00:00",
-      "byd_ev": false
-    },
-    {
       "title": "현대차그룹 박민우 사장, “AI·자율주행 경쟁 핵심은 ‘실행력’과 ‘데이터’”",
       "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBUckxnMXlZRy1IVUJOT2lyb1hia3lDdURTWnBXNW5wWXpHUjFvMHFyYUxkcnVPcHFHUEhmTXlwU0stVWRFdURwM3Jqc3A?oc=5",
       "summary": "현대차그룹 박민우 사장, “AI·자율주행 경쟁 핵심은 ‘실행력’과 ‘데이터’” 다나와 자동차",
@@ -2914,6 +2944,16 @@
       "domain": "news.google.com",
       "category": "ai",
       "published": "2026-12-23T14:08:38+00:00",
+      "byd_ev": false
+    },
+    {
+      "title": "현대차 박민우 사장, AI·자율주행, 빨리 만드는 것보다 신뢰가 먼저",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE4wdTZCYXUzZl9ENUxVN0FoY3laOTdWczYyR25DUFhhaUVvLWoyQ2FmWmJicWlaSFJhNmNpbGxZYWtPMzRlazl0WV85TWY?oc=5",
+      "summary": "현대차 박민우 사장, AI·자율주행, 빨리 만드는 것보다 신뢰가 먼저 다나와 자동차",
+      "source": "다나와 자동차",
+      "domain": "news.google.com",
+      "category": "ai",
+      "published": "2026-12-23T14:05:24+00:00",
       "byd_ev": false
     },
     {
@@ -2934,6 +2974,16 @@
       "domain": "news.google.com",
       "category": "ai",
       "published": "2026-12-23T09:23:37+00:00",
+      "byd_ev": false
+    },
+    {
+      "title": "토마토시스템, 전 임직원 AI 실무 교육 마무리…전사적 AX 가속",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE13OU5yODJmOENuX0x1MGJlSlBCUWE4WkxOelhJdDZJLTZLYlQwd21wNkFQREJsdmI3ZVFlaGt3aXExNDBrVzBQUmRTcVBpZDg2bVAzWmNiM1dGYUNZa1EzcE9pbDhjNmsyaThZ?oc=5",
+      "summary": "토마토시스템, 전 임직원 AI 실무 교육 마무리…전사적 AX 가속 BBS불교방송",
+      "source": "BBS불교방송",
+      "domain": "news.google.com",
+      "category": "ai",
+      "published": "2026-12-23T09:03:49+00:00",
       "byd_ev": false
     },
     {
@@ -2964,56 +3014,6 @@
       "domain": "news.google.com",
       "category": "ai",
       "published": "2026-12-23T08:14:18+00:00",
-      "byd_ev": false
-    },
-    {
-      "title": "현대차그룹, 내년 2월 SDV·자율주행 개발 성과 공개",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBvNUZYdFplRVNuZ3dZRjVkVkVqT09LbDE3WXNaRk1kTmJmd2dJTXNvTXZHTExLMmVZeF82MDNTNjJhVWhGaXY4eDRvZUVxUUJlVmt6ZGV3?oc=5",
-      "summary": "현대차그룹, 내년 2월 SDV·자율주행 개발 성과 공개 지디넷코리아",
-      "source": "지디넷코리아",
-      "domain": "news.google.com",
-      "category": "ai",
-      "published": "2026-12-23T01:22:21+00:00",
-      "byd_ev": false
-    },
-    {
-      "title": "자동차가 AI를 학습한다…현대차그룹, 미래 모빌리티 기술 공개",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8zWG5LNlJLeWhfOW9EYmRCdjVmVzZFTE5XM2ZWamQ5LWQ0V3dDY1hZdHg1MTh1MjBCM2I5d2dFYVhyYUdVZjM0V0xheEJEdHFtTjd6VjdaYUJXM29mNmZGRUg0bkgyQTVna2JGaGlEWQ?oc=5",
-      "summary": "자동차가 AI를 학습한다…현대차그룹, 미래 모빌리티 기술 공개 전남일보|진일보",
-      "source": "전남일보|진일보",
-      "domain": "news.google.com",
-      "category": "ai",
-      "published": "2026-12-23T00:20:03+00:00",
-      "byd_ev": false
-    },
-    {
-      "title": "어센트 AI, 기업 맞춤형 검색 데이터 활용 지원…업무 자동화 강화",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBCQzhUUGxieGNGenlXdHM1eU1UTGhJam9xblctaTdzc242WGdLZVduTjZaa2VNLXJtT0lZSFhxNFlEMDlxdmlZWHNCekRibXFxWEk1STFyM09UY3FRVTdjMmxHbUE?oc=5",
-      "summary": "어센트 AI, 기업 맞춤형 검색 데이터 활용 지원…업무 자동화 강화 매일일보",
-      "source": "매일일보",
-      "domain": "news.google.com",
-      "category": "ai",
-      "published": "2026-12-23T00:11:45+00:00",
-      "byd_ev": false
-    },
-    {
-      "title": "S-OIL, AI 기반 업무혁신 가속… 임직원 디지털 역량 강화",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5IWXVOdnlORlVPVjQ3UDBuQVNRT25KNXpiZllYUjBtRVhHS1ZBWmZQVmtwWUNfWWlEV3J2NHlUNG5WUFVuUjhrVmZTLXg1dUtGdVR6ajUxcDAwWnBSRGVoVURORF9GcEdvLUVHS2R1Ym4?oc=5",
-      "summary": "S-OIL, AI 기반 업무혁신 가속… 임직원 디지털 역량 강화 울산종합일보",
-      "source": "울산종합일보",
-      "domain": "news.google.com",
-      "category": "ai",
-      "published": "2026-12-23T00:01:01+00:00",
-      "byd_ev": false
-    },
-    {
-      "title": "토마토시스템, KOSTA와 전사 AI 실무교육 완료…AX 전환 가속",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1jT3hwNWZoV3o0SHg1bTVHcWozeHZLTkxvQ3U1dm1hUE92LUs2Q2Jud0ZQUnROOFdFZGNqSWpBVm5TSUtlRng0M2JtVXZQQQ?oc=5",
-      "summary": "토마토시스템, KOSTA와 전사 AI 실무교육 완료…AX 전환 가속 전자신문",
-      "source": "전자신문",
-      "domain": "news.google.com",
-      "category": "ai",
-      "published": "2026-12-22T23:55:08+00:00",
       "byd_ev": false
     }
   ]
